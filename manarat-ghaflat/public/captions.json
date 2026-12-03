@@ -1,0 +1,1019 @@
+{
+"phrases": [
+{
+"start": 0.85,
+"end": 3.6,
+"spk": "q",
+"text": "سيدنا، هنا موضوع غفلة القلب أثناء الذكر",
+"en": "Sheikh, here's the topic of the heart's heedlessness during dhikr"
+},
+{
+"start": 4.03,
+"end": 8.72,
+"spk": "q",
+"text": "هل هذا أيضًا يدخل ضمنه أذكار الصباح والمساء، أذكار بعد الصلاة؟",
+"en": "Does it also include the morning and evening adhkar, the adhkar after prayer?"
+},
+{
+"start": 8.9,
+"end": 11.66,
+"spk": "q",
+"text": "استحضارٌ مركّز في الأذكار",
+"en": "Being truly present and focused in the adhkar"
+},
+{
+"start": 12.03,
+"end": 14.25,
+"spk": "q",
+"text": "لأن بعض الناس يقول ويعدّ، دون أن ينتبه",
+"en": "because some people just say and count, without noticing"
+},
+{
+"start": 14.3,
+"end": 19.61,
+"spk": "q",
+"text": "على عِظَم أمرها، وعلى هيبتها، وعلى قول مثلًا المعوذتين، ينطق بالآية",
+"en": "how great and awe-inspiring they are — like the two Mu'awwidhat: he utters the verse"
+},
+{
+"start": 20.04,
+"end": 20.66,
+"spk": "q",
+"text": "ويكون حاضرًا في ذهنه",
+"en": "and it's present in his mind"
+},
+{
+"start": 20.7,
+"end": 22.07,
+"spk": "s",
+"text": "مرحبًا، مرحبًا بك.. سؤال جميل",
+"en": "Welcome, welcome… a beautiful question"
+},
+{
+"start": 22.19,
+"end": 24.02,
+"spk": "s",
+"text": "أذكار الصباح والمساء",
+"en": "The morning and evening adhkar:"
+},
+{
+"start": 24.51,
+"end": 28.1,
+"spk": "s",
+"text": "أنا أنصح نفسي وإخواني بأن يقرأوا شرحًا لهذه الأذكار",
+"en": "I advise myself and my brothers to read an explanation of these adhkar"
+},
+{
+"start": 28.3,
+"end": 32.19,
+"spk": "s",
+"text": "أي شرح، حتى لو جيت عالنت، وشرحها على النت",
+"en": "any explanation — even if you go online and find one explained online"
+},
+{
+"start": 32.32,
+"end": 34.91,
+"spk": "s",
+"text": "أو أي شي.. تفهم معاني الكلمات",
+"en": "or anything — understand the meanings of the words"
+},
+{
+"start": 35.37,
+"end": 35.84,
+"spk": "s",
+"text": "رقم واحد",
+"en": "Number one"
+},
+{
+"start": 36.39,
+"end": 40.61,
+"spk": "s",
+"text": "رقم اثنين: تحاول أن تستحضر هذه المعاني",
+"en": "Number two: try to bring these meanings to mind"
+},
+{
+"start": 41.01,
+"end": 41.87,
+"spk": "s",
+"text": "أثناء قراءة الأذكار",
+"en": "while reciting the adhkar"
+},
+{
+"start": 42.15,
+"end": 45.5,
+"spk": "s",
+"text": "رقم ثلاثة: إنت مرتّب الأذكار ترتيب معيّن",
+"en": "Number three: you recite them in a fixed order"
+},
+{
+"start": 45.68,
+"end": 47.17,
+"spk": "s",
+"text": "حاول إنك تخالف الترتيب مرة",
+"en": "try changing the order sometimes"
+},
+{
+"start": 48.78,
+"end": 52.37,
+"spk": "s",
+"text": "لأن أحيانًا الإنسان.. العقل الميكانيكي",
+"en": "because sometimes, the 'mechanical mind'"
+},
+{
+"start": 52.8,
+"end": 55.72,
+"spk": "s",
+"text": "يقولها، وإنت عقلك الحقيقي",
+"en": "says them, while your real mind"
+},
+{
+"start": 55.87,
+"end": 58.45,
+"spk": "s",
+"text": "بيرتّب الفطار",
+"en": "is planning breakfast"
+},
+{
+"start": 58.79,
+"end": 62.26,
+"spk": "s",
+"text": "أو بيرتّب لجلسة مع فلان، أو بيحلّ مشكلة في مكان فلاني",
+"en": "or planning a sit-down with someone, or solving a problem somewhere"
+},
+{
+"start": 62.3,
+"end": 66.18,
+"spk": "s",
+"text": "ولسانك وصل لنص الأذكار أو آخرها",
+"en": "and your tongue has reached the middle of the adhkar — or the end"
+},
+{
+"start": 66.61,
+"end": 70.03,
+"spk": "s",
+"text": "فلما تغيّر، هو هييجي بسرعة عشان يستحضر",
+"en": "When you change it, your mind rushes back to be present"
+},
+{
+"start": 70.36,
+"end": 72.85,
+"spk": "s",
+"text": "تبدأ تجذبه لكي يقول هذه الأشياء",
+"en": "you pull it back to truly say these words"
+}
+],
+"words": [
+{
+"text": "سيدنا،",
+"startMs": 850,
+"endMs": 1279,
+"phrase": 0
+},
+{
+"text": "هنا",
+"startMs": 1279,
+"endMs": 1537,
+"phrase": 0
+},
+{
+"text": "موضوع",
+"startMs": 1537,
+"endMs": 2040,
+"phrase": 0
+},
+{
+"text": "غفلة",
+"startMs": 2040,
+"endMs": 2370,
+"phrase": 0
+},
+{
+"text": "القلب",
+"startMs": 2370,
+"endMs": 2780,
+"phrase": 0
+},
+{
+"text": "أثناء",
+"startMs": 2780,
+"endMs": 3230,
+"phrase": 0
+},
+{
+"text": "الذكر",
+"startMs": 3230,
+"endMs": 3600,
+"phrase": 0
+},
+{
+"text": "هل",
+"startMs": 4030,
+"endMs": 4221,
+"phrase": 1
+},
+{
+"text": "هذا",
+"startMs": 4221,
+"endMs": 4508,
+"phrase": 1
+},
+{
+"text": "أيضًا",
+"startMs": 4508,
+"endMs": 4891,
+"phrase": 1
+},
+{
+"text": "يدخل",
+"startMs": 4891,
+"endMs": 5340,
+"phrase": 1
+},
+{
+"text": "ضمنه",
+"startMs": 5340,
+"endMs": 5600,
+"phrase": 1
+},
+{
+"text": "أذكار",
+"startMs": 5600,
+"endMs": 6180,
+"phrase": 1
+},
+{
+"text": "الصباح",
+"startMs": 6180,
+"endMs": 6760,
+"phrase": 1
+},
+{
+"text": "والمساء،",
+"startMs": 6760,
+"endMs": 7380,
+"phrase": 1
+},
+{
+"text": "أذكار",
+"startMs": 7380,
+"endMs": 7840,
+"phrase": 1
+},
+{
+"text": "بعد",
+"startMs": 7840,
+"endMs": 8189,
+"phrase": 1
+},
+{
+"text": "الصلاة؟",
+"startMs": 8189,
+"endMs": 8720,
+"phrase": 1
+},
+{
+"text": "استحضارٌ",
+"startMs": 8900,
+"endMs": 9990,
+"phrase": 2
+},
+{
+"text": "مركّز",
+"startMs": 9990,
+"endMs": 10360,
+"phrase": 2
+},
+{
+"text": "في",
+"startMs": 10360,
+"endMs": 10540,
+"phrase": 2
+},
+{
+"text": "الأذكار",
+"startMs": 10540,
+"endMs": 11660,
+"phrase": 2
+},
+{
+"text": "لأن",
+"startMs": 12030,
+"endMs": 12259,
+"phrase": 3
+},
+{
+"text": "بعض",
+"startMs": 12259,
+"endMs": 12489,
+"phrase": 3
+},
+{
+"text": "الناس",
+"startMs": 12489,
+"endMs": 12760,
+"phrase": 3
+},
+{
+"text": "يقول",
+"startMs": 12760,
+"endMs": 13310,
+"phrase": 3
+},
+{
+"text": "ويعدّ،",
+"startMs": 13310,
+"endMs": 13390,
+"phrase": 3
+},
+{
+"text": "دون",
+"startMs": 13390,
+"endMs": 13650,
+"phrase": 3
+},
+{
+"text": "أن",
+"startMs": 13650,
+"endMs": 13990,
+"phrase": 3
+},
+{
+"text": "ينتبه",
+"startMs": 13990,
+"endMs": 14250,
+"phrase": 3
+},
+{
+"text": "على",
+"startMs": 14300,
+"endMs": 14470,
+"phrase": 4
+},
+{
+"text": "عِظَم",
+"startMs": 14470,
+"endMs": 14830,
+"phrase": 4
+},
+{
+"text": "أمرها،",
+"startMs": 14830,
+"endMs": 15445,
+"phrase": 4
+},
+{
+"text": "وعلى",
+"startMs": 15445,
+"endMs": 15861,
+"phrase": 4
+},
+{
+"text": "هيبتها،",
+"startMs": 15861,
+"endMs": 16486,
+"phrase": 4
+},
+{
+"text": "وعلى",
+"startMs": 16486,
+"endMs": 16860,
+"phrase": 4
+},
+{
+"text": "قول",
+"startMs": 16860,
+"endMs": 17215,
+"phrase": 4
+},
+{
+"text": "مثلًا",
+"startMs": 17215,
+"endMs": 17580,
+"phrase": 4
+},
+{
+"text": "المعوذتين،",
+"startMs": 17580,
+"endMs": 18410,
+"phrase": 4
+},
+{
+"text": "ينطق",
+"startMs": 18410,
+"endMs": 18920,
+"phrase": 4
+},
+{
+"text": "بالآية",
+"startMs": 18920,
+"endMs": 19610,
+"phrase": 4
+},
+{
+"text": "ويكون",
+"startMs": 20040,
+"endMs": 20130,
+"phrase": 5
+},
+{
+"text": "حاضرًا",
+"startMs": 20130,
+"endMs": 20427,
+"phrase": 5
+},
+{
+"text": "في",
+"startMs": 20427,
+"endMs": 20507,
+"phrase": 5
+},
+{
+"text": "ذهنه",
+"startMs": 20507,
+"endMs": 20660,
+"phrase": 5
+},
+{
+"text": "مرحبًا،",
+"startMs": 20700,
+"endMs": 21042,
+"phrase": 6
+},
+{
+"text": "مرحبًا",
+"startMs": 21042,
+"endMs": 21450,
+"phrase": 6
+},
+{
+"text": "بك..",
+"startMs": 21450,
+"endMs": 21570,
+"phrase": 6
+},
+{
+"text": "سؤال",
+"startMs": 21570,
+"endMs": 21770,
+"phrase": 6
+},
+{
+"text": "جميل",
+"startMs": 21770,
+"endMs": 22070,
+"phrase": 6
+},
+{
+"text": "أذكار",
+"startMs": 22190,
+"endMs": 22640,
+"phrase": 7
+},
+{
+"text": "الصباح",
+"startMs": 22640,
+"endMs": 23330,
+"phrase": 7
+},
+{
+"text": "والمساء",
+"startMs": 23330,
+"endMs": 24020,
+"phrase": 7
+},
+{
+"text": "أنا",
+"startMs": 24510,
+"endMs": 24766,
+"phrase": 8
+},
+{
+"text": "أنصح",
+"startMs": 24766,
+"endMs": 24970,
+"phrase": 8
+},
+{
+"text": "نفسي",
+"startMs": 24970,
+"endMs": 25400,
+"phrase": 8
+},
+{
+"text": "وإخواني",
+"startMs": 25400,
+"endMs": 26160,
+"phrase": 8
+},
+{
+"text": "بأن",
+"startMs": 26160,
+"endMs": 26240,
+"phrase": 8
+},
+{
+"text": "يقرأوا",
+"startMs": 26240,
+"endMs": 26660,
+"phrase": 8
+},
+{
+"text": "شرحًا",
+"startMs": 26660,
+"endMs": 27110,
+"phrase": 8
+},
+{
+"text": "لهذه",
+"startMs": 27110,
+"endMs": 27420,
+"phrase": 8
+},
+{
+"text": "الأذكار",
+"startMs": 27420,
+"endMs": 28100,
+"phrase": 8
+},
+{
+"text": "أي",
+"startMs": 28300,
+"endMs": 28670,
+"phrase": 9
+},
+{
+"text": "شرح،",
+"startMs": 28670,
+"endMs": 28830,
+"phrase": 9
+},
+{
+"text": "حتى",
+"startMs": 28830,
+"endMs": 29380,
+"phrase": 9
+},
+{
+"text": "لو",
+"startMs": 29380,
+"endMs": 29580,
+"phrase": 9
+},
+{
+"text": "جيت",
+"startMs": 29580,
+"endMs": 29850,
+"phrase": 9
+},
+{
+"text": "عالنت،",
+"startMs": 29850,
+"endMs": 30410,
+"phrase": 9
+},
+{
+"text": "وشرحها",
+"startMs": 30410,
+"endMs": 31370,
+"phrase": 9
+},
+{
+"text": "على",
+"startMs": 31370,
+"endMs": 31570,
+"phrase": 9
+},
+{
+"text": "النت",
+"startMs": 31570,
+"endMs": 32189,
+"phrase": 9
+},
+{
+"text": "أو",
+"startMs": 32320,
+"endMs": 32479,
+"phrase": 10
+},
+{
+"text": "أي",
+"startMs": 32479,
+"endMs": 32930,
+"phrase": 10
+},
+{
+"text": "شي..",
+"startMs": 32930,
+"endMs": 33060,
+"phrase": 10
+},
+{
+"text": "تفهم",
+"startMs": 33060,
+"endMs": 33450,
+"phrase": 10
+},
+{
+"text": "معاني",
+"startMs": 33450,
+"endMs": 34085,
+"phrase": 10
+},
+{
+"text": "الكلمات",
+"startMs": 34085,
+"endMs": 34910,
+"phrase": 10
+},
+{
+"text": "رقم",
+"startMs": 35370,
+"endMs": 35530,
+"phrase": 11
+},
+{
+"text": "واحد",
+"startMs": 35530,
+"endMs": 35840,
+"phrase": 11
+},
+{
+"text": "رقم",
+"startMs": 36390,
+"endMs": 36830,
+"phrase": 12
+},
+{
+"text": "اثنين:",
+"startMs": 36830,
+"endMs": 37360,
+"phrase": 12
+},
+{
+"text": "تحاول",
+"startMs": 37360,
+"endMs": 38070,
+"phrase": 12
+},
+{
+"text": "أن",
+"startMs": 38070,
+"endMs": 38570,
+"phrase": 12
+},
+{
+"text": "تستحضر",
+"startMs": 38570,
+"endMs": 39248,
+"phrase": 12
+},
+{
+"text": "هذه",
+"startMs": 39248,
+"endMs": 39657,
+"phrase": 12
+},
+{
+"text": "المعاني",
+"startMs": 39657,
+"endMs": 40610,
+"phrase": 12
+},
+{
+"text": "أثناء",
+"startMs": 41010,
+"endMs": 41300,
+"phrase": 13
+},
+{
+"text": "قراءة",
+"startMs": 41300,
+"endMs": 41620,
+"phrase": 13
+},
+{
+"text": "الأذكار",
+"startMs": 41620,
+"endMs": 41870,
+"phrase": 13
+},
+{
+"text": "رقم",
+"startMs": 42150,
+"endMs": 42410,
+"phrase": 14
+},
+{
+"text": "ثلاثة:",
+"startMs": 42410,
+"endMs": 42870,
+"phrase": 14
+},
+{
+"text": "إنت",
+"startMs": 42870,
+"endMs": 43440,
+"phrase": 14
+},
+{
+"text": "مرتّب",
+"startMs": 43440,
+"endMs": 43670,
+"phrase": 14
+},
+{
+"text": "الأذكار",
+"startMs": 43670,
+"endMs": 44530,
+"phrase": 14
+},
+{
+"text": "ترتيب",
+"startMs": 44530,
+"endMs": 44930,
+"phrase": 14
+},
+{
+"text": "معيّن",
+"startMs": 44930,
+"endMs": 45500,
+"phrase": 14
+},
+{
+"text": "حاول",
+"startMs": 45680,
+"endMs": 46090,
+"phrase": 15
+},
+{
+"text": "إنك",
+"startMs": 46090,
+"endMs": 46170,
+"phrase": 15
+},
+{
+"text": "تخالف",
+"startMs": 46170,
+"endMs": 46590,
+"phrase": 15
+},
+{
+"text": "الترتيب",
+"startMs": 46590,
+"endMs": 46980,
+"phrase": 15
+},
+{
+"text": "مرة",
+"startMs": 46980,
+"endMs": 47170,
+"phrase": 15
+},
+{
+"text": "لأن",
+"startMs": 48780,
+"endMs": 49127,
+"phrase": 16
+},
+{
+"text": "أحيانًا",
+"startMs": 49127,
+"endMs": 49780,
+"phrase": 16
+},
+{
+"text": "الإنسان..",
+"startMs": 49780,
+"endMs": 50740,
+"phrase": 16
+},
+{
+"text": "العقل",
+"startMs": 50740,
+"endMs": 51230,
+"phrase": 16
+},
+{
+"text": "الميكانيكي",
+"startMs": 51230,
+"endMs": 52370,
+"phrase": 16
+},
+{
+"text": "يقولها،",
+"startMs": 52800,
+"endMs": 53600,
+"phrase": 17
+},
+{
+"text": "وإنت",
+"startMs": 53600,
+"endMs": 54230,
+"phrase": 17
+},
+{
+"text": "عقلك",
+"startMs": 54230,
+"endMs": 54880,
+"phrase": 17
+},
+{
+"text": "الحقيقي",
+"startMs": 54880,
+"endMs": 55720,
+"phrase": 17
+},
+{
+"text": "بيرتّب",
+"startMs": 55870,
+"endMs": 57050,
+"phrase": 18
+},
+{
+"text": "الفطار",
+"startMs": 57050,
+"endMs": 58450,
+"phrase": 18
+},
+{
+"text": "أو",
+"startMs": 58790,
+"endMs": 58963,
+"phrase": 19
+},
+{
+"text": "بيرتّب",
+"startMs": 58963,
+"endMs": 59380,
+"phrase": 19
+},
+{
+"text": "لجلسة",
+"startMs": 59380,
+"endMs": 59950,
+"phrase": 19
+},
+{
+"text": "مع",
+"startMs": 59950,
+"endMs": 60030,
+"phrase": 19
+},
+{
+"text": "فلان،",
+"startMs": 60030,
+"endMs": 60260,
+"phrase": 19
+},
+{
+"text": "أو",
+"startMs": 60260,
+"endMs": 60490,
+"phrase": 19
+},
+{
+"text": "بيحلّ",
+"startMs": 60490,
+"endMs": 60820,
+"phrase": 19
+},
+{
+"text": "مشكلة",
+"startMs": 60820,
+"endMs": 61210,
+"phrase": 19
+},
+{
+"text": "في",
+"startMs": 61210,
+"endMs": 61470,
+"phrase": 19
+},
+{
+"text": "مكان",
+"startMs": 61470,
+"endMs": 61890,
+"phrase": 19
+},
+{
+"text": "فلاني",
+"startMs": 61890,
+"endMs": 62260,
+"phrase": 19
+},
+{
+"text": "ولسانك",
+"startMs": 62300,
+"endMs": 63080,
+"phrase": 20
+},
+{
+"text": "وصل",
+"startMs": 63080,
+"endMs": 63680,
+"phrase": 20
+},
+{
+"text": "لنص",
+"startMs": 63680,
+"endMs": 63960,
+"phrase": 20
+},
+{
+"text": "الأذكار",
+"startMs": 63960,
+"endMs": 65269,
+"phrase": 20
+},
+{
+"text": "أو",
+"startMs": 65269,
+"endMs": 65349,
+"phrase": 20
+},
+{
+"text": "آخرها",
+"startMs": 65349,
+"endMs": 66180,
+"phrase": 20
+},
+{
+"text": "فلما",
+"startMs": 66610,
+"endMs": 67160,
+"phrase": 21
+},
+{
+"text": "تغيّر،",
+"startMs": 67160,
+"endMs": 67620,
+"phrase": 21
+},
+{
+"text": "هو",
+"startMs": 67620,
+"endMs": 67700,
+"phrase": 21
+},
+{
+"text": "هييجي",
+"startMs": 67700,
+"endMs": 68320,
+"phrase": 21
+},
+{
+"text": "بسرعة",
+"startMs": 68320,
+"endMs": 69030,
+"phrase": 21
+},
+{
+"text": "عشان",
+"startMs": 69030,
+"endMs": 69370,
+"phrase": 21
+},
+{
+"text": "يستحضر",
+"startMs": 69370,
+"endMs": 70030,
+"phrase": 21
+},
+{
+"text": "تبدأ",
+"startMs": 70360,
+"endMs": 70880,
+"phrase": 22
+},
+{
+"text": "تجذبه",
+"startMs": 70880,
+"endMs": 71090,
+"phrase": 22
+},
+{
+"text": "لكي",
+"startMs": 71090,
+"endMs": 71509,
+"phrase": 22
+},
+{
+"text": "يقول",
+"startMs": 71509,
+"endMs": 71860,
+"phrase": 22
+},
+{
+"text": "هذه",
+"startMs": 71860,
+"endMs": 72290,
+"phrase": 22
+},
+{
+"text": "الأشياء",
+"startMs": 72290,
+"endMs": 72850,
+"phrase": 22
+}
+]
+}
