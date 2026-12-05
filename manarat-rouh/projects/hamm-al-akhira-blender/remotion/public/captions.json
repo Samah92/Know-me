@@ -1,0 +1,358 @@
+{
+"phrases": [
+{
+"start": 0.6,
+"end": 2.8,
+"spk": "s",
+"text": "«من كانت الآخرةُ همَّه",
+"en": "“Whoever makes the Hereafter his concern,"
+},
+{
+"start": 2.8,
+"end": 4.72,
+"spk": "s",
+"text": "جعل اللهُ غِناه في قلبِه",
+"en": "Allah places his richness in his heart,"
+},
+{
+"start": 4.72,
+"end": 6.35,
+"spk": "s",
+"text": "وجمع اللهُ عليه شملَه",
+"en": "and gathers his affairs together for him,"
+},
+{
+"start": 6.35,
+"end": 9.05,
+"spk": "s",
+"text": "وأتتْه الدنيا وهي راغمة",
+"en": "and the world comes to him, humbled."
+},
+{
+"start": 9.05,
+"end": 11.05,
+"spk": "s",
+"text": "ومن كانت الدنيا همَّه",
+"en": "And whoever makes the world his concern,"
+},
+{
+"start": 11.05,
+"end": 13.45,
+"spk": "s",
+"text": "جعل اللهُ فقرَه بين عينيه",
+"en": "Allah puts his poverty right before his eyes,"
+},
+{
+"start": 13.45,
+"end": 15.28,
+"spk": "s",
+"text": "وشتَّت عليه شملَه",
+"en": "and scatters his affairs,"
+},
+{
+"start": 15.28,
+"end": 18.5,
+"spk": "s",
+"text": "ولم يأتِه من الدنيا إلا ما قُدِّر له»",
+"en": "and nothing of the world comes to him except what was decreed for him.”"
+},
+{
+"start": 18.5,
+"end": 21.45,
+"spk": "s",
+"text": "ولم يأتِه من الدنيا إلا ما قُدِّر له",
+"en": "Nothing of it comes… except what was decreed for him."
+},
+{
+"start": 21.45,
+"end": 22.75,
+"spk": "s",
+"text": "يا الله!",
+"en": "Ya Allah!"
+}
+],
+"words": [
+{
+"text": "«من",
+"startMs": 600,
+"endMs": 960,
+"phrase": 0
+},
+{
+"text": "كانت",
+"startMs": 960,
+"endMs": 1480,
+"phrase": 0
+},
+{
+"text": "الآخرةُ",
+"startMs": 1480,
+"endMs": 2360,
+"phrase": 0
+},
+{
+"text": "همَّه",
+"startMs": 2360,
+"endMs": 2800,
+"phrase": 0
+},
+{
+"text": "جعل",
+"startMs": 2800,
+"endMs": 3138,
+"phrase": 1
+},
+{
+"text": "اللهُ",
+"startMs": 3138,
+"endMs": 3590,
+"phrase": 1
+},
+{
+"text": "غِناه",
+"startMs": 3590,
+"endMs": 4050,
+"phrase": 1
+},
+{
+"text": "في",
+"startMs": 4050,
+"endMs": 4260,
+"phrase": 1
+},
+{
+"text": "قلبِه",
+"startMs": 4260,
+"endMs": 4720,
+"phrase": 1
+},
+{
+"text": "وجمع",
+"startMs": 4720,
+"endMs": 5127,
+"phrase": 2
+},
+{
+"text": "اللهُ",
+"startMs": 5127,
+"endMs": 5430,
+"phrase": 2
+},
+{
+"text": "عليه",
+"startMs": 5430,
+"endMs": 5970,
+"phrase": 2
+},
+{
+"text": "شملَه",
+"startMs": 5970,
+"endMs": 6350,
+"phrase": 2
+},
+{
+"text": "وأتتْه",
+"startMs": 6350,
+"endMs": 6910,
+"phrase": 3
+},
+{
+"text": "الدنيا",
+"startMs": 6910,
+"endMs": 7913,
+"phrase": 3
+},
+{
+"text": "وهي",
+"startMs": 7913,
+"endMs": 8330,
+"phrase": 3
+},
+{
+"text": "راغمة",
+"startMs": 8330,
+"endMs": 9050,
+"phrase": 3
+},
+{
+"text": "ومن",
+"startMs": 9050,
+"endMs": 9460,
+"phrase": 4
+},
+{
+"text": "كانت",
+"startMs": 9460,
+"endMs": 9800,
+"phrase": 4
+},
+{
+"text": "الدنيا",
+"startMs": 9800,
+"endMs": 10800,
+"phrase": 4
+},
+{
+"text": "همَّه",
+"startMs": 10800,
+"endMs": 11050,
+"phrase": 4
+},
+{
+"text": "جعل",
+"startMs": 11050,
+"endMs": 11428,
+"phrase": 5
+},
+{
+"text": "اللهُ",
+"startMs": 11428,
+"endMs": 12020,
+"phrase": 5
+},
+{
+"text": "فقرَه",
+"startMs": 12020,
+"endMs": 12510,
+"phrase": 5
+},
+{
+"text": "بين",
+"startMs": 12510,
+"endMs": 12870,
+"phrase": 5
+},
+{
+"text": "عينيه",
+"startMs": 12870,
+"endMs": 13450,
+"phrase": 5
+},
+{
+"text": "وشتَّت",
+"startMs": 13450,
+"endMs": 14030,
+"phrase": 6
+},
+{
+"text": "عليه",
+"startMs": 14030,
+"endMs": 14670,
+"phrase": 6
+},
+{
+"text": "شملَه",
+"startMs": 14670,
+"endMs": 15280,
+"phrase": 6
+},
+{
+"text": "ولم",
+"startMs": 15280,
+"endMs": 15666,
+"phrase": 7
+},
+{
+"text": "يأتِه",
+"startMs": 15666,
+"endMs": 16181,
+"phrase": 7
+},
+{
+"text": "من",
+"startMs": 16181,
+"endMs": 16570,
+"phrase": 7
+},
+{
+"text": "الدنيا",
+"startMs": 16570,
+"endMs": 17300,
+"phrase": 7
+},
+{
+"text": "إلا",
+"startMs": 17300,
+"endMs": 17620,
+"phrase": 7
+},
+{
+"text": "ما",
+"startMs": 17620,
+"endMs": 17800,
+"phrase": 7
+},
+{
+"text": "قُدِّر",
+"startMs": 17800,
+"endMs": 18370,
+"phrase": 7
+},
+{
+"text": "له»",
+"startMs": 18370,
+"endMs": 18500,
+"phrase": 7
+},
+{
+"text": "ولم",
+"startMs": 18500,
+"endMs": 18700,
+"phrase": 8
+},
+{
+"text": "يأتِه",
+"startMs": 18700,
+"endMs": 19350,
+"phrase": 8
+},
+{
+"text": "من",
+"startMs": 19350,
+"endMs": 19562,
+"phrase": 8
+},
+{
+"text": "الدنيا",
+"startMs": 19562,
+"endMs": 20270,
+"phrase": 8
+},
+{
+"text": "إلا",
+"startMs": 20270,
+"endMs": 20624,
+"phrase": 8
+},
+{
+"text": "ما",
+"startMs": 20624,
+"endMs": 20960,
+"phrase": 8
+},
+{
+"text": "قُدِّر",
+"startMs": 20960,
+"endMs": 21080,
+"phrase": 8
+},
+{
+"text": "له",
+"startMs": 21080,
+"endMs": 21450,
+"phrase": 8
+},
+{
+"text": "يا",
+"startMs": 21450,
+"endMs": 21870,
+"phrase": 9
+},
+{
+"text": "الله!",
+"startMs": 21870,
+"endMs": 22750,
+"phrase": 9
+}
+]
+}
