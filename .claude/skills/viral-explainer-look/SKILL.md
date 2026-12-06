@@ -76,7 +76,9 @@ When helping with a video or thumbnail:
    user's brand if one exists.
 2. Describe the style in concrete terms: shape language, outline, level of detail, character design,
    background density.
-3. For thumbnails: one focal subject in an accent color, high contrast, short bold text, readable at small size.
+3. For thumbnails: one focal subject in an accent color, high contrast, short bold text (2–4 words), readable at
+   320×180. Never mid-tone text on a mid-tone background. If faces are off-limits (e.g. Manarat), one big glowing object
+   replaces the face as the focal point. Make 2–3 versions for A/B testing.
 4. Check the draft against the rules above. Flag pure black or white, more than two accents, clutter,
    and drift toward realism.
 5. Be honest that these are patterns, not guarantees. Content and storytelling matter most.

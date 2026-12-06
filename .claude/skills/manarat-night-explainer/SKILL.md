@@ -74,6 +74,12 @@ ffmpeg -i public/voice.wav -ar 16000 v16.wav
 `python3 scripts/align.py public/voice.wav data/phrases.json public/captions.json` (letter-count proportional, snapped
 ±150 ms to RMS dips < 45% of the phrase median, ≥80 ms per word).
 
+## 4b. Hook and format (from YouTube data, see `manarat-rouh/channel-insights.md` in the repo)
+- Shorts: the hook is a 2–5 word question about the viewer's **daily life** («شغل البيت عبادة؟» held 62% vs 26–39%).
+  For a story clip, lead with the lesson for today, not the historical name. Promise in the first 1–2 s («بنية واحدة بس»).
+- Long clips: state the question and promise the answer in the first 15 s; a visual change every 4–8 s; cut a 30–55 s Short
+  from the strongest everyday moment.
+
 ## 5. Plan 8–10 scenes (one idea each, every beat on a spoken word)
 Use `wt(word, nth)` — searches stripped words (no tashkeel), throws if missing; check substrings
 («المعاني» contains «معاني» → nth). Proven ideas:
@@ -112,8 +118,15 @@ replace the scenes and the beat table `B`. Set `DUR` in `Root.tsx`. Rules:
 4. Encode: `ffmpeg -framerate 30 -i seq/element-%04d.jpeg -i public/voice.wav -map 0:v -map 1:a -c:v libx264 -preset veryfast -crf 18 -pix_fmt yuv420p -c:a aac -b:a 192k -shortest -movflags +faststart out/<name>.mp4`
 5. Spot-check 5 frames, confirm audio (volumedetect), cover = `seq/element-0000.jpeg`.
 
+## 7b. Thumbnail and title (long videos and YouTube)
+- 16:9 1280×720: night base, ONE glowing symbolic object (~35–40% of the frame), 2–4 huge words (El Messiri 700,
+  cap height ≥ 18% of the height, ≤ 2 lines), one accent word. No faces, ever: contrast and one focal object do the job a face would.
+- Never mid-tone text on a mid-tone background. Downscale to 320×180 and look: object + words must read.
+- Make 2–3 versions (different object/words) for YouTube "Test & compare".
+- Title ≤ 45 characters before «|», curiosity first; the thumbnail words add to the title, they don't repeat it.
+
 ## 8. Deliver
-Send MP4 + cover, a short scene summary, the uncertain words (with timestamps), and the post caption:
+Send MP4 + cover, 16:9 thumbnail versions, a short scene summary, the uncertain words (with timestamps), and the post caption:
 ```
 [hook line] 🤍
 

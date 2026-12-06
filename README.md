@@ -14,5 +14,6 @@ Personal workspace: the original Know-me website plus Manarat Rouh (منارة �
 | `manarat-rouh/style-gallery/` | Visual style reference images |
 | `manarat-rouh/skill-packages/` | Packaged skills (.zip) for upload to claude.ai |
 | `.claude/skills/` | Same skills, unpacked, so Claude sessions load them automatically |
+| `manarat-rouh/channel-insights.md` | YouTube performance data and the growth rules drawn from it (hooks, thumbnails, titles) |
 | `CLAUDE.md` | Standing rules for Manarat video work (engine, red lines, deliverables) |
 | `index.html`, `css/`, `images/`, `favicon.ico` | Original Know-me website (left in place so the site keeps working) |
