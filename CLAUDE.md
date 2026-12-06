@@ -10,3 +10,4 @@
   Short version: Shorts open on an everyday-life question («شغل البيت عبادة؟»), not a distant story name; long-video thumbnails are
   high-contrast (night base + gold/paper text), one symbolic object + 2–4 big words, no faces (we never use the speaker's face),
   checked at 320×180, 2–3 versions for YouTube A/B; long titles ≤ 45 characters before «|». Log new YouTube numbers there.
+- Don't use vidIQ tools (the user asked not to). For a clip, ask the user to upload the video file.
