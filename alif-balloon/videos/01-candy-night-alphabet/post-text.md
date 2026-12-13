@@ -1,7 +1,5 @@
 # الحروف العربية ثلاثية الأبعاد: من ألف إلى ياء
 
-🔔 اشترك: https://youtube.com/@AlifBalloon?sub_confirmation=1
-
 ## YouTube Shorts
 **العنوان:** الحروف العربية للأطفال 🌈 | من ألف إلى ياء بحروف ثلاثية الأبعاد ملوّنة #shorts
 
@@ -11,6 +9,8 @@
 ٢٨ حرفًا ملوّنًا، ينطق كلَّ حرفٍ صوتٌ واضح، من أَلِف إلى يَاء.
 بدون موسيقى: صوت فقط 🤍
 هذه حروف لغة القرآن، فلنعلّمها لأطفالنا بحبّ.
+
+🔔 اشترك: https://youtube.com/@AlifBalloon?sub_confirmation=1
 
 #الحروف_العربية #تعليم_الأطفال #أطفال #حروف #ألف_باء #arabicalphabet #learnarabic #kidslearning #shorts
 
