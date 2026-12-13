@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from 'react';
-import { AbsoluteFill, Img, continueRender, delayRender, staticFile, useCurrentFrame, useVideoConfig } from 'remotion';
+import { AbsoluteFill, Audio, Img, continueRender, delayRender, staticFile, useCurrentFrame, useVideoConfig } from 'remotion';
 import { ThreeCanvas } from '@remotion/three';
 import { Scene, C, ramp, lerp, back, clamp01 } from './Scene';
 
@@ -108,6 +108,7 @@ export const Video = () => {
   return (
     <AbsoluteFill>
       <style>{fontCss}</style>
+      <Audio src={staticFile('ambience.wav')} />
       <Sky t={t} />
       <ThreeCanvas width={width} height={height} gl={{ alpha: true, antialias: true }} camera={{ fov: 40, position: [0, 0, 12] }}>
         <Scene t={t} />

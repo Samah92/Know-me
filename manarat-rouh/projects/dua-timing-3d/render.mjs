@@ -17,7 +17,7 @@ if (what === 'all' || what === 'stills') {
 }
 if (what === 'all' || what === 'video') {
   const comp = await selectComposition({ ...common, id: 'dua' });
-  const r = await renderMedia({ ...common, composition: comp, codec: 'h264', crf: 18, outputLocation: path.resolve('out/dua.mp4'), muted: true, concurrency: 4,
+  const r = await renderMedia({ ...common, composition: comp, codec: 'h264', audioCodec: 'aac', audioBitrate: '128k', crf: 18, outputLocation: path.resolve('out/dua.mp4'), concurrency: 4,
     onProgress: ({ progress, stitchStage }) => { const p = Math.round(progress * 100); if (p % 25 === 0) console.log(p, stitchStage); } });
   console.log('DONE', JSON.stringify(Object.keys(r||{})));
 }
