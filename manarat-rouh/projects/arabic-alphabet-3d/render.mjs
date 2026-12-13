@@ -16,6 +16,6 @@ if (what === 'frames') {
   }
 } else {
   const comp = await selectComposition({...common, id: 'AlphabetShort'});
-  await renderMedia({...common, composition: comp, codec: 'h264', crf: 18, output: `${out}/arabic-alphabet-3d.mp4`, concurrency: 4, onProgress: ({progress}) => { if (Math.round(progress*100) % 10 === 0) process.stdout.write(` ${Math.round(progress*100)}%`); }});
+  await renderMedia({...common, composition: comp, codec: 'h264', crf: 18, outputLocation: `${out}/arabic-alphabet-3d.mp4`, concurrency: 4, onProgress: ({progress}) => { if (Math.round(progress*100) % 10 === 0) process.stdout.write(` ${Math.round(progress*100)}%`); }});
 }
 console.log('\ndone');
