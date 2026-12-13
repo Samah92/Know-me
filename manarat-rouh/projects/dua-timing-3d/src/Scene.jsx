@@ -15,13 +15,19 @@ export const ramp = (t, a, b) => ease((t - a) / (b - a));
 export const lerp = (a, b, k) => a + (b - a) * k;
 export const back = (x) => { x = clamp01(x); const c1 = 1.70158, c3 = c1 + 1; return 1 + c3 * Math.pow(x - 1, 3) + c1 * Math.pow(x - 1, 2); };
 const rnd = (i) => { const x = Math.sin(i * 9301 + 49297) * 233280; return x - Math.floor(x); };
-// piecewise keyframes: [[t, value], ...] eased between
+// keyframes [[t, value], ...] joined by a monotone cubic: velocity stays continuous through each key
+// (no stop-and-go between moves) and never overshoots; holds still at the first and last key.
 export const kf = (t, keys) => {
+  const n = keys.length;
   if (t <= keys[0][0]) return keys[0][1];
-  for (let i = 1; i < keys.length; i++) {
-    if (t <= keys[i][0]) { const [t0, v0] = keys[i - 1], [t1, v1] = keys[i]; return lerp(v0, v1, ease((t - t0) / (t1 - t0))); }
-  }
-  return keys[keys.length - 1][1];
+  if (t >= keys[n - 1][0]) return keys[n - 1][1];
+  const d = [];
+  for (let i = 0; i < n - 1; i++) d.push((keys[i + 1][1] - keys[i][1]) / (keys[i + 1][0] - keys[i][0]));
+  const m = keys.map((_, i) => (i === 0 || i === n - 1 || d[i - 1] * d[i] <= 0 ? 0 : (2 * d[i - 1] * d[i]) / (d[i - 1] + d[i])));
+  let i = 0; while (t > keys[i + 1][0]) i++;
+  const [t0, v0] = keys[i], [t1, v1] = keys[i + 1], h = t1 - t0, s = (t - t0) / h;
+  const s2 = s * s, s3 = s2 * s;
+  return (2 * s3 - 3 * s2 + 1) * v0 + (s3 - 2 * s2 + s) * h * m[i] + (-2 * s3 + 3 * s2) * v1 + (s3 - s2) * h * m[i + 1];
 };
 
 const useGlowTex = () => useMemo(() => {
@@ -150,12 +156,11 @@ export const Scene = ({ t }) => {
   const cy = kf(t, [[0, -1.2], [2.4, -1.0], [7.6, 1.6], [9.2, -1.4], [13, -1.3], [17.5, 0.2], [25, 0.7]]);
   const cz = kf(t, [[0, 12], [2.4, 11.4], [7.6, 12.5], [9.2, 7.5], [13, 7.2], [17.5, 12.5], [25, 13.2]]);
   const ly = kf(t, [[0, -1.2], [2.4, -0.9], [7.6, 2.4], [9.2, -1.9], [13, -1.7], [17.5, 0.5], [25, 1.1]]);
-  camera.position.set(Math.sin(t * 0.25) * 0.4, cy, cz);
+  camera.position.set(Math.sin(t * 0.2) * 0.3, cy, cz);
   camera.lookAt(0, ly, 0);
 
   // main dua orb: rises, hesitates (hook), then ascends to the sky
-  const oy = kf(t, [[0, -3.2], [1.6, -0.6], [2.6, -0.45], [7.4, 5.2]]);
-  const wob = t < 2.8 ? Math.sin(t * 9) * 0.04 * ramp(t, 1.4, 2) : 0;
+  const oy = kf(t, [[0, -2.35], [1.9, -0.75], [2.9, -0.5], [7.4, 5.2]]);
   const others = useMemo(() => Array.from({ length: 14 }, (_, i) => ({
     x: (rnd(i + 3) - 0.5) * 7, d: 3.0 + rnd(i + 11) * 2.6, z: -1 - rnd(i + 17) * 3, s: 0.45 + rnd(i + 23) * 0.5,
   })), []);
@@ -181,7 +186,7 @@ export const Scene = ({ t }) => {
       <Hill y={-2.7} z={-2.2} color={C.hill1} seed={2.9} amp={0.4} w={20} />
       <Hill y={-3.0} z={-0.4} color={C.hill2} seed={4.4} amp={0.3} />
       {/* the dua */}
-      <Orb tex={tex} position={[wob + lerp(0, 0.5, ramp(t, 2.6, 7.4)), oy, lerp(1, -2, ramp(t, 2.6, 7.4))]} s={lerp(1.1, 0.7, ramp(t, 2.6, 7.4))} o={1 - ramp(t, 8.6, 9.6)} />
+      <Orb tex={tex} position={[lerp(0, 0.5, ramp(t, 2.6, 7.4)), oy, lerp(1.6, -2, ramp(t, 2.4, 7.4))]} s={lerp(1.1, 0.7, ramp(t, 2.6, 7.4))} o={Math.min(clamp01(t / 0.5), 1 - ramp(t, 8.6, 9.6))} />
       {/* other duas, all heard */}
       {others.map((o, i) => {
         const p = ramp(t, 3.4 + i * 0.12, 3.4 + i * 0.12 + o.d);

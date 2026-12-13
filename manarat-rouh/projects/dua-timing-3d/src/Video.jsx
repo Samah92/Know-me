@@ -1,6 +1,7 @@
 import React, { useEffect, useState } from 'react';
 import { AbsoluteFill, Audio, Img, continueRender, delayRender, staticFile, useCurrentFrame, useVideoConfig } from 'remotion';
 import { ThreeCanvas } from '@remotion/three';
+import { useFrame } from '@react-three/fiber';
 import { Scene, C, ramp, lerp, back, clamp01 } from './Scene';
 
 const FONTS = [
@@ -31,7 +32,7 @@ const Line = ({ t, a, b, children, style, out = 0.45 }) => {
   const i = clamp01((t - a) / 0.5), o = 1 - clamp01((t - (b - out)) / out);
   const k = Math.min(i, o);
   if (k <= 0) return null;
-  return <div style={{ opacity: k, transform: `translateY(${(1 - back(i)) * 40}px) scale(${lerp(0.94, 1, i)})`, ...style }}>{children}</div>;
+  return <div style={{ opacity: k, transform: `translateY(${Math.pow(1 - i, 3) * 30}px) scale(${lerp(0.97, 1, 1 - Math.pow(1 - i, 3))})`, ...style }}>{children}</div>;
 };
 
 const ar = { fontFamily: 'El Messiri', fontWeight: 700, color: C.paper, textAlign: 'center', direction: 'rtl', textShadow: '0 6px 0 rgba(0,0,0,.35), 0 0 30px rgba(0,0,0,.5)' };
@@ -100,6 +101,14 @@ export const Texts = ({ t }) => (
   </AbsoluteFill>
 );
 
+// hold the frame until three.js has actually drawn once (avoids a blank/striped first frame per render tab)
+export const GlReady = () => {
+  const [h] = useState(() => delayRender('first GL frame'));
+  const done = React.useRef(false);
+  useFrame(() => { if (!done.current) { done.current = true; requestAnimationFrame(() => continueRender(h)); } });
+  return null;
+};
+
 export const Video = () => {
   useFonts();
   const f = useCurrentFrame();
@@ -112,9 +121,11 @@ export const Video = () => {
       <Sky t={t} />
       <ThreeCanvas width={width} height={height} gl={{ alpha: true, antialias: true }} camera={{ fov: 40, position: [0, 0, 12] }}>
         <Scene t={t} />
+        <GlReady />
       </ThreeCanvas>
       <Texts t={t} />
       <AbsoluteFill style={{ backgroundImage: `url(${staticFile('grain.png')})`, opacity: 0.08, mixBlendMode: 'overlay' }} />
+      <AbsoluteFill style={{ background: C.night0, opacity: 1 - clamp01(t / 0.25) }} />
     </AbsoluteFill>
   );
 };
