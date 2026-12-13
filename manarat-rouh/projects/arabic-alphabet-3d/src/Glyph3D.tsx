@@ -29,12 +29,12 @@ export function glyphGeometry(i: number) {
   return geo;
 }
 
-export const Glyph3D: React.FC<{i: number; color: string; size?: number} & JSX.IntrinsicElements['group']> = ({i, color, size = 1, ...rest}) => {
+export const Glyph3D: React.FC<{i: number; color: string; size?: number; foil?: boolean} & JSX.IntrinsicElements['group']> = ({i, color, size = 1, foil = false, ...rest}) => {
   const geo = useMemo(() => glyphGeometry(i), [i]);
   return (
     <group {...rest}>
       <mesh geometry={geo} scale={size}>
-        <meshPhysicalMaterial color={color} roughness={0.22} metalness={0} clearcoat={1} clearcoatRoughness={0.05} sheen={0.4} sheenColor={'#ffffff'} envMapIntensity={1.1} />
+        {foil ? <meshPhysicalMaterial color={color} metalness={0.3} roughness={0.14} clearcoat={1} clearcoatRoughness={0.03} iridescence={0.25} emissive={color} emissiveIntensity={0.12} envMapIntensity={1.5} /> : <meshPhysicalMaterial color={color} roughness={0.22} metalness={0} clearcoat={1} clearcoatRoughness={0.05} sheen={0.4} sheenColor={'#ffffff'} envMapIntensity={1.1} />}
       </mesh>
     </group>
   );
