@@ -8,8 +8,9 @@ Personal workspace: the original Know-me website plus Manarat Rouh (منارة �
 |---|---|
 | `manarat-rouh/videos/heart-weighed/` | Heart video (normal + anime versions), covers, YouTube thumbnail, captions, YouTube/Facebook post text |
 | `manarat-rouh/videos/ghafla-gilded/` | Gilded dhikr (ghafla) video, cover, caption, YouTube/Facebook post text |
-| `manarat-rouh/videos/iqbal/` | 3D iqbal video: cover, YouTube thumbnail, YouTube/Facebook post text |
+| `manarat-rouh/videos/iqbal/` | 3D iqbal video (MP4), cover, YouTube thumbnail, YouTube/Facebook post text |
 | `manarat-rouh/videos/ghaflat-al-qalb/` | غفلة القلب أثناء الذكر explainer: final video, colour-graded clip, cover |
+| `manarat-rouh/videos/manarat-rouh-videos.docx` | Word doc: every video with covers and post text |
 | `manarat-rouh/projects/ghaflat-al-qalb-remotion/` | Remotion source project for the ghaflat al-qalb explainer |
 | `manarat-rouh/style-gallery/` | Visual style reference images |
 | `manarat-rouh/skill-packages/` | Packaged skills (.zip) for upload to claude.ai |
