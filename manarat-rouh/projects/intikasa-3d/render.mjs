@@ -7,7 +7,7 @@ const serveUrl = await bundle({ entryPoint: path.resolve('src/index.jsx') });
 const common = { serveUrl, browserExecutable: '/usr/bin/google-chrome', chromeMode: 'chrome-for-testing', chromiumOptions: { gl: 'swangle' } };
 if (what === 'probe') {
   const comp = await selectComposition({ ...common, id: 'main' });
-  for (const f of frames.split(',')) await renderStill({ ...common, composition: comp, frame: +f, output: `out/probe-${f}.png`, scale: 0.5 });
+  for (const f of frames.split(',')) await renderStill({ ...common, composition: comp, frame: +f, output: `out/fix-${f}.png`, scale: +(process.env.SCALE||0.5) });
 }
 if (what === 'all' || what === 'stills') {
   for (const [id, ext] of [['cover', 'jpg'], ['thumb', 'jpg']]) {
