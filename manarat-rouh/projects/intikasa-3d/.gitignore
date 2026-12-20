@@ -1,0 +1,5 @@
+node_modules/
+seq/
+out/
+*.log
+public/voice.wav
