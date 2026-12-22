@@ -109,6 +109,10 @@ replace the scenes and the beat table `B`. Set `DUR` in `Root.tsx`. Rules:
    `npx remotion render src/index.ts Main seq --sequence --image-format=jpeg --jpeg-quality=95 --concurrency=3 <browser flags> --log=error`
 3. `python3 scripts/glitch.py seq` → re-render flagged frames with `stills.mjs <frames> fix 1`, replace, rescan.
    Frames that re-render identical (mean diff < 1) are real animation, not glitches.
+   **three.js (`@remotion/three`) renders:** ~10% of sequence frames can come back *tiled* (the top-left block repeated in a grid)
+   and `glitch.py` drowns in false positives from 3D motion. Run `python3 scripts/tiled.py seq` instead (top-left brand block
+   vs. the same block 380 px lower: tiled ≈ 0.7, normal > 10), re-render exactly those frames with `stills.mjs <frames> fix 1`
+   (single stills come out clean), copy them over `seq/element-NNNN.jpeg`, and rerun until it reports 0.
 4. Encode: `ffmpeg -framerate 30 -i seq/element-%04d.jpeg -i public/voice.wav -map 0:v -map 1:a -c:v libx264 -preset veryfast -crf 18 -pix_fmt yuv420p -c:a aac -b:a 192k -shortest -movflags +faststart out/<name>.mp4`
 5. Spot-check 5 frames, confirm audio (volumedetect), cover = `seq/element-0000.jpeg`.
 

@@ -1,0 +1,2961 @@
+{
+"phrases": [
+{
+"start": 0.82,
+"end": 3.9,
+"spk": "s",
+"text": "الله تعالى يوم القيامة سيُعاتِب العبد منّا، يعني",
+"en": "On the Day of Resurrection, Allah will reproach the servant…"
+},
+{
+"start": 3.91,
+"end": 6.93,
+"spk": "s",
+"text": "عتابٌ ربّانيٌّ لطيف، هذا في الصحيح، يعني يقول:",
+"en": "a gentle, divine reproach. It is in the Sahih. He says:"
+},
+{
+"start": 7.37,
+"end": 12.87,
+"spk": "s",
+"text": "وتأمّلوا: «عبدي، استطعمتُك فلم تُطعِمني»",
+"en": "Reflect: “My servant, I asked you for food, and you did not feed Me.”"
+},
+{
+"start": 12.87,
+"end": 17.29,
+"spk": "s",
+"text": "فالعبد يقول: ربِّ، وكيف أُطعِمُك وأنت ربُّ العالمين؟",
+"en": "The servant says: “My Lord, how could I feed You, and You are the Lord of the worlds?”"
+},
+{
+"start": 17.35,
+"end": 20.54,
+"spk": "s",
+"text": "هل الله تعالى يُطعَم؟ أعوذ بالله! الله تعالى يُطعَم؟",
+"en": "Is Allah fed? God forbid!"
+},
+{
+"start": 20.54,
+"end": 21.85,
+"spk": "s",
+"text": "وهو يُطعِم ولا يُطعَم.",
+"en": "He feeds, and is not fed."
+},
+{
+"start": 21.86,
+"end": 24.4,
+"spk": "s",
+"text": "طيّب، فالعبد استغرب، يقول: ربِّ، وكيف أُطعِمُك",
+"en": "So the servant is surprised: “My Lord, how could I feed You,"
+},
+{
+"start": 24.62,
+"end": 27.26,
+"spk": "s",
+"text": "وأنت ربُّ العالمين؟ فيقول:",
+"en": "and You are the Lord of the worlds?” He says:"
+},
+{
+"start": 27.26,
+"end": 30.4,
+"spk": "s",
+"text": "«استطعمك عبدي فلانٌ فلم تُطعِمه،",
+"en": "“My servant so-and-so asked you for food, and you did not feed him."
+},
+{
+"start": 30.7,
+"end": 33.63,
+"spk": "s",
+"text": "أما علمتَ أنك لو أطعمتَه لوجدتَ ذلك عندي؟»",
+"en": "Did you not know that had you fed him, you would have found that with Me?”"
+},
+{
+"start": 33.7,
+"end": 36.94,
+"spk": "s",
+"text": "يعني أنك لو أطعمتَ هذا العبد الذي استطعمك،",
+"en": "Meaning: had you fed this servant who asked you,"
+},
+{
+"start": 36.94,
+"end": 40.06,
+"spk": "s",
+"text": "الذي طلب منك الطعام، لوجدتَ هذا الثواب عندي.",
+"en": "who asked you for food, you would find its reward with Me."
+},
+{
+"start": 40.11,
+"end": 42.21,
+"spk": "s",
+"text": "واضح هذا الكلام؟ طيّب. «عبدي،",
+"en": "Clear? Good. “My servant,"
+},
+{
+"start": 42.54,
+"end": 46.72,
+"spk": "s",
+"text": "استسقيتُك فلم تَسقِني»، الشخص الذي طلب الماء.",
+"en": "I asked you for water, and you did not give Me drink.” The one who asked for water."
+},
+{
+"start": 47.28,
+"end": 50.58,
+"spk": "s",
+"text": "فيقول العبد: ربِّ، وكيف أَسقيك وأنت ربُّ العالمين؟",
+"en": "The servant says: “My Lord, how could I give You drink, and You are the Lord of the worlds?”"
+},
+{
+"start": 51.02,
+"end": 53.23,
+"spk": "s",
+"text": "يقول: «استسقاك عبدي فلانٌ فلم تَسقِه،",
+"en": "He says: “My servant so-and-so asked you for water, and you did not give him."
+},
+{
+"start": 53.9,
+"end": 57.51,
+"spk": "s",
+"text": "أما علمتَ أنك لو سقيتَه لوجدتَ ذلك عندي؟»",
+"en": "Did you not know that had you given him drink, you would have found that with Me?”"
+},
+{
+"start": 57.56,
+"end": 59.05,
+"spk": "s",
+"text": "التالتة بقى، مهمة جدًا:",
+"en": "Now the third. Very important:"
+},
+{
+"start": 59.19,
+"end": 62.39,
+"spk": "s",
+"text": "«عبدي، مرضتُ فلم تَعُدني»",
+"en": "“My servant, I was ill, and you did not visit Me.”"
+},
+{
+"start": 62.58,
+"end": 65.84,
+"spk": "s",
+"text": "مرض؟! هذا يعني نقص.",
+"en": "Ill?! That would mean a deficiency."
+},
+{
+"start": 65.93,
+"end": 69.34,
+"spk": "s",
+"text": "فالعبد يقول: وكيف أعودك وأنت ربُّ العالمين؟",
+"en": "The servant says: “How could I visit You, and You are the Lord of the worlds?”"
+},
+{
+"start": 69.83,
+"end": 73.15,
+"spk": "s",
+"text": "فيقول الله تعالى له: «مرض عبدي فلانٌ",
+"en": "Allah says to him: “My servant so-and-so was ill,"
+},
+{
+"start": 73.34,
+"end": 77.58,
+"spk": "s",
+"text": "فلم تَعُده، أما علمتَ أنك لو عُدتَه لوجدتني عنده؟»",
+"en": "and you did not visit him. Did you not know that had you visited him, you would have found Me with him?”"
+},
+{
+"start": 77.64,
+"end": 83.64,
+"spk": "s",
+"text": "الفرق بين الثلاثة؟ في الأولى والتانية قال:",
+"en": "The difference between the three? In the first and second He said:"
+},
+{
+"start": 83.64,
+"end": 86.01,
+"spk": "s",
+"text": "«لوجدتَ ذلك عندي»، أي الثواب.",
+"en": "“you would have found that with Me”, meaning the reward."
+},
+{
+"start": 86.41,
+"end": 89.09,
+"spk": "s",
+"text": "عند المرض؟ «لوجدتني عنده».",
+"en": "With illness? “You would have found Me with him.”"
+},
+{
+"start": 89.17,
+"end": 93.67,
+"spk": "s",
+"text": "وطبعًا كما قلنا: الله تعالى على عرشه، بائنٌ من خلقه،",
+"en": "Of course, as we said: Allah is above His Throne, distinct from His creation,"
+},
+{
+"start": 93.94,
+"end": 97.56,
+"spk": "s",
+"text": "لكن هنا معنى جميل جدًا: أن العبد عند البلاء",
+"en": "but here is a beautiful meaning: in affliction, the servant"
+},
+{
+"start": 97.59,
+"end": 99.73,
+"spk": "s",
+"text": "له معيّةٌ خاصّة من الله سبحانه وتعالى،",
+"en": "has a special closeness (ma‘iyyah) from Allah, Glorified and Exalted,"
+},
+{
+"start": 99.81,
+"end": 102.53,
+"spk": "s",
+"text": "سبحان الله، فقط إذا صبر.",
+"en": "Subhan Allah, but only if he is patient."
+},
+{
+"start": 102.87,
+"end": 105.68,
+"spk": "s",
+"text": "لذلك عندنا كلمة جميلة جدًا يذكرها أهل العلم،",
+"en": "That is why the scholars mention a beautiful saying:"
+},
+{
+"start": 105.83,
+"end": 110.3,
+"spk": "s",
+"text": "يقول: «والله عند المنكسرة قلوبهم لأجله»",
+"en": "“Allah is with those whose hearts are broken for His sake.”"
+},
+{
+"start": 110.84,
+"end": 116.24,
+"spk": "s",
+"text": "مرة أخرى: «والله عند المنكسرة قلوبهم لأجله»",
+"en": "Once more: “Allah is with those whose hearts are broken for His sake.”"
+},
+{
+"start": 116.24,
+"end": 120.76,
+"spk": "s",
+"text": "كل من انكسر قلبه لبلاءٍ وقع عليه من الله فصبر،",
+"en": "Everyone whose heart broke under a trial from Allah, and was patient,"
+},
+{
+"start": 120.8,
+"end": 121.63,
+"spk": "s",
+"text": "كان الله معه.",
+"en": "Allah was with him."
+},
+{
+"start": 121.63,
+"end": 123.62,
+"spk": "s",
+"text": "طيّب، أنا لما يقع عليّ البلاء",
+"en": "So when affliction falls on me,"
+},
+{
+"start": 124.44,
+"end": 126.84,
+"spk": "s",
+"text": "ما معنى ربنا معايا لما أصبر؟",
+"en": "what does it mean that my Lord is with me when I am patient?"
+},
+{
+"start": 126.84,
+"end": 131.1,
+"spk": "s",
+"text": "ربنا عزّ وجلّ يقول: ﴿وَمَن يُؤْمِن بِاللَّهِ يَهْدِ قَلْبَهُ﴾",
+"en": "Allah says: “Whoever believes in Allah, He guides his heart.” (64:11)"
+},
+{
+"start": 131.71,
+"end": 134.62,
+"spk": "s",
+"text": "ممكن تبقى المصيبة كبيرة جدًا جدًا،",
+"en": "The calamity may be very, very great,"
+},
+{
+"start": 134.94,
+"end": 138.84,
+"spk": "s",
+"text": "مَن الذي يُنزل عليك السكينة؟ مَن الذي يربط على قلبك؟",
+"en": "who sends tranquillity down upon you? Who binds your heart firm?"
+},
+{
+"start": 139.25,
+"end": 143.7,
+"spk": "s",
+"text": "مَن الذي يجعلك تقول: ﴿إِنَّا لِلَّهِ وَإِنَّا إِلَيْهِ رَاجِعُونَ﴾؟",
+"en": "Who makes you say: “To Allah we belong, and to Him we return”? (2:156)"
+},
+{
+"start": 143.79,
+"end": 147.96,
+"spk": "s",
+"text": "على فكرة: لم يصبر مَن صبر بنفسه.",
+"en": "By the way: no one is patient by his own strength."
+},
+{
+"start": 148.46,
+"end": 150.29,
+"spk": "s",
+"text": "ماذا قال الله تبارك وتعالى؟",
+"en": "What did Allah, Blessed and Exalted, say?"
+},
+{
+"start": 150.53,
+"end": 153.37,
+"spk": "s",
+"text": "قال: ﴿وَمَا صَبْرُكَ إِلَّا بِاللَّهِ﴾",
+"en": "“And your patience is only through Allah.” (16:127)"
+},
+{
+"start": 153.38,
+"end": 154.95,
+"spk": "s",
+"text": "أنت لن تصبر إلا بربك.",
+"en": "You will only be patient through your Lord."
+},
+{
+"start": 155.15,
+"end": 157.67,
+"spk": "s",
+"text": "فالعبد هو يريد أن يصبر فعلًا،",
+"en": "The servant truly wants to be patient,"
+},
+{
+"start": 158.05,
+"end": 161.26,
+"spk": "s",
+"text": "وهو موقنٌ أنه محضُ عبدٍ لله.",
+"en": "certain that he is nothing but a servant of Allah."
+},
+{
+"start": 161.35,
+"end": 164.76,
+"spk": "s",
+"text": "يعني ما معنى ﴿إِنَّا لِلَّهِ وَإِنَّا إِلَيْهِ رَاجِعُونَ﴾؟",
+"en": "What does “To Allah we belong, and to Him we return” mean?"
+},
+{
+"start": 164.77,
+"end": 166.55,
+"spk": "s",
+"text": "«إنّا لله» يعني: إنّا مِلكٌ له.",
+"en": "“To Allah we belong” means: we are His property."
+},
+{
+"start": 167.12,
+"end": 171.35,
+"spk": "s",
+"text": "لا… عندما تستشعر أنك لا تملك،",
+"en": "When you truly feel that you own nothing,"
+},
+{
+"start": 171.36,
+"end": 174.16,
+"spk": "s",
+"text": "يعني شاهدُ ذلك يعني:",
+"en": "the proof of that:"
+},
+{
+"start": 174.25,
+"end": 177.25,
+"spk": "s",
+"text": "سيدنا أبو طلحة لما مات ابنه،",
+"en": "When the son of Abu Talha died,"
+},
+{
+"start": 177.66,
+"end": 180.6,
+"spk": "s",
+"text": "ماذا قالت زوجته أم سُليم؟",
+"en": "what did his wife, Umm Sulaym, say?"
+},
+{
+"start": 180.83,
+"end": 187.17,
+"spk": "s",
+"text": "قالت: إن ابنك كان عاريّةَ الله، وقد استردّ الله وديعته.",
+"en": "She said: your son was a loan from Allah, and Allah has taken back His trust."
+},
+{
+"start": 187.28,
+"end": 190.69,
+"spk": "s",
+"text": "أنا عندما أوقن أن صحتي عاريّة الله،",
+"en": "When I am certain that my health is a loan from Allah,"
+},
+{
+"start": 191.2,
+"end": 194.64,
+"spk": "s",
+"text": "أن ولدي عاريّة الله، أن مالي عاريّة الله،",
+"en": "my child is a loan from Allah, my wealth is a loan from Allah,"
+},
+{
+"start": 194.96,
+"end": 198.25,
+"spk": "s",
+"text": "أن مركزي الاجتماعي عاريّة الله، أن كل ما أملكه",
+"en": "my status is a loan from Allah, that everything I have…"
+},
+{
+"start": 199.09,
+"end": 201.26,
+"spk": "s",
+"text": "أنت لا تملكه، مَن الذي أعطاك؟",
+"en": "You don't own it. Who gave it to you?"
+},
+{
+"start": 201.62,
+"end": 204.11,
+"spk": "s",
+"text": "أعطاك شيئًا لتحمده،",
+"en": "He gave you something so you would praise Him,"
+},
+{
+"start": 204.74,
+"end": 208.88,
+"spk": "s",
+"text": "وأخذه منك لتصبر وترضى عنه سبحانه وتعالى.",
+"en": "and took it so you would be patient and content with Him."
+},
+{
+"start": 208.88,
+"end": 213.52,
+"spk": "s",
+"text": "فإن صبرت: ﴿إِنَّمَا يُوَفَّى الصَّابِرُونَ أَجْرَهُم بِغَيْرِ حِسَابٍ﴾",
+"en": "If you are patient: “Only the patient will be given their reward without measure.” (39:10)"
+},
+{
+"start": 213.73,
+"end": 216.89,
+"spk": "s",
+"text": "هذا فضلًا عن أن العبد أصلًا يوقن أن الله عزّ وجلّ",
+"en": "Beyond that, the servant is certain that Allah"
+},
+{
+"start": 217.56,
+"end": 218.95,
+"spk": "s",
+"text": "يقدّر لعبده الخير.",
+"en": "decrees good for His servant."
+}
+],
+"words": [
+{
+"text": "الله",
+"startMs": 820,
+"endMs": 1070,
+"phrase": 0
+},
+{
+"text": "تعالى",
+"startMs": 1070,
+"endMs": 1420,
+"phrase": 0
+},
+{
+"text": "يوم",
+"startMs": 1420,
+"endMs": 1750,
+"phrase": 0
+},
+{
+"text": "القيامة",
+"startMs": 1750,
+"endMs": 2470,
+"phrase": 0
+},
+{
+"text": "سيُعاتِب",
+"startMs": 2470,
+"endMs": 2750,
+"phrase": 0
+},
+{
+"text": "العبد",
+"startMs": 2750,
+"endMs": 3160,
+"phrase": 0
+},
+{
+"text": "منّا،",
+"startMs": 3160,
+"endMs": 3567,
+"phrase": 0
+},
+{
+"text": "يعني",
+"startMs": 3567,
+"endMs": 3900,
+"phrase": 0
+},
+{
+"text": "عتابٌ",
+"startMs": 3910,
+"endMs": 4287,
+"phrase": 1
+},
+{
+"text": "ربّانيٌّ",
+"startMs": 4287,
+"endMs": 4800,
+"phrase": 1
+},
+{
+"text": "لطيف،",
+"startMs": 4800,
+"endMs": 5120,
+"phrase": 1
+},
+{
+"text": "هذا",
+"startMs": 5120,
+"endMs": 5270,
+"phrase": 1
+},
+{
+"text": "في",
+"startMs": 5270,
+"endMs": 5480,
+"phrase": 1
+},
+{
+"text": "الصحيح،",
+"startMs": 5480,
+"endMs": 6175,
+"phrase": 1
+},
+{
+"text": "يعني",
+"startMs": 6175,
+"endMs": 6550,
+"phrase": 1
+},
+{
+"text": "يقول:",
+"startMs": 6550,
+"endMs": 6930,
+"phrase": 1
+},
+{
+"text": "وتأمّلوا:",
+"startMs": 7370,
+"endMs": 8745,
+"phrase": 2
+},
+{
+"text": "«عبدي،",
+"startMs": 8745,
+"endMs": 9530,
+"phrase": 2
+},
+{
+"text": "استطعمتُك",
+"startMs": 9530,
+"endMs": 11102,
+"phrase": 2
+},
+{
+"text": "فلم",
+"startMs": 11102,
+"endMs": 11691,
+"phrase": 2
+},
+{
+"text": "تُطعِمني»",
+"startMs": 11691,
+"endMs": 12870,
+"phrase": 2
+},
+{
+"text": "فالعبد",
+"startMs": 12870,
+"endMs": 13570,
+"phrase": 3
+},
+{
+"text": "يقول:",
+"startMs": 13570,
+"endMs": 14030,
+"phrase": 3
+},
+{
+"text": "ربِّ،",
+"startMs": 14030,
+"endMs": 14490,
+"phrase": 3
+},
+{
+"text": "وكيف",
+"startMs": 14490,
+"endMs": 14770,
+"phrase": 3
+},
+{
+"text": "أُطعِمُك",
+"startMs": 14770,
+"endMs": 15580,
+"phrase": 3
+},
+{
+"text": "وأنت",
+"startMs": 15580,
+"endMs": 16027,
+"phrase": 3
+},
+{
+"text": "ربُّ",
+"startMs": 16027,
+"endMs": 16379,
+"phrase": 3
+},
+{
+"text": "العالمين؟",
+"startMs": 16379,
+"endMs": 17290,
+"phrase": 3
+},
+{
+"text": "هل",
+"startMs": 17350,
+"endMs": 17610,
+"phrase": 4
+},
+{
+"text": "الله",
+"startMs": 17610,
+"endMs": 17730,
+"phrase": 4
+},
+{
+"text": "تعالى",
+"startMs": 17730,
+"endMs": 18430,
+"phrase": 4
+},
+{
+"text": "يُطعَم؟",
+"startMs": 18430,
+"endMs": 18509,
+"phrase": 4
+},
+{
+"text": "أعوذ",
+"startMs": 18509,
+"endMs": 19100,
+"phrase": 4
+},
+{
+"text": "بالله!",
+"startMs": 19100,
+"endMs": 19410,
+"phrase": 4
+},
+{
+"text": "الله",
+"startMs": 19410,
+"endMs": 19764,
+"phrase": 4
+},
+{
+"text": "تعالى",
+"startMs": 19764,
+"endMs": 20330,
+"phrase": 4
+},
+{
+"text": "يُطعَم؟",
+"startMs": 20330,
+"endMs": 20540,
+"phrase": 4
+},
+{
+"text": "وهو",
+"startMs": 20540,
+"endMs": 20820,
+"phrase": 5
+},
+{
+"text": "يُطعِم",
+"startMs": 20820,
+"endMs": 21195,
+"phrase": 5
+},
+{
+"text": "ولا",
+"startMs": 21195,
+"endMs": 21475,
+"phrase": 5
+},
+{
+"text": "يُطعَم.",
+"startMs": 21475,
+"endMs": 21850,
+"phrase": 5
+},
+{
+"text": "طيّب،",
+"startMs": 21860,
+"endMs": 22150,
+"phrase": 6
+},
+{
+"text": "فالعبد",
+"startMs": 22150,
+"endMs": 22660,
+"phrase": 6
+},
+{
+"text": "استغرب،",
+"startMs": 22660,
+"endMs": 23210,
+"phrase": 6
+},
+{
+"text": "يقول:",
+"startMs": 23210,
+"endMs": 23500,
+"phrase": 6
+},
+{
+"text": "ربِّ،",
+"startMs": 23500,
+"endMs": 23580,
+"phrase": 6
+},
+{
+"text": "وكيف",
+"startMs": 23580,
+"endMs": 23900,
+"phrase": 6
+},
+{
+"text": "أُطعِمُك",
+"startMs": 23900,
+"endMs": 24400,
+"phrase": 6
+},
+{
+"text": "وأنت",
+"startMs": 24620,
+"endMs": 25175,
+"phrase": 7
+},
+{
+"text": "ربُّ",
+"startMs": 25175,
+"endMs": 25453,
+"phrase": 7
+},
+{
+"text": "العالمين؟",
+"startMs": 25453,
+"endMs": 26565,
+"phrase": 7
+},
+{
+"text": "فيقول:",
+"startMs": 26565,
+"endMs": 27260,
+"phrase": 7
+},
+{
+"text": "«استطعمك",
+"startMs": 27260,
+"endMs": 28215,
+"phrase": 8
+},
+{
+"text": "عبدي",
+"startMs": 28215,
+"endMs": 28660,
+"phrase": 8
+},
+{
+"text": "فلانٌ",
+"startMs": 28660,
+"endMs": 29340,
+"phrase": 8
+},
+{
+"text": "فلم",
+"startMs": 29340,
+"endMs": 29570,
+"phrase": 8
+},
+{
+"text": "تُطعِمه،",
+"startMs": 29570,
+"endMs": 30400,
+"phrase": 8
+},
+{
+"text": "أما",
+"startMs": 30700,
+"endMs": 30900,
+"phrase": 9
+},
+{
+"text": "علمتَ",
+"startMs": 30900,
+"endMs": 31520,
+"phrase": 9
+},
+{
+"text": "أنك",
+"startMs": 31520,
+"endMs": 31599,
+"phrase": 9
+},
+{
+"text": "لو",
+"startMs": 31599,
+"endMs": 31920,
+"phrase": 9
+},
+{
+"text": "أطعمتَه",
+"startMs": 31920,
+"endMs": 32540,
+"phrase": 9
+},
+{
+"text": "لوجدتَ",
+"startMs": 32540,
+"endMs": 33070,
+"phrase": 9
+},
+{
+"text": "ذلك",
+"startMs": 33070,
+"endMs": 33150,
+"phrase": 9
+},
+{
+"text": "عندي؟»",
+"startMs": 33150,
+"endMs": 33630,
+"phrase": 9
+},
+{
+"text": "يعني",
+"startMs": 33700,
+"endMs": 34200,
+"phrase": 10
+},
+{
+"text": "أنك",
+"startMs": 34200,
+"endMs": 34280,
+"phrase": 10
+},
+{
+"text": "لو",
+"startMs": 34280,
+"endMs": 34680,
+"phrase": 10
+},
+{
+"text": "أطعمتَ",
+"startMs": 34680,
+"endMs": 35060,
+"phrase": 10
+},
+{
+"text": "هذا",
+"startMs": 35060,
+"endMs": 35300,
+"phrase": 10
+},
+{
+"text": "العبد",
+"startMs": 35300,
+"endMs": 35740,
+"phrase": 10
+},
+{
+"text": "الذي",
+"startMs": 35740,
+"endMs": 36390,
+"phrase": 10
+},
+{
+"text": "استطعمك،",
+"startMs": 36390,
+"endMs": 36940,
+"phrase": 10
+},
+{
+"text": "الذي",
+"startMs": 36940,
+"endMs": 37410,
+"phrase": 11
+},
+{
+"text": "طلب",
+"startMs": 37410,
+"endMs": 37710,
+"phrase": 11
+},
+{
+"text": "منك",
+"startMs": 37710,
+"endMs": 37790,
+"phrase": 11
+},
+{
+"text": "الطعام،",
+"startMs": 37790,
+"endMs": 38480,
+"phrase": 11
+},
+{
+"text": "لوجدتَ",
+"startMs": 38480,
+"endMs": 38920,
+"phrase": 11
+},
+{
+"text": "هذا",
+"startMs": 38920,
+"endMs": 39142,
+"phrase": 11
+},
+{
+"text": "الثواب",
+"startMs": 39142,
+"endMs": 39570,
+"phrase": 11
+},
+{
+"text": "عندي.",
+"startMs": 39570,
+"endMs": 40060,
+"phrase": 11
+},
+{
+"text": "واضح",
+"startMs": 40110,
+"endMs": 40580,
+"phrase": 12
+},
+{
+"text": "هذا",
+"startMs": 40580,
+"endMs": 40770,
+"phrase": 12
+},
+{
+"text": "الكلام؟",
+"startMs": 40770,
+"endMs": 41590,
+"phrase": 12
+},
+{
+"text": "طيّب.",
+"startMs": 41590,
+"endMs": 41690,
+"phrase": 12
+},
+{
+"text": "«عبدي،",
+"startMs": 41690,
+"endMs": 42210,
+"phrase": 12
+},
+{
+"text": "استسقيتُك",
+"startMs": 42540,
+"endMs": 43510,
+"phrase": 13
+},
+{
+"text": "فلم",
+"startMs": 43510,
+"endMs": 44060,
+"phrase": 13
+},
+{
+"text": "تَسقِني»،",
+"startMs": 44060,
+"endMs": 44700,
+"phrase": 13
+},
+{
+"text": "الشخص",
+"startMs": 44700,
+"endMs": 45120,
+"phrase": 13
+},
+{
+"text": "الذي",
+"startMs": 45120,
+"endMs": 45570,
+"phrase": 13
+},
+{
+"text": "طلب",
+"startMs": 45570,
+"endMs": 46086,
+"phrase": 13
+},
+{
+"text": "الماء.",
+"startMs": 46086,
+"endMs": 46720,
+"phrase": 13
+},
+{
+"text": "فيقول",
+"startMs": 47280,
+"endMs": 47670,
+"phrase": 14
+},
+{
+"text": "العبد:",
+"startMs": 47670,
+"endMs": 48140,
+"phrase": 14
+},
+{
+"text": "ربِّ،",
+"startMs": 48140,
+"endMs": 48510,
+"phrase": 14
+},
+{
+"text": "وكيف",
+"startMs": 48510,
+"endMs": 48920,
+"phrase": 14
+},
+{
+"text": "أَسقيك",
+"startMs": 48920,
+"endMs": 49310,
+"phrase": 14
+},
+{
+"text": "وأنت",
+"startMs": 49310,
+"endMs": 49500,
+"phrase": 14
+},
+{
+"text": "ربُّ",
+"startMs": 49500,
+"endMs": 49770,
+"phrase": 14
+},
+{
+"text": "العالمين؟",
+"startMs": 49770,
+"endMs": 50580,
+"phrase": 14
+},
+{
+"text": "يقول:",
+"startMs": 51020,
+"endMs": 51490,
+"phrase": 15
+},
+{
+"text": "«استسقاك",
+"startMs": 51490,
+"endMs": 52070,
+"phrase": 15
+},
+{
+"text": "عبدي",
+"startMs": 52070,
+"endMs": 52295,
+"phrase": 15
+},
+{
+"text": "فلانٌ",
+"startMs": 52295,
+"endMs": 52500,
+"phrase": 15
+},
+{
+"text": "فلم",
+"startMs": 52500,
+"endMs": 53020,
+"phrase": 15
+},
+{
+"text": "تَسقِه،",
+"startMs": 53020,
+"endMs": 53230,
+"phrase": 15
+},
+{
+"text": "أما",
+"startMs": 53900,
+"endMs": 54290,
+"phrase": 16
+},
+{
+"text": "علمتَ",
+"startMs": 54290,
+"endMs": 54760,
+"phrase": 16
+},
+{
+"text": "أنك",
+"startMs": 54760,
+"endMs": 55100,
+"phrase": 16
+},
+{
+"text": "لو",
+"startMs": 55100,
+"endMs": 55520,
+"phrase": 16
+},
+{
+"text": "سقيتَه",
+"startMs": 55520,
+"endMs": 56040,
+"phrase": 16
+},
+{
+"text": "لوجدتَ",
+"startMs": 56040,
+"endMs": 56650,
+"phrase": 16
+},
+{
+"text": "ذلك",
+"startMs": 56650,
+"endMs": 57010,
+"phrase": 16
+},
+{
+"text": "عندي؟»",
+"startMs": 57010,
+"endMs": 57510,
+"phrase": 16
+},
+{
+"text": "التالتة",
+"startMs": 57560,
+"endMs": 58173,
+"phrase": 17
+},
+{
+"text": "بقى،",
+"startMs": 58173,
+"endMs": 58436,
+"phrase": 17
+},
+{
+"text": "مهمة",
+"startMs": 58436,
+"endMs": 58860,
+"phrase": 17
+},
+{
+"text": "جدًا:",
+"startMs": 58860,
+"endMs": 59050,
+"phrase": 17
+},
+{
+"text": "«عبدي،",
+"startMs": 59190,
+"endMs": 59989,
+"phrase": 18
+},
+{
+"text": "مرضتُ",
+"startMs": 59989,
+"endMs": 60790,
+"phrase": 18
+},
+{
+"text": "فلم",
+"startMs": 60790,
+"endMs": 61390,
+"phrase": 18
+},
+{
+"text": "تَعُدني»",
+"startMs": 61390,
+"endMs": 62390,
+"phrase": 18
+},
+{
+"text": "مرض؟!",
+"startMs": 62580,
+"endMs": 63470,
+"phrase": 19
+},
+{
+"text": "هذا",
+"startMs": 63470,
+"endMs": 64030,
+"phrase": 19
+},
+{
+"text": "يعني",
+"startMs": 64030,
+"endMs": 65087,
+"phrase": 19
+},
+{
+"text": "نقص.",
+"startMs": 65087,
+"endMs": 65840,
+"phrase": 19
+},
+{
+"text": "فالعبد",
+"startMs": 65930,
+"endMs": 66500,
+"phrase": 20
+},
+{
+"text": "يقول:",
+"startMs": 66500,
+"endMs": 66910,
+"phrase": 20
+},
+{
+"text": "وكيف",
+"startMs": 66910,
+"endMs": 67270,
+"phrase": 20
+},
+{
+"text": "أعودك",
+"startMs": 67270,
+"endMs": 67740,
+"phrase": 20
+},
+{
+"text": "وأنت",
+"startMs": 67740,
+"endMs": 68380,
+"phrase": 20
+},
+{
+"text": "ربُّ",
+"startMs": 68380,
+"endMs": 68460,
+"phrase": 20
+},
+{
+"text": "العالمين؟",
+"startMs": 68460,
+"endMs": 69340,
+"phrase": 20
+},
+{
+"text": "فيقول",
+"startMs": 69830,
+"endMs": 70370,
+"phrase": 21
+},
+{
+"text": "الله",
+"startMs": 70370,
+"endMs": 70936,
+"phrase": 21
+},
+{
+"text": "تعالى",
+"startMs": 70936,
+"endMs": 71470,
+"phrase": 21
+},
+{
+"text": "له:",
+"startMs": 71470,
+"endMs": 71700,
+"phrase": 21
+},
+{
+"text": "«مرض",
+"startMs": 71700,
+"endMs": 72166,
+"phrase": 21
+},
+{
+"text": "عبدي",
+"startMs": 72166,
+"endMs": 72540,
+"phrase": 21
+},
+{
+"text": "فلانٌ",
+"startMs": 72540,
+"endMs": 73150,
+"phrase": 21
+},
+{
+"text": "فلم",
+"startMs": 73340,
+"endMs": 73680,
+"phrase": 22
+},
+{
+"text": "تَعُده،",
+"startMs": 73680,
+"endMs": 74290,
+"phrase": 22
+},
+{
+"text": "أما",
+"startMs": 74290,
+"endMs": 74660,
+"phrase": 22
+},
+{
+"text": "علمتَ",
+"startMs": 74660,
+"endMs": 75085,
+"phrase": 22
+},
+{
+"text": "أنك",
+"startMs": 75085,
+"endMs": 75310,
+"phrase": 22
+},
+{
+"text": "لو",
+"startMs": 75310,
+"endMs": 75770,
+"phrase": 22
+},
+{
+"text": "عُدتَه",
+"startMs": 75770,
+"endMs": 76300,
+"phrase": 22
+},
+{
+"text": "لوجدتني",
+"startMs": 76300,
+"endMs": 77150,
+"phrase": 22
+},
+{
+"text": "عنده؟»",
+"startMs": 77150,
+"endMs": 77580,
+"phrase": 22
+},
+{
+"text": "الفرق",
+"startMs": 77640,
+"endMs": 78522,
+"phrase": 23
+},
+{
+"text": "بين",
+"startMs": 78522,
+"endMs": 79150,
+"phrase": 23
+},
+{
+"text": "الثلاثة؟",
+"startMs": 79150,
+"endMs": 80180,
+"phrase": 23
+},
+{
+"text": "في",
+"startMs": 80180,
+"endMs": 80510,
+"phrase": 23
+},
+{
+"text": "الأولى",
+"startMs": 80510,
+"endMs": 81610,
+"phrase": 23
+},
+{
+"text": "والتانية",
+"startMs": 81610,
+"endMs": 83110,
+"phrase": 23
+},
+{
+"text": "قال:",
+"startMs": 83110,
+"endMs": 83640,
+"phrase": 23
+},
+{
+"text": "«لوجدتَ",
+"startMs": 83640,
+"endMs": 84310,
+"phrase": 24
+},
+{
+"text": "ذلك",
+"startMs": 84310,
+"endMs": 84720,
+"phrase": 24
+},
+{
+"text": "عندي»،",
+"startMs": 84720,
+"endMs": 85200,
+"phrase": 24
+},
+{
+"text": "أي",
+"startMs": 85200,
+"endMs": 85320,
+"phrase": 24
+},
+{
+"text": "الثواب.",
+"startMs": 85320,
+"endMs": 86010,
+"phrase": 24
+},
+{
+"text": "عند",
+"startMs": 86410,
+"endMs": 86833,
+"phrase": 25
+},
+{
+"text": "المرض؟",
+"startMs": 86833,
+"endMs": 87520,
+"phrase": 25
+},
+{
+"text": "«لوجدتني",
+"startMs": 87520,
+"endMs": 88525,
+"phrase": 25
+},
+{
+"text": "عنده».",
+"startMs": 88525,
+"endMs": 89090,
+"phrase": 25
+},
+{
+"text": "وطبعًا",
+"startMs": 89170,
+"endMs": 89820,
+"phrase": 26
+},
+{
+"text": "كما",
+"startMs": 89820,
+"endMs": 90120,
+"phrase": 26
+},
+{
+"text": "قلنا:",
+"startMs": 90120,
+"endMs": 90570,
+"phrase": 26
+},
+{
+"text": "الله",
+"startMs": 90570,
+"endMs": 91030,
+"phrase": 26
+},
+{
+"text": "تعالى",
+"startMs": 91030,
+"endMs": 91600,
+"phrase": 26
+},
+{
+"text": "على",
+"startMs": 91600,
+"endMs": 92010,
+"phrase": 26
+},
+{
+"text": "عرشه،",
+"startMs": 92010,
+"endMs": 92480,
+"phrase": 26
+},
+{
+"text": "بائنٌ",
+"startMs": 92480,
+"endMs": 92959,
+"phrase": 26
+},
+{
+"text": "من",
+"startMs": 92959,
+"endMs": 93280,
+"phrase": 26
+},
+{
+"text": "خلقه،",
+"startMs": 93280,
+"endMs": 93670,
+"phrase": 26
+},
+{
+"text": "لكن",
+"startMs": 93940,
+"endMs": 94180,
+"phrase": 27
+},
+{
+"text": "هنا",
+"startMs": 94180,
+"endMs": 94720,
+"phrase": 27
+},
+{
+"text": "معنى",
+"startMs": 94720,
+"endMs": 95036,
+"phrase": 27
+},
+{
+"text": "جميل",
+"startMs": 95036,
+"endMs": 95600,
+"phrase": 27
+},
+{
+"text": "جدًا:",
+"startMs": 95600,
+"endMs": 95870,
+"phrase": 27
+},
+{
+"text": "أن",
+"startMs": 95870,
+"endMs": 95970,
+"phrase": 27
+},
+{
+"text": "العبد",
+"startMs": 95970,
+"endMs": 96540,
+"phrase": 27
+},
+{
+"text": "عند",
+"startMs": 96540,
+"endMs": 96850,
+"phrase": 27
+},
+{
+"text": "البلاء",
+"startMs": 96850,
+"endMs": 97560,
+"phrase": 27
+},
+{
+"text": "له",
+"startMs": 97590,
+"endMs": 97670,
+"phrase": 28
+},
+{
+"text": "معيّةٌ",
+"startMs": 97670,
+"endMs": 98060,
+"phrase": 28
+},
+{
+"text": "خاصّة",
+"startMs": 98060,
+"endMs": 98420,
+"phrase": 28
+},
+{
+"text": "من",
+"startMs": 98420,
+"endMs": 98500,
+"phrase": 28
+},
+{
+"text": "الله",
+"startMs": 98500,
+"endMs": 98690,
+"phrase": 28
+},
+{
+"text": "سبحانه",
+"startMs": 98690,
+"endMs": 99410,
+"phrase": 28
+},
+{
+"text": "وتعالى،",
+"startMs": 99410,
+"endMs": 99730,
+"phrase": 28
+},
+{
+"text": "سبحان",
+"startMs": 99810,
+"endMs": 100565,
+"phrase": 29
+},
+{
+"text": "الله،",
+"startMs": 100565,
+"endMs": 101210,
+"phrase": 29
+},
+{
+"text": "فقط",
+"startMs": 101210,
+"endMs": 101623,
+"phrase": 29
+},
+{
+"text": "إذا",
+"startMs": 101623,
+"endMs": 102076,
+"phrase": 29
+},
+{
+"text": "صبر.",
+"startMs": 102076,
+"endMs": 102530,
+"phrase": 29
+},
+{
+"text": "لذلك",
+"startMs": 102870,
+"endMs": 103090,
+"phrase": 30
+},
+{
+"text": "عندنا",
+"startMs": 103090,
+"endMs": 103730,
+"phrase": 30
+},
+{
+"text": "كلمة",
+"startMs": 103730,
+"endMs": 103810,
+"phrase": 30
+},
+{
+"text": "جميلة",
+"startMs": 103810,
+"endMs": 104390,
+"phrase": 30
+},
+{
+"text": "جدًا",
+"startMs": 104390,
+"endMs": 104630,
+"phrase": 30
+},
+{
+"text": "يذكرها",
+"startMs": 104630,
+"endMs": 104950,
+"phrase": 30
+},
+{
+"text": "أهل",
+"startMs": 104950,
+"endMs": 105278,
+"phrase": 30
+},
+{
+"text": "العلم،",
+"startMs": 105278,
+"endMs": 105680,
+"phrase": 30
+},
+{
+"text": "يقول:",
+"startMs": 105830,
+"endMs": 106260,
+"phrase": 31
+},
+{
+"text": "«والله",
+"startMs": 106260,
+"endMs": 107040,
+"phrase": 31
+},
+{
+"text": "عند",
+"startMs": 107040,
+"endMs": 107560,
+"phrase": 31
+},
+{
+"text": "المنكسرة",
+"startMs": 107560,
+"endMs": 108630,
+"phrase": 31
+},
+{
+"text": "قلوبهم",
+"startMs": 108630,
+"endMs": 109579,
+"phrase": 31
+},
+{
+"text": "لأجله»",
+"startMs": 109579,
+"endMs": 110300,
+"phrase": 31
+},
+{
+"text": "مرة",
+"startMs": 110840,
+"endMs": 111160,
+"phrase": 32
+},
+{
+"text": "أخرى:",
+"startMs": 111160,
+"endMs": 112030,
+"phrase": 32
+},
+{
+"text": "«والله",
+"startMs": 112030,
+"endMs": 112745,
+"phrase": 32
+},
+{
+"text": "عند",
+"startMs": 112745,
+"endMs": 113330,
+"phrase": 32
+},
+{
+"text": "المنكسرة",
+"startMs": 113330,
+"endMs": 114340,
+"phrase": 32
+},
+{
+"text": "قلوبهم",
+"startMs": 114340,
+"endMs": 115445,
+"phrase": 32
+},
+{
+"text": "لأجله»",
+"startMs": 115445,
+"endMs": 116240,
+"phrase": 32
+},
+{
+"text": "كل",
+"startMs": 116240,
+"endMs": 116410,
+"phrase": 33
+},
+{
+"text": "من",
+"startMs": 116410,
+"endMs": 116756,
+"phrase": 33
+},
+{
+"text": "انكسر",
+"startMs": 116756,
+"endMs": 117480,
+"phrase": 33
+},
+{
+"text": "قلبه",
+"startMs": 117480,
+"endMs": 117918,
+"phrase": 33
+},
+{
+"text": "لبلاءٍ",
+"startMs": 117918,
+"endMs": 118470,
+"phrase": 33
+},
+{
+"text": "وقع",
+"startMs": 118470,
+"endMs": 118930,
+"phrase": 33
+},
+{
+"text": "عليه",
+"startMs": 118930,
+"endMs": 119468,
+"phrase": 33
+},
+{
+"text": "من",
+"startMs": 119468,
+"endMs": 119726,
+"phrase": 33
+},
+{
+"text": "الله",
+"startMs": 119726,
+"endMs": 120170,
+"phrase": 33
+},
+{
+"text": "فصبر،",
+"startMs": 120170,
+"endMs": 120760,
+"phrase": 33
+},
+{
+"text": "كان",
+"startMs": 120800,
+"endMs": 121048,
+"phrase": 34
+},
+{
+"text": "الله",
+"startMs": 121048,
+"endMs": 121450,
+"phrase": 34
+},
+{
+"text": "معه.",
+"startMs": 121450,
+"endMs": 121630,
+"phrase": 34
+},
+{
+"text": "طيّب،",
+"startMs": 121630,
+"endMs": 121880,
+"phrase": 35
+},
+{
+"text": "أنا",
+"startMs": 121880,
+"endMs": 122330,
+"phrase": 35
+},
+{
+"text": "لما",
+"startMs": 122330,
+"endMs": 122410,
+"phrase": 35
+},
+{
+"text": "يقع",
+"startMs": 122410,
+"endMs": 122900,
+"phrase": 35
+},
+{
+"text": "عليّ",
+"startMs": 122900,
+"endMs": 122980,
+"phrase": 35
+},
+{
+"text": "البلاء",
+"startMs": 122980,
+"endMs": 123620,
+"phrase": 35
+},
+{
+"text": "ما",
+"startMs": 124440,
+"endMs": 124658,
+"phrase": 36
+},
+{
+"text": "معنى",
+"startMs": 124658,
+"endMs": 125094,
+"phrase": 36
+},
+{
+"text": "ربنا",
+"startMs": 125094,
+"endMs": 125600,
+"phrase": 36
+},
+{
+"text": "معايا",
+"startMs": 125600,
+"endMs": 126020,
+"phrase": 36
+},
+{
+"text": "لما",
+"startMs": 126020,
+"endMs": 126370,
+"phrase": 36
+},
+{
+"text": "أصبر؟",
+"startMs": 126370,
+"endMs": 126840,
+"phrase": 36
+},
+{
+"text": "ربنا",
+"startMs": 126840,
+"endMs": 127370,
+"phrase": 37
+},
+{
+"text": "عزّ",
+"startMs": 127370,
+"endMs": 127490,
+"phrase": 37
+},
+{
+"text": "وجلّ",
+"startMs": 127490,
+"endMs": 128150,
+"phrase": 37
+},
+{
+"text": "يقول:",
+"startMs": 128150,
+"endMs": 128570,
+"phrase": 37
+},
+{
+"text": "﴿وَمَن",
+"startMs": 128570,
+"endMs": 128870,
+"phrase": 37
+},
+{
+"text": "يُؤْمِن",
+"startMs": 128870,
+"endMs": 129490,
+"phrase": 37
+},
+{
+"text": "بِاللَّهِ",
+"startMs": 129490,
+"endMs": 130168,
+"phrase": 37
+},
+{
+"text": "يَهْدِ",
+"startMs": 130168,
+"endMs": 130680,
+"phrase": 37
+},
+{
+"text": "قَلْبَهُ﴾",
+"startMs": 130680,
+"endMs": 131100,
+"phrase": 37
+},
+{
+"text": "ممكن",
+"startMs": 131710,
+"endMs": 132010,
+"phrase": 38
+},
+{
+"text": "تبقى",
+"startMs": 132010,
+"endMs": 132470,
+"phrase": 38
+},
+{
+"text": "المصيبة",
+"startMs": 132470,
+"endMs": 133300,
+"phrase": 38
+},
+{
+"text": "كبيرة",
+"startMs": 133300,
+"endMs": 133948,
+"phrase": 38
+},
+{
+"text": "جدًا",
+"startMs": 133948,
+"endMs": 134270,
+"phrase": 38
+},
+{
+"text": "جدًا،",
+"startMs": 134270,
+"endMs": 134620,
+"phrase": 38
+},
+{
+"text": "مَن",
+"startMs": 134940,
+"endMs": 135040,
+"phrase": 39
+},
+{
+"text": "الذي",
+"startMs": 135040,
+"endMs": 135555,
+"phrase": 39
+},
+{
+"text": "يُنزل",
+"startMs": 135555,
+"endMs": 135980,
+"phrase": 39
+},
+{
+"text": "عليك",
+"startMs": 135980,
+"endMs": 136480,
+"phrase": 39
+},
+{
+"text": "السكينة؟",
+"startMs": 136480,
+"endMs": 137130,
+"phrase": 39
+},
+{
+"text": "مَن",
+"startMs": 137130,
+"endMs": 137390,
+"phrase": 39
+},
+{
+"text": "الذي",
+"startMs": 137390,
+"endMs": 137560,
+"phrase": 39
+},
+{
+"text": "يربط",
+"startMs": 137560,
+"endMs": 138150,
+"phrase": 39
+},
+{
+"text": "على",
+"startMs": 138150,
+"endMs": 138390,
+"phrase": 39
+},
+{
+"text": "قلبك؟",
+"startMs": 138390,
+"endMs": 138840,
+"phrase": 39
+},
+{
+"text": "مَن",
+"startMs": 139250,
+"endMs": 139520,
+"phrase": 40
+},
+{
+"text": "الذي",
+"startMs": 139520,
+"endMs": 140040,
+"phrase": 40
+},
+{
+"text": "يجعلك",
+"startMs": 140040,
+"endMs": 140730,
+"phrase": 40
+},
+{
+"text": "تقول:",
+"startMs": 140730,
+"endMs": 141157,
+"phrase": 40
+},
+{
+"text": "﴿إِنَّا",
+"startMs": 141157,
+"endMs": 141538,
+"phrase": 40
+},
+{
+"text": "لِلَّهِ",
+"startMs": 141538,
+"endMs": 141920,
+"phrase": 40
+},
+{
+"text": "وَإِنَّا",
+"startMs": 141920,
+"endMs": 142428,
+"phrase": 40
+},
+{
+"text": "إِلَيْهِ",
+"startMs": 142428,
+"endMs": 142937,
+"phrase": 40
+},
+{
+"text": "رَاجِعُونَ﴾؟",
+"startMs": 142937,
+"endMs": 143700,
+"phrase": 40
+},
+{
+"text": "على",
+"startMs": 143790,
+"endMs": 144230,
+"phrase": 41
+},
+{
+"text": "فكرة:",
+"startMs": 144230,
+"endMs": 144960,
+"phrase": 41
+},
+{
+"text": "لم",
+"startMs": 144960,
+"endMs": 145421,
+"phrase": 41
+},
+{
+"text": "يصبر",
+"startMs": 145421,
+"endMs": 146030,
+"phrase": 41
+},
+{
+"text": "مَن",
+"startMs": 146030,
+"endMs": 146509,
+"phrase": 41
+},
+{
+"text": "صبر",
+"startMs": 146509,
+"endMs": 147053,
+"phrase": 41
+},
+{
+"text": "بنفسه.",
+"startMs": 147053,
+"endMs": 147960,
+"phrase": 41
+},
+{
+"text": "ماذا",
+"startMs": 148460,
+"endMs": 148670,
+"phrase": 42
+},
+{
+"text": "قال",
+"startMs": 148670,
+"endMs": 149020,
+"phrase": 42
+},
+{
+"text": "الله",
+"startMs": 149020,
+"endMs": 149300,
+"phrase": 42
+},
+{
+"text": "تبارك",
+"startMs": 149300,
+"endMs": 149880,
+"phrase": 42
+},
+{
+"text": "وتعالى؟",
+"startMs": 149880,
+"endMs": 150290,
+"phrase": 42
+},
+{
+"text": "قال:",
+"startMs": 150530,
+"endMs": 151000,
+"phrase": 43
+},
+{
+"text": "﴿وَمَا",
+"startMs": 151000,
+"endMs": 151590,
+"phrase": 43
+},
+{
+"text": "صَبْرُكَ",
+"startMs": 151590,
+"endMs": 152050,
+"phrase": 43
+},
+{
+"text": "إِلَّا",
+"startMs": 152050,
+"endMs": 152550,
+"phrase": 43
+},
+{
+"text": "بِاللَّهِ﴾",
+"startMs": 152550,
+"endMs": 153370,
+"phrase": 43
+},
+{
+"text": "أنت",
+"startMs": 153380,
+"endMs": 153610,
+"phrase": 44
+},
+{
+"text": "لن",
+"startMs": 153610,
+"endMs": 153890,
+"phrase": 44
+},
+{
+"text": "تصبر",
+"startMs": 153890,
+"endMs": 154263,
+"phrase": 44
+},
+{
+"text": "إلا",
+"startMs": 154263,
+"endMs": 154680,
+"phrase": 44
+},
+{
+"text": "بربك.",
+"startMs": 154680,
+"endMs": 154950,
+"phrase": 44
+},
+{
+"text": "فالعبد",
+"startMs": 155150,
+"endMs": 155970,
+"phrase": 45
+},
+{
+"text": "هو",
+"startMs": 155970,
+"endMs": 156090,
+"phrase": 45
+},
+{
+"text": "يريد",
+"startMs": 156090,
+"endMs": 156524,
+"phrase": 45
+},
+{
+"text": "أن",
+"startMs": 156524,
+"endMs": 156753,
+"phrase": 45
+},
+{
+"text": "يصبر",
+"startMs": 156753,
+"endMs": 157220,
+"phrase": 45
+},
+{
+"text": "فعلًا،",
+"startMs": 157220,
+"endMs": 157670,
+"phrase": 45
+},
+{
+"text": "وهو",
+"startMs": 158050,
+"endMs": 158640,
+"phrase": 46
+},
+{
+"text": "موقنٌ",
+"startMs": 158640,
+"endMs": 159232,
+"phrase": 46
+},
+{
+"text": "أنه",
+"startMs": 159232,
+"endMs": 159860,
+"phrase": 46
+},
+{
+"text": "محضُ",
+"startMs": 159860,
+"endMs": 160210,
+"phrase": 46
+},
+{
+"text": "عبدٍ",
+"startMs": 160210,
+"endMs": 160753,
+"phrase": 46
+},
+{
+"text": "لله.",
+"startMs": 160753,
+"endMs": 161260,
+"phrase": 46
+},
+{
+"text": "يعني",
+"startMs": 161350,
+"endMs": 161804,
+"phrase": 47
+},
+{
+"text": "ما",
+"startMs": 161804,
+"endMs": 162031,
+"phrase": 47
+},
+{
+"text": "معنى",
+"startMs": 162031,
+"endMs": 162486,
+"phrase": 47
+},
+{
+"text": "﴿إِنَّا",
+"startMs": 162486,
+"endMs": 162870,
+"phrase": 47
+},
+{
+"text": "لِلَّهِ",
+"startMs": 162870,
+"endMs": 163270,
+"phrase": 47
+},
+{
+"text": "وَإِنَّا",
+"startMs": 163270,
+"endMs": 163570,
+"phrase": 47
+},
+{
+"text": "إِلَيْهِ",
+"startMs": 163570,
+"endMs": 163970,
+"phrase": 47
+},
+{
+"text": "رَاجِعُونَ﴾؟",
+"startMs": 163970,
+"endMs": 164760,
+"phrase": 47
+},
+{
+"text": "«إنّا",
+"startMs": 164770,
+"endMs": 165066,
+"phrase": 48
+},
+{
+"text": "لله»",
+"startMs": 165066,
+"endMs": 165480,
+"phrase": 48
+},
+{
+"text": "يعني:",
+"startMs": 165480,
+"endMs": 165758,
+"phrase": 48
+},
+{
+"text": "إنّا",
+"startMs": 165758,
+"endMs": 166170,
+"phrase": 48
+},
+{
+"text": "مِلكٌ",
+"startMs": 166170,
+"endMs": 166480,
+"phrase": 48
+},
+{
+"text": "له.",
+"startMs": 166480,
+"endMs": 166560,
+"phrase": 48
+},
+{
+"text": "لا…",
+"startMs": 167120,
+"endMs": 167630,
+"phrase": 49
+},
+{
+"text": "عندما",
+"startMs": 167630,
+"endMs": 168340,
+"phrase": 49
+},
+{
+"text": "تستشعر",
+"startMs": 168340,
+"endMs": 169610,
+"phrase": 49
+},
+{
+"text": "أنك",
+"startMs": 169610,
+"endMs": 170130,
+"phrase": 49
+},
+{
+"text": "لا",
+"startMs": 170130,
+"endMs": 170700,
+"phrase": 49
+},
+{
+"text": "تملك،",
+"startMs": 170700,
+"endMs": 171350,
+"phrase": 49
+},
+{
+"text": "يعني",
+"startMs": 171360,
+"endMs": 171960,
+"phrase": 50
+},
+{
+"text": "شاهدُ",
+"startMs": 171960,
+"endMs": 172853,
+"phrase": 50
+},
+{
+"text": "ذلك",
+"startMs": 172853,
+"endMs": 173413,
+"phrase": 50
+},
+{
+"text": "يعني:",
+"startMs": 173413,
+"endMs": 174160,
+"phrase": 50
+},
+{
+"text": "سيدنا",
+"startMs": 174250,
+"endMs": 175020,
+"phrase": 51
+},
+{
+"text": "أبو",
+"startMs": 175020,
+"endMs": 175290,
+"phrase": 51
+},
+{
+"text": "طلحة",
+"startMs": 175290,
+"endMs": 175940,
+"phrase": 51
+},
+{
+"text": "لما",
+"startMs": 175940,
+"endMs": 176150,
+"phrase": 51
+},
+{
+"text": "مات",
+"startMs": 176150,
+"endMs": 176840,
+"phrase": 51
+},
+{
+"text": "ابنه،",
+"startMs": 176840,
+"endMs": 177250,
+"phrase": 51
+},
+{
+"text": "ماذا",
+"startMs": 177660,
+"endMs": 178278,
+"phrase": 52
+},
+{
+"text": "قالت",
+"startMs": 178278,
+"endMs": 178830,
+"phrase": 52
+},
+{
+"text": "زوجته",
+"startMs": 178830,
+"endMs": 179560,
+"phrase": 52
+},
+{
+"text": "أم",
+"startMs": 179560,
+"endMs": 179981,
+"phrase": 52
+},
+{
+"text": "سُليم؟",
+"startMs": 179981,
+"endMs": 180600,
+"phrase": 52
+},
+{
+"text": "قالت:",
+"startMs": 180830,
+"endMs": 181464,
+"phrase": 53
+},
+{
+"text": "إن",
+"startMs": 181464,
+"endMs": 181670,
+"phrase": 53
+},
+{
+"text": "ابنك",
+"startMs": 181670,
+"endMs": 182530,
+"phrase": 53
+},
+{
+"text": "كان",
+"startMs": 182530,
+"endMs": 182890,
+"phrase": 53
+},
+{
+"text": "عاريّةَ",
+"startMs": 182890,
+"endMs": 183580,
+"phrase": 53
+},
+{
+"text": "الله،",
+"startMs": 183580,
+"endMs": 184317,
+"phrase": 53
+},
+{
+"text": "وقد",
+"startMs": 184317,
+"endMs": 184792,
+"phrase": 53
+},
+{
+"text": "استردّ",
+"startMs": 184792,
+"endMs": 185584,
+"phrase": 53
+},
+{
+"text": "الله",
+"startMs": 185584,
+"endMs": 186219,
+"phrase": 53
+},
+{
+"text": "وديعته.",
+"startMs": 186219,
+"endMs": 187170,
+"phrase": 53
+},
+{
+"text": "أنا",
+"startMs": 187280,
+"endMs": 187510,
+"phrase": 54
+},
+{
+"text": "عندما",
+"startMs": 187510,
+"endMs": 188430,
+"phrase": 54
+},
+{
+"text": "أوقن",
+"startMs": 188430,
+"endMs": 188890,
+"phrase": 54
+},
+{
+"text": "أن",
+"startMs": 188890,
+"endMs": 188970,
+"phrase": 54
+},
+{
+"text": "صحتي",
+"startMs": 188970,
+"endMs": 189690,
+"phrase": 54
+},
+{
+"text": "عاريّة",
+"startMs": 189690,
+"endMs": 190030,
+"phrase": 54
+},
+{
+"text": "الله،",
+"startMs": 190030,
+"endMs": 190690,
+"phrase": 54
+},
+{
+"text": "أن",
+"startMs": 191200,
+"endMs": 191429,
+"phrase": 55
+},
+{
+"text": "ولدي",
+"startMs": 191429,
+"endMs": 191920,
+"phrase": 55
+},
+{
+"text": "عاريّة",
+"startMs": 191920,
+"endMs": 192380,
+"phrase": 55
+},
+{
+"text": "الله،",
+"startMs": 192380,
+"endMs": 192870,
+"phrase": 55
+},
+{
+"text": "أن",
+"startMs": 192870,
+"endMs": 193170,
+"phrase": 55
+},
+{
+"text": "مالي",
+"startMs": 193170,
+"endMs": 193607,
+"phrase": 55
+},
+{
+"text": "عاريّة",
+"startMs": 193607,
+"endMs": 194270,
+"phrase": 55
+},
+{
+"text": "الله،",
+"startMs": 194270,
+"endMs": 194640,
+"phrase": 55
+},
+{
+"text": "أن",
+"startMs": 194960,
+"endMs": 195040,
+"phrase": 56
+},
+{
+"text": "مركزي",
+"startMs": 195040,
+"endMs": 195660,
+"phrase": 56
+},
+{
+"text": "الاجتماعي",
+"startMs": 195660,
+"endMs": 196540,
+"phrase": 56
+},
+{
+"text": "عاريّة",
+"startMs": 196540,
+"endMs": 196870,
+"phrase": 56
+},
+{
+"text": "الله،",
+"startMs": 196870,
+"endMs": 197160,
+"phrase": 56
+},
+{
+"text": "أن",
+"startMs": 197160,
+"endMs": 197427,
+"phrase": 56
+},
+{
+"text": "كل",
+"startMs": 197427,
+"endMs": 197620,
+"phrase": 56
+},
+{
+"text": "ما",
+"startMs": 197620,
+"endMs": 197930,
+"phrase": 56
+},
+{
+"text": "أملكه",
+"startMs": 197930,
+"endMs": 198250,
+"phrase": 56
+},
+{
+"text": "أنت",
+"startMs": 199090,
+"endMs": 199400,
+"phrase": 57
+},
+{
+"text": "لا",
+"startMs": 199400,
+"endMs": 199730,
+"phrase": 57
+},
+{
+"text": "تملكه،",
+"startMs": 199730,
+"endMs": 200090,
+"phrase": 57
+},
+{
+"text": "مَن",
+"startMs": 200090,
+"endMs": 200329,
+"phrase": 57
+},
+{
+"text": "الذي",
+"startMs": 200329,
+"endMs": 200730,
+"phrase": 57
+},
+{
+"text": "أعطاك؟",
+"startMs": 200730,
+"endMs": 201260,
+"phrase": 57
+},
+{
+"text": "أعطاك",
+"startMs": 201620,
+"endMs": 202450,
+"phrase": 58
+},
+{
+"text": "شيئًا",
+"startMs": 202450,
+"endMs": 203060,
+"phrase": 58
+},
+{
+"text": "لتحمده،",
+"startMs": 203060,
+"endMs": 204110,
+"phrase": 58
+},
+{
+"text": "وأخذه",
+"startMs": 204740,
+"endMs": 205367,
+"phrase": 59
+},
+{
+"text": "منك",
+"startMs": 205367,
+"endMs": 205820,
+"phrase": 59
+},
+{
+"text": "لتصبر",
+"startMs": 205820,
+"endMs": 206510,
+"phrase": 59
+},
+{
+"text": "وترضى",
+"startMs": 206510,
+"endMs": 207100,
+"phrase": 59
+},
+{
+"text": "عنه",
+"startMs": 207100,
+"endMs": 207460,
+"phrase": 59
+},
+{
+"text": "سبحانه",
+"startMs": 207460,
+"endMs": 208127,
+"phrase": 59
+},
+{
+"text": "وتعالى.",
+"startMs": 208127,
+"endMs": 208880,
+"phrase": 59
+},
+{
+"text": "فإن",
+"startMs": 208880,
+"endMs": 209230,
+"phrase": 60
+},
+{
+"text": "صبرت:",
+"startMs": 209230,
+"endMs": 209690,
+"phrase": 60
+},
+{
+"text": "﴿إِنَّمَا",
+"startMs": 209690,
+"endMs": 210297,
+"phrase": 60
+},
+{
+"text": "يُوَفَّى",
+"startMs": 210297,
+"endMs": 210813,
+"phrase": 60
+},
+{
+"text": "الصَّابِرُونَ",
+"startMs": 210813,
+"endMs": 211844,
+"phrase": 60
+},
+{
+"text": "أَجْرَهُم",
+"startMs": 211844,
+"endMs": 212450,
+"phrase": 60
+},
+{
+"text": "بِغَيْرِ",
+"startMs": 212450,
+"endMs": 213004,
+"phrase": 60
+},
+{
+"text": "حِسَابٍ﴾",
+"startMs": 213004,
+"endMs": 213520,
+"phrase": 60
+},
+{
+"text": "هذا",
+"startMs": 213730,
+"endMs": 213870,
+"phrase": 61
+},
+{
+"text": "فضلًا",
+"startMs": 213870,
+"endMs": 214362,
+"phrase": 61
+},
+{
+"text": "عن",
+"startMs": 214362,
+"endMs": 214542,
+"phrase": 61
+},
+{
+"text": "أن",
+"startMs": 214542,
+"endMs": 214830,
+"phrase": 61
+},
+{
+"text": "العبد",
+"startMs": 214830,
+"endMs": 215040,
+"phrase": 61
+},
+{
+"text": "أصلًا",
+"startMs": 215040,
+"endMs": 215670,
+"phrase": 61
+},
+{
+"text": "يوقن",
+"startMs": 215670,
+"endMs": 215760,
+"phrase": 61
+},
+{
+"text": "أن",
+"startMs": 215760,
+"endMs": 216077,
+"phrase": 61
+},
+{
+"text": "الله",
+"startMs": 216077,
+"endMs": 216438,
+"phrase": 61
+},
+{
+"text": "عزّ",
+"startMs": 216438,
+"endMs": 216619,
+"phrase": 61
+},
+{
+"text": "وجلّ",
+"startMs": 216619,
+"endMs": 216890,
+"phrase": 61
+},
+{
+"text": "يقدّر",
+"startMs": 217560,
+"endMs": 218060,
+"phrase": 62
+},
+{
+"text": "لعبده",
+"startMs": 218060,
+"endMs": 218560,
+"phrase": 62
+},
+{
+"text": "الخير.",
+"startMs": 218560,
+"endMs": 218950,
+"phrase": 62
+}
+]
+}

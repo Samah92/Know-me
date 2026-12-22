@@ -12,6 +12,7 @@ Personal workspace: the original Know-me website plus Manarat Rouh (منارة �
 | `manarat-rouh/published/ghaflat-al-qalb/` | غفلة القلب أثناء الذكر explainer: final video, colour-graded clip, cover |
 | `manarat-rouh/videos/` | Finished videos not uploaded yet (to schedule) |
 | `manarat-rouh/UPLOAD-STATUS.md` | Checklist: what's waiting to be scheduled and what's published |
+| `manarat-rouh/projects/maridtu-three/` | three.js + Remotion source for the «مرضتُ فلم تَعُدني» video |
 | `manarat-rouh/projects/ghaflat-al-qalb-remotion/` | Remotion source project for the ghaflat al-qalb explainer |
 | `manarat-rouh/style-gallery/` | Visual style reference images |
 | `manarat-rouh/skill-packages/` | Packaged skills (.zip) for upload to claude.ai |

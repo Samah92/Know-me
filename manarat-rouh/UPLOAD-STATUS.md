@@ -7,7 +7,9 @@ When a video goes live, move its folder from `videos/` to `published/` and updat
 
 ## ⏳ Waiting to be scheduled (`videos/`)
 
-None right now.
+| Video | Folder | Ready |
+|---|---|---|
+| Maridtu (3D): «مرضتُ فلم تَعُدني»… والثالثة أعجبها | `videos/maridtu/` | 2026-12-22 |
 
 ## ✅ Published (`published/`)
 
