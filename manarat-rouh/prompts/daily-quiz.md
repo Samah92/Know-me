@@ -1,6 +1,6 @@
 # Daily Islamic quiz video: master prompt
 
-Make today's Manarat Rouh (منارة روح) quiz video: one 9:16 video, 90–110 seconds, Arabic,
+Make today's Manarat Rouh (منارة روح) quiz video: one 9:16 video, about 2 minutes, Arabic,
 with 10 questions: 9 answered and the last one left for the comments.
 Follow `CLAUDE.md` and its red lines. Work straight through and stop only where this prompt says to.
 
@@ -38,6 +38,7 @@ volume/page, the grading and who gave it, and any disagreement found.
 |---|---|
 | 0–2 s | Hook: a challenge tied to today's topic, e.g. «١٠ أسئلة… كم ستجيب منها؟». No logo intro |
 | about 10 s × 9 | One round per question |
+| after question 5, about 11 s | Comment stop: «وصلت إلى النصف!», tap-a-score 0–5, «اكتب نتيجتك من ٥ في التعليقات», then a follow line. Must take one number to answer |
 | last 6–8 s | Question 10, no answer: «اكتب إجابتك في التعليقات، والجواب في فيديو الغد» |
 
 Each round:
@@ -50,6 +51,7 @@ Show progress as «١ / ١٠». Each round must look different: new object, new 
 If yesterday's video left a question open, put its answer and source in today's post text.
 
 ## 4. Look
+- Start from `manarat-rouh/projects/daily-quiz/` (see its README) and change the questions, narration and 3D objects.
 - Engine: three.js in Remotion (versions and render flags in `CLAUDE.md`). All Arabic text is HTML/CSS above the canvas.
 - Night emerald background (`#0c201c` to `#183b33`), cream cards (`#fffaf0`), gold accents (`#d9a520`, `#f3cf6a`).
   No orange gradient, stock photos or subscribe stickers.
