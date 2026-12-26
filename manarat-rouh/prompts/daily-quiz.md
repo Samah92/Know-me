@@ -1,17 +1,17 @@
 # Daily Islamic quiz video: master prompt
 
-Make today's Manarat Rouh (منارة روح) quiz video: one 9:16 video, 45–55 seconds, Arabic,
-with 3 answered questions and 1 question left for the comments.
+Make today's Manarat Rouh (منارة روح) quiz video: one 9:16 video, 90–110 seconds, Arabic,
+with 10 questions: 9 answered and the last one left for the comments.
 Follow `CLAUDE.md` and its red lines. Work straight through and stop only where this prompt says to.
 
 **Settings for today**
 - TOPIC: [leave empty to choose one: Quran, seerah, companions, prophets, fiqh basics, adhkar, Islamic history]
-- LEVEL: question 1 easy, question 2 medium, question 3 hard
-- VOICE: [none | my own recording | AI narrator]
+- LEVEL: start easy and get harder
+- VOICE: [none | my own recording | free Piper voice `ar_JO-kareem-medium` | ai33.pro]
 
 ## 1. Choose the questions
 1. Read `manarat-rouh/quiz/log.csv` (create it if missing: `date,question,answer,source`). Never repeat a question.
-2. Draft 8 candidates. Each has one short question (12 words at most) and 3 short options.
+2. Draft 14 candidates. Each has one short question (12 words at most) and 3 short options.
 3. Wrong options must be plausible, clearly wrong, and spelled correctly. Never make a joke of a prophet or companion.
 4. Prefer questions that teach something surprising over ones everyone knows.
 
@@ -26,27 +26,27 @@ Use the Shamela connector. Memory is not a source.
    («في رواية ابن إسحاق…»). Never show one opinion as the only answer.
 6. Check that the wording is exact, that only one option can be right, and that the options contain no typos.
 7. Check every quotation with the quote-verification tool.
-8. If a question fails any check, replace it. If fewer than 4 pass, draft more. Never lower the standard.
+8. If a question fails any check, replace it. If fewer than 10 pass, draft more. Never lower the standard.
 
 Save `manarat-rouh/quiz/<date>/sources.md`. For each question: the answer, the exact Arabic quote, book, author,
 volume/page, the grading and who gave it, and any disagreement found.
 
-**Stop here:** show me the 4 questions, options, answers and sources. Render only after I approve.
+**Stop here:** show me the 10 questions, options, answers and sources. Render only after I approve.
 
 ## 3. Structure
 | Time | What happens |
 |---|---|
-| 0–2 s | Hook: a challenge tied to today's topic, e.g. «٣ أسئلة… الثالث يُخطئ فيه كثيرون» (only if fair). No logo intro |
-| about 14 s × 3 | One round per question |
-| last 6–8 s | Question 4, no answer: «اكتب إجابتك في التعليقات، والجواب في فيديو الغد» |
+| 0–2 s | Hook: a challenge tied to today's topic, e.g. «١٠ أسئلة… كم ستجيب منها؟». No logo intro |
+| about 10 s × 9 | One round per question |
+| last 6–8 s | Question 10, no answer: «اكتب إجابتك في التعليقات، والجواب في فيديو الغد» |
 
 Each round:
-1. The question appears (about 3 s), with its key word in gold.
-2. The 3 options arrive one after another, then a 5 s countdown.
+1. The question appears (about 2.5 s), with its key word in gold.
+2. The 3 options arrive one after another, then a 3 s countdown.
 3. Reveal: the right option turns green-gold with a check mark, and the others fade.
-4. Proof (3–4 s): one line of explanation and the source, e.g. «سورة النمل: ٢٢». Every answer gets this.
+4. Proof (about 2.5 s): one line of explanation and the source, e.g. «سورة النمل: ٢٢». Every answer gets this.
 
-Show progress as «١ / ٣». Each round must look different: new object, new camera move, new light.
+Show progress as «١ / ١٠». Each round must look different: new object, new camera move, new light.
 If yesterday's video left a question open, put its answer and source in today's post text.
 
 ## 4. Look
@@ -78,4 +78,4 @@ If there is a narrator, it reads each question and answer, never recites Quran, 
 4. Post text for YouTube, Facebook, Instagram and TikTok: hook, the comment question, sources, 5 hashtags at most, starting with #منارة_روح
 5. `sources.md`
 
-Add the 4 questions to `log.csv`, then commit. Tell me plainly about anything that could not be verified.
+Add the 10 questions to `log.csv`, then commit. Tell me plainly about anything that could not be verified.
