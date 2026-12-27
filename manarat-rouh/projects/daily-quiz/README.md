@@ -8,3 +8,7 @@
 5. `node scripts/render.mjs part 0 99999 seq 4`, then encode `seq/` with `out/voice.wav` using ffmpeg.
 
 Transcribe each clip back to check pronunciation. Very short clips can go wrong: add a word or change the ending.
+
+Piper gives a slightly different take each run: keep good takes, and re-record only the bad clips (then refresh `data/durations.json`).
+Episode 1's questions and objects are in git history (`src/content.ts`, `obj` list in `src/World.tsx`); its 3D components are still in `World.tsx`.
+`PREV` in `src/content.ts` is the answer to the previous video's open question.

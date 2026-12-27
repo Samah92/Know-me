@@ -1,8 +1,8 @@
 import React, {useEffect, useState} from 'react';
 import {AbsoluteFill, Audio, Img, Sequence, continueRender, delayRender, interpolate, spring, staticFile, useCurrentFrame, getRemotionEnvironment} from 'remotion';
 import {World, C} from './World';
-import {ROUNDS, HOOK_END, MID, CLIPS, FPS} from './timeline';
-import {QS} from './content';
+import {ROUNDS, HOOK_END, MID, PREV_AT, CLIPS, FPS} from './timeline';
+import {QS, PREV, LEVEL} from './content';
 
 const FONTS: [string, string, string][] = [['El Messiri', '700', 'el-messiri-arabic-700-normal'], ['El MessiriL', '700', 'el-messiri-latin-700-normal'], ['Tajawal', '800', 'tajawal-arabic-800-normal'], ['Tajawal', '500', 'tajawal-arabic-500-normal'], ['Amiri', '700', 'amiri-arabic-700-normal']];
 const useFonts = () => {const [h] = useState(() => delayRender('fonts')); useEffect(() => {Promise.all(FONTS.map(([n, w, f]) => new FontFace(n, `url(${staticFile(`fonts/${f}.woff2`)})`, {weight: w}).load().then(x => (document.fonts as any).add(x)))).then(() => continueRender(h));}, [h]);};
@@ -42,8 +42,8 @@ const RoundUI: React.FC<{n: number}> = ({n}) => {
       {[0, 1, 2].map(i => <Lamp key={i} on={cl(cd, i + 0.72, i + 1, 1, 0)}/>)}
       <div style={{width: 70, textAlign: 'center', fontFamily: MES, fontWeight: 700, fontSize: 84, lineHeight: 1, color: C.goldL, transform: `scale(${1.25 - 0.25 * cl(cd % 1, 0, 0.25)})`}}>{ar(left)}</div></div>}
     {rev && <div style={{position: 'absolute', left: 130, right: 130, top: 1376, height: 160, borderRadius: 28, background: 'rgba(8,24,20,.93)', border: '2px solid rgba(243,207,106,.45)', display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', opacity: cl(frame, r.reveal + 8, r.reveal + 16), transform: `translateY(${cl(frame, r.reveal + 8, r.reveal + 18, 30, 0)}px)`}}>
-      <div style={{fontFamily: q.quran ? 'Amiri' : TAJ, fontWeight: q.quran ? 700 : 800, fontSize: q.quran ? 45 : 40, lineHeight: q.quran ? '88px' : '64px', color: C.paper, whiteSpace: 'nowrap'}}>{q.proof}</div>
-      <div style={{fontFamily: TAJ, fontWeight: 500, fontSize: 36, lineHeight: '48px', color: C.goldL, whiteSpace: 'nowrap'}}>{q.src}</div></div>}
+      <div style={{fontFamily: q.quran ? 'Amiri' : TAJ, fontWeight: q.quran ? 700 : 800, fontSize: q.quran ? 45 : q.proof.length > 40 ? 37 : 40, lineHeight: q.quran ? '88px' : '64px', color: C.paper, whiteSpace: 'nowrap'}}>{q.proof}</div>
+      <div style={{fontFamily: TAJ, fontWeight: 500, fontSize: q.src.length > 38 ? 34 : 36, lineHeight: '48px', color: C.goldL, whiteSpace: 'nowrap'}}>{q.src}</div></div>}
     {last && <>
       <div style={{position: 'absolute', left: 0, right: 0, top: 655, textAlign: 'center', fontFamily: MES, fontWeight: 700, fontSize: 170, lineHeight: 1, color: C.goldL, textShadow: '0 0 40px rgba(243,207,106,.6)', opacity: cl(f, 8, 18), transform: `scale(${1 + 0.05 * Math.sin(f / 9)})`}}>؟</div>
       {frame >= r.aAt - 6 && <div style={{position: 'absolute', left: 130, right: 130, top: 1376, height: 160, borderRadius: 28, background: C.goldL, boxShadow: '0 10px 0 rgba(0,0,0,.3)', display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', color: C.ink, transform: `scale(${0.8 + 0.2 * sp(frame, r.aAt - 6)})`}}>
@@ -55,12 +55,24 @@ const RoundUI: React.FC<{n: number}> = ({n}) => {
 
 const Title: React.FC<{f: number; k?: number}> = ({f, k = 1}) => <div style={{direction: 'rtl', textAlign: 'center', fontFamily: MES, fontWeight: 700, transform: `scale(${k})`}}>
   <div style={{fontSize: 270, lineHeight: 1.05, color: C.goldL, textShadow: '0 10px 0 rgba(0,0,0,.3)'}}>١٠</div>
-  <div style={{fontSize: 108, lineHeight: 1.35, color: C.paper, textShadow: '0 7px 0 rgba(0,0,0,.3)', whiteSpace: 'nowrap'}}>أسئلة إسلامية</div>
-  <div style={{display: 'inline-block', marginTop: 34, padding: '14px 44px 8px', borderRadius: 30, background: C.paper, color: C.ink, fontSize: 68, lineHeight: 1.4, boxShadow: '0 10px 0 rgba(0,0,0,.3)', whiteSpace: 'nowrap', transform: `scale(${1 + 0.02 * Math.sin(f / 7)})`}}>كم ستجيب منها؟</div></div>;
+  <div style={{fontSize: 108, lineHeight: 1.35, color: C.paper, textShadow: '0 7px 0 rgba(0,0,0,.3)', whiteSpace: 'nowrap'}}>أسئلة أصعب</div>
+  <div style={{fontSize: 52, lineHeight: 1.5, color: C.goldL, whiteSpace: 'nowrap'}}>{LEVEL}</div>
+  <div style={{display: 'inline-block', marginTop: 18, padding: '14px 44px 8px', borderRadius: 30, background: C.paper, color: C.ink, fontSize: 68, lineHeight: 1.4, boxShadow: '0 10px 0 rgba(0,0,0,.3)', whiteSpace: 'nowrap', transform: `scale(${1 + 0.02 * Math.sin(f / 7)})`}}>كم ستجيب منها؟</div></div>;
+
+const Prev: React.FC = () => {
+  const frame = useCurrentFrame(), f = frame - PREV_AT.start;
+  return <AbsoluteFill style={{direction: 'rtl', opacity: cl(frame, PREV_AT.end - 7, PREV_AT.end, 1, 0), textAlign: 'center', fontFamily: MES, fontWeight: 700}}>
+    <div style={{position: 'absolute', left: 130, right: 130, top: 290, transform: `scale(${sp(f, 2)})`}}>
+      <div style={{display: 'inline-block', background: C.goldL, color: C.ink, borderRadius: 30, padding: '12px 40px 4px', fontSize: 56, lineHeight: 1.4, whiteSpace: 'nowrap', boxShadow: '0 9px 0 rgba(0,0,0,.3)'}}>جواب السؤال السابق</div>
+      <div style={{marginTop: 22, fontFamily: TAJ, fontWeight: 800, fontSize: 35, whiteSpace: 'nowrap', lineHeight: 1.4, color: C.paper}}>{PREV.q}</div></div>
+    <div style={{position: 'absolute', left: 0, right: 0, top: 672, fontSize: 88, lineHeight: 1.4, color: C.goldL, whiteSpace: 'nowrap', textShadow: '0 0 34px rgba(243,207,106,.6)', opacity: cl(f, 34, 42), transform: `scale(${0.7 + 0.3 * sp(f, 34)})`}}>{PREV.a}</div>
+    <div style={{position: 'absolute', left: 0, right: 0, top: 1010, fontFamily: TAJ, fontSize: 44, color: C.paper, opacity: cl(f, 46, 56)}}>{PREV.src}</div>
+  </AbsoluteFill>;
+};
 
 const Halftime: React.FC = () => {
   const frame = useCurrentFrame(), f = frame - MID.start; const s = (a: number) => sp(f, a); const b = MID.s2 - MID.start;
-  const pick = f > 62 ? 4 : -1; // sample score being tapped and typed
+  const pick = f > 62 ? 3 : -1; // sample score being tapped and typed
   return <AbsoluteFill style={{direction: 'rtl', opacity: cl(frame, MID.end - 7, MID.end, 1, 0), fontFamily: MES, fontWeight: 700, textAlign: 'center'}}>
     <div style={{position: 'absolute', left: 130, right: 130, top: 700, transform: `scale(${s(3)})`}}>
       <div style={{fontSize: 84, lineHeight: 1.35, color: C.goldL, whiteSpace: 'nowrap', textShadow: '0 7px 0 rgba(0,0,0,.3)'}}>وصلت إلى النصف!</div>
@@ -70,7 +82,7 @@ const Halftime: React.FC = () => {
     {f >= 30 && <div style={{position: 'absolute', left: 130, right: 130, top: 1112, transform: `scale(${0.8 + 0.2 * s(30)})`, opacity: Math.min(1, s(30))}}>
       <div style={{height: 128, borderRadius: 64, background: 'rgba(8,24,20,.93)', border: `4px solid ${C.goldL}`, display: 'flex', alignItems: 'center', padding: '0 30px', gap: 24}}>
         <svg width="64" height="60" viewBox="0 0 64 60"><path d="M10 4h44a7 7 0 017 7v27a7 7 0 01-7 7H30L16 57V45h-6a7 7 0 01-7-7V11a7 7 0 017-7z" fill={C.goldL}/>{[19, 32, 45].map((x, i) => <circle key={x} cx={x} cy={25 - 4 * Math.max(0, Math.sin(f / 5 - i))} r="4.5" fill={C.ink}/>)}</svg>
-        <div style={{fontSize: 52, lineHeight: 1.3, paddingTop: 8, color: pick < 0 ? C.g3 : C.paper, whiteSpace: 'nowrap'}}>{pick < 0 ? 'اكتب نتيجتك في تعليق' : 'نتيجتي ٤ من ٥'}{f % 24 < 13 && <span style={{color: C.goldL, fontWeight: 400}}> |</span>}</div></div>
+        <div style={{fontSize: 52, lineHeight: 1.3, paddingTop: 8, color: pick < 0 ? C.g3 : C.paper, whiteSpace: 'nowrap'}}>{pick < 0 ? 'اكتب نتيجتك في تعليق' : 'نتيجتي ٣ من ٥'}{f % 24 < 13 && <span style={{color: C.goldL, fontWeight: 400}}> |</span>}</div></div>
     </div>}
     {f >= b - 4 && <div style={{position: 'absolute', left: 130, right: 130, top: 1290, transform: `scale(${s(b - 4)})`}}>
       <div style={{display: 'inline-block', background: C.goldL, color: C.ink, borderRadius: 34, padding: '16px 46px 6px', fontSize: 58, lineHeight: 1.4, whiteSpace: 'nowrap', boxShadow: '0 10px 0 rgba(0,0,0,.3)'}}>تابعنا… اختبار جديد كل يوم</div>
@@ -82,10 +94,10 @@ export const Quiz: React.FC = () => {
   useFonts(); const f = useCurrentFrame(); const mid = f >= MID.start && f < MID.end; const n = ROUNDS.findIndex(r => f >= r.start && f < r.end);
   const warm = n < 0 ? 1 : n === 9 ? 0.6 : cl(f, ROUNDS[n].reveal, ROUNDS[n].reveal + 10) * cl(f, ROUNDS[n].end - 7, ROUNDS[n].end, 1, 0);
   return <AbsoluteFill style={{background: C.night0}}><Bg warm={warm}/><AbsoluteFill><World frame={f} w={1080} h={1920}/></AbsoluteFill>
-    {mid ? <Halftime/> : n < 0 ? <AbsoluteFill style={{opacity: cl(f, HOOK_END - 7, HOOK_END, 1, 0)}}><div style={{position: 'absolute', left: 0, right: 0, top: 760}}><Title f={f}/></div></AbsoluteFill> : <RoundUI n={n}/>}
+    {f >= PREV_AT.start && f < PREV_AT.end ? <Prev/> : mid ? <Halftime/> : n < 0 ? <AbsoluteFill style={{opacity: cl(f, HOOK_END - 7, HOOK_END, 1, 0)}}><div style={{position: 'absolute', left: 0, right: 0, top: 760}}><Title f={f}/></div></AbsoluteFill> : <RoundUI n={n}/>}
     <Brand/><Grain/>
     {!getRemotionEnvironment().isRendering && CLIPS.map(c => <Sequence key={c.id} from={c.at}><Audio src={staticFile(`voice/${c.id}.wav`)}/></Sequence>)}
   </AbsoluteFill>;
 };
 export const Cover: React.FC = () => {useFonts(); return <AbsoluteFill style={{background: C.night0}}><Bg warm={1}/><AbsoluteFill><World frame={0} w={1080} h={1920} mode="cover"/></AbsoluteFill><div style={{position: 'absolute', left: 0, right: 0, top: 760}}><Title f={0}/></div><Brand/><Grain/></AbsoluteFill>;};
-export const Thumb: React.FC = () => {useFonts(); return <AbsoluteFill style={{background: C.night0}}><Bg warm={1}/><AbsoluteFill><World frame={0} w={1280} h={720} mode="thumb"/></AbsoluteFill><div style={{position: 'absolute', right: 40, width: 660, top: 90}}><Title f={0} k={0.95}/></div><Brand x={50} y={34}/><Grain/></AbsoluteFill>;};
+export const Thumb: React.FC = () => {useFonts(); return <AbsoluteFill style={{background: C.night0}}><Bg warm={1}/><AbsoluteFill><World frame={0} w={1280} h={720} mode="thumb"/></AbsoluteFill><div style={{position: 'absolute', right: 40, width: 660, top: 22}}><Title f={0} k={0.92}/></div><Brand x={50} y={34}/><Grain/></AbsoluteFill>;};

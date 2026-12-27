@@ -6,7 +6,8 @@ export type Round = {i: number; start: number; end: number; count: number; revea
 export const HOOK_END = f(0.2 + d.hook + 0.35);
 export const ROUNDS: Round[] = [];
 export const MID = {start: 0, end: 0, s1: 0, s2: 0}; // comment stop after question 5
-let t = HOOK_END;
+export const PREV_AT = {start: HOOK_END, say: HOOK_END + f(0.25), end: HOOK_END + f(d.prev + 1.0)}; // previous answer
+let t = PREV_AT.end;
 for (let i = 1; i <= 10; i++) {
   const qAt = t + f(0.3), count = qAt + f(d['q' + i] + 0.2);
   const last = i === 10;
@@ -18,4 +19,4 @@ for (let i = 1; i <= 10; i++) {
   if (i === 5) {MID.start = t; MID.s1 = t + f(0.3); MID.s2 = MID.s1 + f(d.mid1 + 0.5); MID.end = MID.s2 + f(d.mid2 + 0.6); t = MID.end;}
 }
 export const TOTAL = t;
-export const CLIPS = [{id: 'hook', at: f(0.2)}, {id: 'mid1', at: MID.s1}, {id: 'mid2', at: MID.s2}, ...ROUNDS.flatMap(r => [{id: 'q' + (r.i + 1), at: r.qAt}, {id: 'a' + (r.i + 1), at: r.aAt}])];
+export const CLIPS = [{id: 'hook', at: f(0.2)}, {id: 'prev', at: PREV_AT.say}, {id: 'mid1', at: MID.s1}, {id: 'mid2', at: MID.s2}, ...ROUNDS.flatMap(r => [{id: 'q' + (r.i + 1), at: r.qAt}, {id: 'a' + (r.i + 1), at: r.aAt}])];
