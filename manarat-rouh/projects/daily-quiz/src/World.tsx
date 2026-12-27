@@ -3,6 +3,7 @@ import {ThreeCanvas} from '@remotion/three';
 import {useThree} from '@react-three/fiber';
 import * as THREE from 'three';
 import {interpolate, spring} from 'remotion';
+import {themeAt, Theme} from './theme';
 import {ROUNDS, HOOK_END, MID, PREV_AT, FPS} from './timeline';
 
 export const C = {night0: '#0c201c', night1: '#132f29', ink: '#183b33', paper: '#fffaf0', cream: '#fbf0d9', g1: '#2f8f6f', g2: '#5aa58a', g3: '#8fc9b0', hill1: '#1d4a3f', hill2: '#2a6b59', gold: '#d9a520', goldL: '#f3cf6a', wood: '#a9713c', woodD: '#7c4f29', stone: '#c9b48c', grey: '#9aa8a3', sea: '#2b7f86', seaL: '#58b0ad'};
@@ -22,7 +23,7 @@ const Ext: React.FC<{draw: (s: THREE.Shape) => void; d?: number; c: string; e?: 
 export const Lantern: React.FC<{p?: V3; s?: number; lit: number}> = ({p, s = 1, lit}) => <group position={p} scale={s}>
   <Cyl a={0.03} b={0.03} h={0.3} p={[0, 0.72, 0]} c={C.gold}/>
   <mesh position={[0, 0.48, 0]} castShadow><coneGeometry args={[0.3, 0.3, 6]}/><M c={C.gold} e={0.12}/></mesh>
-  <Cyl a={0.22} b={0.17} h={0.5} n={6} p={[0, 0.08, 0]} c={lit > 0.5 ? C.goldL : '#3d6258'} e={lit * 1.1}/>
+  <Cyl a={0.22} b={0.17} h={0.5} n={6} p={[0, 0.08, 0]} c={lit > 0.5 ? C.goldL : '#565a78'} e={lit * 1.1}/>
   {[0, 1, 2, 3, 4, 5].map(i => <Box key={i} s={[0.03, 0.52, 0.03]} p={[Math.sin(i * Math.PI / 3) * 0.21, 0.08, Math.cos(i * Math.PI / 3) * 0.21]} c={C.gold}/>)}
   <Cyl a={0.2} b={0.26} h={0.09} n={6} p={[0, -0.22, 0]} c={C.gold}/>
 </group>;
@@ -106,8 +107,8 @@ const Well: React.FC<{t: number; lit: number}> = ({t, lit}) => <group rotation={
   <Cyl a={0.17} b={0.13} h={0.25} n={12} p={[0, 0.78 - Math.sin(t) * 0.12, 0]} c={C.gold} e={0.1 + lit * 0.3}/>
 </group>;
 
-const Plaque: React.FC<{t: number}> = ({t}) => <group position={[0, 0.95, 0]} rotation={[0, Math.sin(t * 0.9) * 0.22, 0]}>
-  <Box s={[2.7, 1.5, 0.12]} c={C.gold} e={0.12}/><Box s={[2.5, 1.3, 0.14]} c={C.ink}/>
+const Plaque: React.FC<{t: number; c?: string}> = ({t, c = C.ink}) => <group position={[0, 0.95, 0]} rotation={[0, Math.sin(t * 0.9) * 0.22, 0]}>
+  <Box s={[2.7, 1.5, 0.12]} c={C.gold} e={0.12}/><Box s={[2.5, 1.3, 0.14]} c={c}/>
   {[[-1, 1], [1, 1], [-1, -1], [1, -1]].map(([x, y], i) => <group key={i} position={[x * 1.35, y * 0.75, 0.05]}><Box s={[0.2, 0.2, 0.16]} c={C.goldL} e={0.2}/><Box s={[0.2, 0.2, 0.16]} r={[0, 0, Math.PI / 4]} c={C.goldL} e={0.2}/></group>)}
 </group>;
 
@@ -172,43 +173,42 @@ const Ledger: React.FC<{t: number; lit: number}> = ({t, lit}) => {const n = Math
 </group>;};
 
 const Lock: React.FC<{t: number; lit: number}> = ({t, lit}) => <group position={[0, 0.05, 0]} rotation={[0, Math.sin(t * 0.8) * 0.3, 0]}>
-  <Box s={[1.15, 0.9, 0.42]} p={[0, 0.5, 0]} c={C.gold} e={0.08 + lit * 0.25}/><Box s={[0.98, 0.73, 0.46]} p={[0, 0.5, 0]} c={C.g1}/>
+  <Box s={[1.15, 0.9, 0.42]} p={[0, 0.5, 0]} c={C.gold} e={0.08 + lit * 0.25}/><Box s={[0.98, 0.73, 0.46]} p={[0, 0.5, 0]} c="#d4574a"/>
   <group position={[0.36, 0.95 + lit * 0.17, 0]} rotation={[0, lit * 0.9, 0]}><mesh position={[-0.36, 0.18, 0]} castShadow><torusGeometry args={[0.36, 0.085, 10, 24, Math.PI]}/><M c="#c9d3d0"/></mesh><Cyl a={0.085} b={0.085} h={0.3} p={[0, 0.05, 0]} c="#c9d3d0"/><Cyl a={0.085} b={0.085} h={0.2} p={[-0.72, 0.1, 0]} c="#c9d3d0"/></group>
   <Cyl a={0.13} b={0.13} h={0.06} n={18} p={[0, 0.58, 0.23]} r={[Math.PI / 2, 0, 0]} c={C.goldL} e={0.2 + lit * 0.7}/><Box s={[0.08, 0.26, 0.05]} p={[0, 0.42, 0.24]} c={C.goldL} e={0.2 + lit * 0.7}/>
   <group position={[1.15, 0.62 + Math.sin(t * 1.6) * 0.05, 0.4]} rotation={[0, 0.3, 0.25]}><mesh position={[0, 0.42, 0]} castShadow><torusGeometry args={[0.17, 0.055, 8, 20]}/><M c={C.goldL} e={0.25}/></mesh><Cyl a={0.045} b={0.045} h={0.75} p={[0, -0.08, 0]} c={C.goldL} e={0.2}/><Box s={[0.2, 0.07, 0.07]} p={[0.1, -0.4, 0]} c={C.goldL} e={0.2}/><Box s={[0.15, 0.07, 0.07]} p={[0.08, -0.25, 0]} c={C.goldL} e={0.2}/></group>
 </group>;
 
 const Gate: React.FC<{t: number; lit: number}> = ({t, lit}) => <group>
-  {[-1, 1].map(s => <group key={s}><Box s={[0.42, 1.25, 0.5]} p={[s * 0.82, 0.62, 0]} c="#dcc79a"/><Box s={[0.52, 0.12, 0.6]} p={[s * 0.82, 1.24, 0]} c="#efdcb2"/><Box s={[0.52, 0.12, 0.6]} p={[s * 0.82, 0.06, 0]} c="#c9b27f"/><Box s={[0.18, 0.5, 0.05]} p={[s * 0.82, 0.68, 0.26]} c={C.g1}/></group>)}
-  {Array.from({length: 9}, (_, i) => {const a = Math.PI * (i + 0.5) / 9; return <Box key={i} s={[0.27, 0.34, 0.5]} p={[Math.cos(a) * 0.75, 1.27 + Math.sin(a) * 0.62, 0]} r={[0, 0, a - Math.PI / 2]} c={i % 2 ? '#efdcb2' : C.g2}/>;})}
+  {[-1, 1].map(s => <group key={s}><Box s={[0.42, 1.25, 0.5]} p={[s * 0.82, 0.62, 0]} c="#dcc79a"/><Box s={[0.52, 0.12, 0.6]} p={[s * 0.82, 1.24, 0]} c="#efdcb2"/><Box s={[0.52, 0.12, 0.6]} p={[s * 0.82, 0.06, 0]} c="#c9b27f"/><Box s={[0.18, 0.5, 0.05]} p={[s * 0.82, 0.68, 0.26]} c="#2f6f9f"/></group>)}
+  {Array.from({length: 9}, (_, i) => {const a = Math.PI * (i + 0.5) / 9; return <Box key={i} s={[0.27, 0.34, 0.5]} p={[Math.cos(a) * 0.75, 1.27 + Math.sin(a) * 0.62, 0]} r={[0, 0, a - Math.PI / 2]} c={i % 2 ? '#efdcb2' : '#4f93c0'}/>;})}
   <Lantern p={[0, 1.05 + Math.sin(t * 1.3) * 0.02, 0.05]} s={0.62} lit={0.35 + lit * 0.65}/>
   {[0, 1, 2].map(i => <Box key={i} s={[1.35 + i * 0.3, 0.07, 0.4]} p={[0, 0.1 - i * 0.03, 0.2 + i * 0.25]} c={i % 2 ? '#c9b27f' : '#e6d3a5'}/>)}
 </group>;
 
 const Beads22: React.FC<{t: number}> = ({t}) => <group position={[0, 0.98, 0]} rotation={[0, Math.sin(t * 0.8) * 0.15, 0]}>
-  {Array.from({length: 22}, (_, i) => {const a = Math.PI / 2 - i / 22 * Math.PI * 2, on = cl((t * 7 - i) / 2); return <Ico key={i} d={1} p={[Math.cos(a) * 0.86, Math.sin(a) * 0.86, 0]} s={0.105 * (1 + 0.12 * on * Math.sin(t * 4 - i * 0.5))} c={on > 0.5 ? C.goldL : C.g1} e={0.1 + on * 0.55}/>;})}
+  {Array.from({length: 22}, (_, i) => {const a = Math.PI / 2 - i / 22 * Math.PI * 2, on = cl((t * 7 - i) / 2); return <Ico key={i} d={1} p={[Math.cos(a) * 0.86, Math.sin(a) * 0.86, 0]} s={0.105 * (1 + 0.12 * on * Math.sin(t * 4 - i * 0.5))} c={on > 0.5 ? C.goldL : '#5a4aa8'} e={0.1 + on * 0.55}/>;})}
 </group>;
 
 const Hook10: React.FC<{f: number; max?: number}> = ({f, max = 10}) => <group>{Array.from({length: 10}, (_, i) => {const a = Math.PI * (0.06 + 0.88 * i / 9); return <Lantern key={i} s={0.62} lit={9 - i < max ? cl((f + 14 - (max < 10 ? 9 - i : i) * 5) / 5) : 0} p={[Math.cos(a) * 1.72, 0.3 + Math.sin(a) * 1.75, Math.sin(f / 22 + i) * 0.06]}/>;})}</group>;
 
-const Island: React.FC = () => <group position={[0, -0.12, 0]}>
-  <Cyl a={1.85} b={1.8} h={0.2} n={40} p={[0, 0, 0]} c={C.g2}/><Cyl a={1.8} b={1.55} h={0.25} n={14} p={[0, -0.21, 0]} c="#8a6a45"/><Cyl a={1.5} b={0.5} h={1.1} n={9} p={[0, -0.86, 0]} c="#6d5236"/>
-  {Array.from({length: 22}, (_, i) => {const a = rnd(i) * 6.28, r = 1.4 + rnd(i + 9) * 0.35; return <mesh key={i} position={[Math.sin(a) * r, 0.16, Math.cos(a) * r]} castShadow><coneGeometry args={[0.05, 0.16, 5]}/><M c={i % 3 ? C.g1 : C.g3}/></mesh>;})}
+const Island: React.FC<{T: Theme}> = ({T}) => <group position={[0, -0.12, 0]}>
+  <Cyl a={1.85} b={1.8} h={0.2} n={40} p={[0, 0, 0]} c={T.grass[0]}/><Cyl a={1.8} b={1.55} h={0.25} n={14} p={[0, -0.21, 0]} c={T.rock[0]}/><Cyl a={1.5} b={0.5} h={1.1} n={9} p={[0, -0.86, 0]} c={T.rock[1]}/>
+  {Array.from({length: 22}, (_, i) => {const a = rnd(i) * 6.28, r = 1.4 + rnd(i + 9) * 0.35; return <mesh key={i} position={[Math.sin(a) * r, 0.16, Math.cos(a) * r]} castShadow><coneGeometry args={[0.05, 0.16, 5]}/><M c={i % 3 ? T.grass[1] : T.grass[2]}/></mesh>;})}
 </group>;
 
 const Hill: React.FC<{y: number; z: number; c: string; k: number}> = ({y, z, c, k}) => <Ext flat k={'h' + k} d={0.2} c={c} p={[0, y, z]} draw={s => {s.moveTo(-9, -6); s.lineTo(-9, 0); for (let i = 0; i < 9; i++) {const x = -9 + i * 2; s.quadraticCurveTo(x + 1, (rnd(i + k * 7) - 0.2) * 1.5, x + 2, (rnd(i + k * 13) - 0.5) * 0.7);} s.lineTo(9, -6);}}/>;
 
-const Cloud: React.FC<{p: V3; s: number}> = ({p, s}) => <group position={p} scale={s}>{([[0, 0, 0.5], [0.55, -0.08, 0.38], [-0.55, -0.1, 0.36], [0.25, 0.2, 0.36], [1, -0.18, 0.22], [-0.95, -0.18, 0.2]] as V3[]).map((q, i) => <mesh key={i} position={[q[0], q[1], i * 0.02]} scale={[1, 0.8, 0.35]}><sphereGeometry args={[q[2], 18, 12]}/><meshStandardMaterial color="#6fa595" roughness={1} transparent opacity={0.55}/></mesh>)}</group>;
+const Cloud: React.FC<{p: V3; s: number; c: string; o: number}> = ({p, s, c, o}) => <group position={p} scale={s}>{([[0, 0, 0.5], [0.55, -0.08, 0.38], [-0.55, -0.1, 0.36], [0.25, 0.2, 0.36], [1, -0.18, 0.22], [-0.95, -0.18, 0.2]] as V3[]).map((q, i) => <mesh key={i} position={[q[0], q[1], i * 0.02]} scale={[1, 0.8, 0.35]}><sphereGeometry args={[q[2], 18, 12]}/><meshStandardMaterial color={c} roughness={1} transparent opacity={o} toneMapped={false}/></mesh>)}</group>;
 
 const Cam: React.FC<{p: V3; look: V3}> = ({p, look}) => {const {camera} = useThree(); camera.position.set(...p); camera.lookAt(...look); camera.updateMatrixWorld(); return null;};
 
 // one camera move per round: [x0,x1,y0,y1,z0,z1]
 const MOVES = [[-1.6, 1.0, 1.6, 1.0, 13.2, 14], [0, 0, 0.5, 2.2, 15.2, 13.8], [2.2, -0.8, 1.2, 1.2, 14, 14], [-2, 1.4, 0.7, 1.4, 14.4, 13.8], [0, 0, 3.4, 1.8, 14, 14], [1.8, -1, 0.7, 1.6, 14.6, 13.9], [0, 0.4, 1, 1, 17, 13.8], [-1.4, 1.8, 0.2, 1.4, 14, 14], [2, -1.2, 3, 1.8, 14, 14], [0, 0, 1, 1, 15.6, 13.7]];
 const FIT = [0.86, 0.92, 0.86, 0.9, 0.95, 0.84, 0.88, 0.95, 0.82, 0.86];
-const LIGHT = ['#ffd9a0', '#a8dfe0', '#ffb98a', '#bcd4f0', '#fff0c8', '#ffd0b0', '#d8ffd8', '#ffe0a0', '#d0e8ff', '#ffe6a0'];
 
 export const World: React.FC<{frame: number; w: number; h: number; mode?: 'main' | 'cover' | 'thumb'}> = ({frame, w, h, mode = 'main'}) => {
-  const t = frame / FPS;
+  const t = frame / FPS, T = themeAt(frame);
   const mid = mode === 'main' && frame >= MID.start && frame < MID.end;
   const hook = mode !== 'main' || frame < HOOK_END || mid;
   const rec = mode === 'main' && frame >= PREV_AT.start && frame < PREV_AT.end;
@@ -229,16 +229,17 @@ export const World: React.FC<{frame: number; w: number; h: number; mode?: 'main'
   const obj = [<Anvil t={lt} lit={lit}/>, <Gourd t={lt} lit={lit}/>, <Peak t={lt} lit={lit}/>, <Chest t={lt} lit={lit}/>, <Springs t={lt} lit={lit}/>, <Wind t={lt} lit={lit}/>, <Ledger t={lt} lit={lit}/>, <Lock t={lt} lit={lit}/>, <Gate t={lt} lit={lit}/>, <Beads22 t={lt}/>];
   return <ThreeCanvas width={w} height={h} shadows camera={{fov: 35, position: [0, 1, 14], near: 0.1, far: 60}} gl={{antialias: true, alpha: true}} dpr={1}>
     <Cam p={cam} look={look}/>
-    <ambientLight intensity={1.15} color="#cfe6dc"/>
-    <directionalLight position={[4, 8, 7]} intensity={2.1} color={hook ? '#ffe2a8' : LIGHT[r.i]} castShadow shadow-mapSize={[1024, 1024]} shadow-camera-left={-4} shadow-camera-right={4} shadow-camera-top={5} shadow-camera-bottom={-4} shadow-bias={-0.002}/>
+    <ambientLight intensity={1.15} color={T.amb}/>
+    <directionalLight position={[4, 8, 7]} intensity={2.1} color={T.sun} castShadow shadow-mapSize={[1024, 1024]} shadow-camera-left={-4} shadow-camera-right={4} shadow-camera-top={5} shadow-camera-bottom={-4} shadow-bias={-0.002}/>
     <pointLight position={[0, 1.6, 2.4]} intensity={(hook ? 8 : 2 + lit * 16)} color={C.goldL} distance={9}/>
-    {stars.map((q, i) => <mesh key={i} position={[q[0], q[1], q[2]]} scale={q[3] * (0.75 + 0.35 * Math.sin(t * 2 + i))}><octahedronGeometry args={[1, 0]}/><meshBasicMaterial color={i % 4 ? C.paper : C.goldL}/></mesh>)}
-    <Ext flat k="moon" d={0.08} c={C.goldL} e={0.75} p={mode === 'thumb' ? [0.1, 1.15, -6] : [2.05 - 0.43 * cam[0], 5.0 - 0.43 * (cam[1] - 1), -6]} r={[0, 0, 0.5]} s={mode === 'thumb' ? 0.85 : 0.5} draw={x => {x.absarc(0, 0, 1, 0.75, Math.PI * 2 - 0.75, false); x.absarc(0.55, 0, 0.71, Math.PI * 2 - 1.27, 1.27, true);}}/>
-    <Cloud p={[-3.6 + ((t * 0.09) % 8), 3.6, -4]} s={0.9}/><Cloud p={[3.2 - ((t * 0.07) % 8), 1.6, -5]} s={1.15}/>
-    <group scale={[mode === 'thumb' ? 1.8 : 1, 1, 1]}><Hill y={-1.4} z={-4} c={C.hill2} k={1}/><Hill y={-2.3} z={-2.4} c={C.hill1} k={2}/><Hill y={-3.4} z={-1} c="#173d34" k={3}/></group>
+    {T.day < 0.98 && stars.map((q, i) => <mesh key={i} position={[q[0], q[1], q[2]]} scale={(1 - T.day) * q[3] * (0.75 + 0.35 * Math.sin(t * 2 + i))}><octahedronGeometry args={[1, 0]}/><meshBasicMaterial color={i % 4 ? C.paper : C.goldL}/></mesh>)}
+    {T.day < 0.49 && <Ext flat k="moon" d={0.08} c={C.goldL} e={0.75} p={mode === 'thumb' ? [0.1, 1.15, -6] : [2.05 - 0.43 * cam[0], 5.0 - 0.43 * (cam[1] - 1), -6]} r={[0, 0, 0.5]} s={(mode === 'thumb' ? 0.85 : 0.5) * (1 - 2 * T.day)} draw={x => {x.absarc(0, 0, 1, 0.75, Math.PI * 2 - 0.75, false); x.absarc(0.55, 0, 0.71, Math.PI * 2 - 1.27, 1.27, true);}}/>}
+    {T.day > 0.51 && <group position={[2.05 - 0.43 * cam[0], 5.0 - 0.43 * (cam[1] - 1), -6]} scale={0.46 * (2 * T.day - 1)} rotation={[0, 0, t * 0.25]}><mesh><circleGeometry args={[1, 40]}/><meshBasicMaterial color="#fffbe2" toneMapped={false}/></mesh>{Array.from({length: 12}, (_, i) => <mesh key={i} position={[Math.cos(i * Math.PI / 6) * 1.4, Math.sin(i * Math.PI / 6) * 1.4, 0]} rotation={[0, 0, i * Math.PI / 6]}><planeGeometry args={[0.36, 0.13]}/><meshBasicMaterial color="#fffbe2" toneMapped={false}/></mesh>)}</group>}
+    <Cloud p={[-3.6 + ((t * 0.09) % 8), 3.6, -4]} s={0.9} c={T.cloud} o={0.4 + 0.45 * T.day}/><Cloud p={[3.2 - ((t * 0.07) % 8), 1.6, -5]} s={1.15} c={T.cloud} o={0.4 + 0.45 * T.day}/>
+    <group scale={[mode === 'thumb' ? 1.8 : 1, 1, 1]}><Hill y={-1.4} z={-4} c={T.hills[0]} k={1}/><Hill y={-2.3} z={-2.4} c={T.hills[1]} k={2}/><Hill y={-3.4} z={-1} c={T.hills[2]} k={3}/></group>
     <group position={[0, hook ? (mode === 'thumb' ? 0.1 : mid ? 0.72 : -0.2) : 0.14 + Math.sin(t * 1.1) * 0.03, 0]}>
-      {!hook && <Island/>}
-      <group scale={s * (hook ? 1 : FIT[r.i])} rotation={[0, (1 - pop) * -1.6, 0]}>{hook ? <Hook10 f={mode === 'main' ? lf : 200} max={mid ? 5 : 10}/> : rec ? <Plaque t={lt}/> : obj[r.i]}</group>
+      {!hook && <Island T={T}/>}
+      <group scale={s * (hook ? 1 : FIT[r.i])} rotation={[0, (1 - pop) * -1.6, 0]}>{hook ? <Hook10 f={mode === 'main' ? lf : 200} max={mid ? 5 : 10}/> : rec ? <Plaque t={lt} c="#182f6b"/> : obj[r.i]}</group>
     </group>
   </ThreeCanvas>;
 };

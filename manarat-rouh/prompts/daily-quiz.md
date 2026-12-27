@@ -81,3 +81,6 @@ If there is a narrator, it reads each question and answer, never recites Quran, 
 5. `sources.md`
 
 Add the 10 questions to `log.csv`, then commit. Tell me plainly about anything that could not be verified.
+
+## Colours (requested 2026-12-27)
+Do not repeat the same colours. Every question gets its own sky and card colours, and each new video gets a new set of palettes and a differently coloured cover. The lanterns, fonts and the name «منارة روح» stay the same so the channel is still recognisable.
