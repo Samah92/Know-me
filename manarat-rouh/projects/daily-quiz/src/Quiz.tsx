@@ -3,7 +3,7 @@ import {AbsoluteFill, Audio, Img, Sequence, continueRender, delayRender, interpo
 import {World, C} from './World';
 import {ROUNDS, MID, PREV_AT, SHARE, CLIPS, FPS} from './timeline';
 import {themeAt, Theme, HOOK} from './theme';
-import {QS, PREV, LEVEL} from './content';
+import {QS, PREV, LEVEL, TITLE} from './content';
 
 const FONTS: [string, string, string][] = [['El Messiri', '700', 'el-messiri-arabic-700-normal'], ['El MessiriL', '700', 'el-messiri-latin-700-normal'], ['Tajawal', '800', 'tajawal-arabic-800-normal'], ['Tajawal', '500', 'tajawal-arabic-500-normal'], ['Amiri', '700', 'amiri-arabic-700-normal']];
 const useFonts = () => {const [h] = useState(() => delayRender('fonts')); useEffect(() => {Promise.all(FONTS.map(([n, w, f]) => new FontFace(n, `url(${staticFile(`fonts/${f}.woff2`)})`, {weight: w}).load().then(x => (document.fonts as any).add(x)))).then(() => continueRender(h));}, [h]);};
@@ -32,7 +32,7 @@ const RoundUI: React.FC<{n: number}> = ({n}) => {
     <div style={{position: 'absolute', right: 130, top: 204, fontFamily: MES, fontWeight: 700, fontSize: 40, color: T.text}}><span style={{color: T.acc}}>{ar(n + 1)}</span> / {ar(10)}</div>
     <div style={{position: 'absolute', left: 130, right: 130, top: 268, height: 10, borderRadius: 5, background: T.text + '33'}}><div style={{width: `${(n + cl(f, 0, 12)) * 10}%`, height: '100%', borderRadius: 5, background: T.acc}}/></div>
     <div style={{position: 'absolute', left: 130, right: 130, top: 300, height: 236, background: C.paper, borderRadius: 34, boxShadow: '0 12px 0 rgba(0,0,0,.28)', display: 'flex', alignItems: 'center', justifyContent: 'center', textAlign: 'center', padding: '6px 30px 0', transform: `translateY(${(1 - qs) * -60}px) scale(${0.85 + 0.15 * qs})`, opacity: Math.min(1, qs * 1.5)}}>
-      <div style={{fontFamily: MES, fontWeight: 700, fontSize: long ? 64 : 70, lineHeight: 1.45, color: T.ink}}>{q.q[0]}<span style={{background: `linear-gradient(${T.pop},${T.pop})`, backgroundSize: `${cl(f, 14, 26, 0, 100)}% 62%`, backgroundPosition: '100% 62%', backgroundRepeat: 'no-repeat', borderRadius: 10, whiteSpace: 'nowrap'}}>{q.q[1]}</span>{q.q[2]}</div>
+      <div style={{fontFamily: MES, fontWeight: 700, fontSize: q.q.join('').length > 50 ? 53 : long ? 64 : 70, lineHeight: 1.45, color: T.ink}}>{q.q[0]}<span style={{background: `linear-gradient(${T.pop},${T.pop})`, backgroundSize: `${cl(f, 14, 26, 0, 100)}% 62%`, backgroundPosition: '100% 62%', backgroundRepeat: 'no-repeat', borderRadius: 10, whiteSpace: 'nowrap'}}>{q.q[1]}</span>{q.q[2]}</div>
     </div>
     {q.o.map((o, i) => {const s = sp(f, optAt(i)); if (s < 0.02) return null; const ok = rev && i === q.a, no = rev && i !== q.a;
       return <div key={i} style={{position: 'absolute', left: 170, right: 170, top: 978 + i * 128, height: 110, borderRadius: 30, display: 'flex', alignItems: 'center', background: ok ? T.ok : no ? T.no : C.paper, border: `5px solid ${ok ? T.pop : no ? T.no : C.paper}`, boxShadow: ok ? `0 9px 0 rgba(0,0,0,.3), 0 0 ${50 * rv}px rgba(243,207,106,.75)` : '0 9px 0 rgba(0,0,0,.3)', transform: `translateX(${(1 - s) * (i % 2 ? -200 : 200)}px) scale(${(ok ? 1 + 0.05 * rv : 1) * (0.7 + 0.3 * s)})`}}>
@@ -49,7 +49,7 @@ const RoundUI: React.FC<{n: number}> = ({n}) => {
       <div style={{fontFamily: q.quran ? 'Amiri' : TAJ, fontWeight: q.quran ? 700 : 800, fontSize: q.quran ? 45 : q.proof.length > 40 ? 37 : 40, lineHeight: q.quran ? '88px' : '64px', color: C.paper, whiteSpace: 'nowrap'}}>{q.proof}</div>
       <div style={{fontFamily: TAJ, fontWeight: 500, fontSize: q.src.length > 38 ? 34 : 36, lineHeight: '48px', color: T.pop, whiteSpace: 'nowrap'}}>{q.src}</div></div>}
     {last && <>
-      <div style={{position: 'absolute', left: 0, right: 0, top: 655, textAlign: 'center', fontFamily: MES, fontWeight: 700, fontSize: 170, lineHeight: 1, color: T.pop, textShadow: '0 0 40px rgba(243,207,106,.6)', opacity: cl(f, 8, 18), transform: `scale(${1 + 0.05 * Math.sin(f / 9)})`}}>؟</div>
+      <div style={{position: 'absolute', left: 0, right: 0, top: 556, textAlign: 'center', fontFamily: MES, fontWeight: 700, fontSize: 160, lineHeight: 1, color: T.pop, textShadow: '0 0 40px rgba(243,207,106,.6)', opacity: cl(f, 8, 18), transform: `scale(${1 + 0.05 * Math.sin(f / 9)})`}}>؟</div>
       {frame >= r.aAt - 6 && frame < SHARE - 6 && <div style={{position: 'absolute', left: 130, right: 130, top: 1376, height: 160, borderRadius: 28, background: T.pop, boxShadow: '0 10px 0 rgba(0,0,0,.3)', display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', color: T.ink, transform: `scale(${0.8 + 0.2 * sp(frame, r.aAt - 6)})`}}>
         <div style={{fontFamily: MES, fontWeight: 700, fontSize: 54, lineHeight: 1.4, whiteSpace: 'nowrap'}}>اكتب إجابتك في التعليقات</div>
         <div style={{fontFamily: TAJ, fontWeight: 800, fontSize: 36, whiteSpace: 'nowrap'}}>وكم جمعت من ٩؟ الجواب غدًا</div></div>}
@@ -63,7 +63,7 @@ const RoundUI: React.FC<{n: number}> = ({n}) => {
 
 const Title: React.FC<{f: number; k?: number}> = ({f, k = 1}) => <div style={{direction: 'rtl', textAlign: 'center', fontFamily: MES, fontWeight: 700, transform: `scale(${k})`}}>
   <div style={{fontSize: 270, lineHeight: 1.05, color: HOOK.acc, textShadow: '0 10px 0 rgba(0,0,0,.3)'}}>١٠</div>
-  <div style={{fontSize: 108, lineHeight: 1.35, color: C.paper, textShadow: '0 7px 0 rgba(0,0,0,.3)', whiteSpace: 'nowrap'}}>أسئلة أصعب</div>
+  <div style={{fontSize: 108, lineHeight: 1.35, color: C.paper, textShadow: '0 7px 0 rgba(0,0,0,.3)', whiteSpace: 'nowrap'}}>{TITLE}</div>
   <div><span style={{display: 'inline-block', marginTop: 6, padding: '10px 36px 2px', borderRadius: 40, background: HOOK.ink, color: HOOK.acc, fontSize: 50, lineHeight: 1.4, whiteSpace: 'nowrap'}}>{LEVEL}</span></div>
   <div style={{display: 'inline-block', marginTop: 18, padding: '14px 44px 8px', borderRadius: 30, background: C.paper, color: HOOK.ink, fontSize: 68, lineHeight: 1.4, boxShadow: '0 10px 0 rgba(0,0,0,.3)', whiteSpace: 'nowrap', transform: `scale(${1 + 0.02 * Math.sin(f / 7)})`}}>كم ستجيب منها؟</div></div>;
 
@@ -74,7 +74,7 @@ const Prev: React.FC = () => {
       <div style={{display: 'inline-block', background: T.pop, color: T.ink, borderRadius: 30, padding: '12px 40px 4px', fontSize: 56, lineHeight: 1.4, whiteSpace: 'nowrap', boxShadow: '0 9px 0 rgba(0,0,0,.3)'}}>جواب السؤال السابق</div>
       <div style={{marginTop: 22, fontFamily: TAJ, fontWeight: 800, fontSize: 35, whiteSpace: 'nowrap', lineHeight: 1.4, color: C.paper}}>{PREV.q}</div></div>
     <div style={{position: 'absolute', left: 0, right: 0, top: 672, fontSize: 88, lineHeight: 1.4, color: T.pop, whiteSpace: 'nowrap', textShadow: '0 0 34px rgba(243,207,106,.6)', opacity: cl(f, 34, 42), transform: `scale(${0.7 + 0.3 * sp(f, 34)})`}}>{PREV.a}</div>
-    <div style={{position: 'absolute', left: 0, right: 0, top: 1010, fontFamily: TAJ, fontSize: 44, color: C.paper, opacity: cl(f, 46, 56)}}>{PREV.src}</div>
+    <div style={{position: 'absolute', left: 0, right: 0, top: 1010, fontFamily: TAJ, fontSize: PREV.src.length > 24 ? 34 : 44, color: C.paper, opacity: cl(f, 46, 56)}}>{PREV.src}</div>
   </AbsoluteFill>;
 };
 
