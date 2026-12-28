@@ -3,8 +3,8 @@ import {ThreeCanvas} from '@remotion/three';
 import {useThree} from '@react-three/fiber';
 import * as THREE from 'three';
 import {interpolate, spring} from 'remotion';
-import {themeAt, Theme} from './theme';
-import {ROUNDS, HOOK_END, MID, PREV_AT, FPS} from './timeline';
+import {themeAt, Theme, HOOK} from './theme';
+import {ROUNDS, MID, PREV_AT, FPS} from './timeline';
 
 export const C = {night0: '#0c201c', night1: '#132f29', ink: '#183b33', paper: '#fffaf0', cream: '#fbf0d9', g1: '#2f8f6f', g2: '#5aa58a', g3: '#8fc9b0', hill1: '#1d4a3f', hill2: '#2a6b59', gold: '#d9a520', goldL: '#f3cf6a', wood: '#a9713c', woodD: '#7c4f29', stone: '#c9b48c', grey: '#9aa8a3', sea: '#2b7f86', seaL: '#58b0ad'};
 type V3 = [number, number, number];
@@ -208,14 +208,14 @@ const MOVES = [[-1.6, 1.0, 1.6, 1.0, 13.2, 14], [0, 0, 0.5, 2.2, 15.2, 13.8], [2
 const FIT = [0.86, 0.92, 0.86, 0.9, 0.95, 0.84, 0.88, 0.95, 0.82, 0.86];
 
 export const World: React.FC<{frame: number; w: number; h: number; mode?: 'main' | 'cover' | 'thumb'}> = ({frame, w, h, mode = 'main'}) => {
-  const t = frame / FPS, T = themeAt(frame);
+  const t = frame / FPS, T = mode === 'main' ? themeAt(frame) : HOOK;
   const mid = mode === 'main' && frame >= MID.start && frame < MID.end;
-  const hook = mode !== 'main' || frame < HOOK_END || mid;
+  const hook = mode !== 'main' || mid;
   const rec = mode === 'main' && frame >= PREV_AT.start && frame < PREV_AT.end;
   const r = ROUNDS.find(q => frame >= q.start && frame < q.end) ?? ROUNDS[9];
   const lf = rec ? frame - PREV_AT.start : mid ? frame - MID.start : hook ? frame : frame - r.start, lt = lf / FPS;
-  const len = rec ? PREV_AT.end - PREV_AT.start : mid ? MID.end - MID.start : hook ? HOOK_END : r.end - r.start;
-  const pop = hook && !mid ? 1 : spring({frame: lf, fps: FPS, config: {damping: 13, stiffness: 110}});
+  const len = rec ? PREV_AT.end - PREV_AT.start : mid ? MID.end - MID.start : r.end - r.start;
+  const pop = hook && !mid ? 1 : spring({frame: !hook && !rec && r.i === 0 ? lf + 30 : lf, fps: FPS, config: {damping: 13, stiffness: 110}});
   const out = mode !== 'main' ? 1 : interpolate(lf, [len - 7, len], [1, r.i === 9 && !hook && !rec ? 1 : 0], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
   const lit = hook ? 1 : rec ? cl((lf - 36) / 10) : r.i === 9 ? 0.5 : cl((frame - r.reveal) / 10);
   const m = hook ? [0, 0, 1, 1, 14.6, 14] : MOVES[r.i];

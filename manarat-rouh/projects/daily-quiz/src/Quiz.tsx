@@ -1,7 +1,7 @@
 import React, {useEffect, useState} from 'react';
 import {AbsoluteFill, Audio, Img, Sequence, continueRender, delayRender, interpolate, spring, staticFile, useCurrentFrame, getRemotionEnvironment} from 'remotion';
 import {World, C} from './World';
-import {ROUNDS, HOOK_END, MID, PREV_AT, CLIPS, FPS} from './timeline';
+import {ROUNDS, MID, PREV_AT, SHARE, CLIPS, FPS} from './timeline';
 import {themeAt, Theme, HOOK} from './theme';
 import {QS, PREV, LEVEL} from './content';
 
@@ -22,9 +22,9 @@ const Lamp: React.FC<{on: number}> = ({on}) => <svg width="62" height="84" viewB
 
 const RoundUI: React.FC<{n: number}> = ({n}) => {
   const frame = useCurrentFrame(), T = themeAt(frame); const r = ROUNDS[n], q = QS[n]; const last = n === 9;
-  const f = frame - r.start, out = last ? 1 : cl(frame, r.end - 7, r.end, 1, 0);
+  const f = frame - r.start + (n === 0 ? 24 : 0), out = last ? 1 : cl(frame, r.end - 7, r.end, 1, 0);
   const qs = sp(f, 2); const rev = !last && frame >= r.reveal; const rv = rev ? sp(frame, r.reveal) : 0;
-  const speak = r.count - r.qAt; const optAt = (i: number) => r.qAt - r.start + Math.round(speak * 0.35) + i * 9;
+  const speak = r.count - r.qAt; const optAt = (i: number) => n === 0 ? 26 + i * 7 : r.qAt - r.start + Math.round(speak * 0.35) + i * 9;
   const cd = (frame - r.count) / FPS; const counting = !last && cd >= 0 && !rev;
   const left = Math.max(1, 3 - Math.floor(Math.max(0, cd)));
   const long = q.q.join('').length > 38;
@@ -39,6 +39,9 @@ const RoundUI: React.FC<{n: number}> = ({n}) => {
         <div style={{width: 66, height: 66, marginRight: 18, borderRadius: 33, background: ok ? T.pop : T.ink, color: ok ? T.ink : T.pop, fontFamily: MES, fontWeight: 700, fontSize: 38, display: 'flex', alignItems: 'center', justifyContent: 'center'}}>{ok ? <svg width="42" height="42" viewBox="0 0 42 42"><path d="M7 22l10 10L35 11" fill="none" stroke={T.ink} strokeWidth="7" strokeLinecap="round" strokeLinejoin="round" strokeDasharray="50" strokeDashoffset={50 * (1 - cl(frame, r.reveal + 2, r.reveal + 11))}/></svg> : ['أ', 'ب', 'ج'][i]}</div>
         <div style={{flex: 1, textAlign: 'center', paddingLeft: 84, fontFamily: TAJ, fontWeight: 800, fontSize: 58, color: ok ? C.paper : T.ink, whiteSpace: 'nowrap', paddingTop: 8}}>{o}</div>
       </div>;})}
+    {n === 0 && frame < r.count && <div style={{position: 'absolute', left: 0, right: 0, top: 1392, textAlign: 'center', opacity: cl(frame, r.count - 7, r.count, 1, 0)}}>
+      <span style={{display: 'inline-block', padding: '14px 40px 4px', borderRadius: 44, background: T.ink, color: T.pop, fontFamily: MES, fontWeight: 700, fontSize: 50, lineHeight: 1.4, whiteSpace: 'nowrap', transform: `scale(${1 + 0.02 * Math.sin(frame / 6)})`}}>{LEVEL}: كم ستجيب من ١٠؟</span>
+      <div style={{marginTop: 14, fontFamily: TAJ, fontWeight: 800, fontSize: 38, color: C.paper, opacity: cl(frame, 24, 34)}}>وجواب السؤال السابق قبل النهاية</div></div>}
     {counting && <div style={{position: 'absolute', left: 0, right: 0, top: 1396, display: 'flex', justifyContent: 'center', alignItems: 'center', gap: 34, opacity: cl(cd, 0, 0.15)}}>
       {[0, 1, 2].map(i => <Lamp key={i} on={cl(cd, i + 0.72, i + 1, 1, 0)}/>)}
       <div style={{width: 70, textAlign: 'center', fontFamily: MES, fontWeight: 700, fontSize: 84, lineHeight: 1, color: T.low, transform: `scale(${1.25 - 0.25 * cl(cd % 1, 0, 0.25)})`}}>{ar(left)}</div></div>}
@@ -47,9 +50,13 @@ const RoundUI: React.FC<{n: number}> = ({n}) => {
       <div style={{fontFamily: TAJ, fontWeight: 500, fontSize: q.src.length > 38 ? 34 : 36, lineHeight: '48px', color: T.pop, whiteSpace: 'nowrap'}}>{q.src}</div></div>}
     {last && <>
       <div style={{position: 'absolute', left: 0, right: 0, top: 655, textAlign: 'center', fontFamily: MES, fontWeight: 700, fontSize: 170, lineHeight: 1, color: T.pop, textShadow: '0 0 40px rgba(243,207,106,.6)', opacity: cl(f, 8, 18), transform: `scale(${1 + 0.05 * Math.sin(f / 9)})`}}>؟</div>
-      {frame >= r.aAt - 6 && <div style={{position: 'absolute', left: 130, right: 130, top: 1376, height: 160, borderRadius: 28, background: T.pop, boxShadow: '0 10px 0 rgba(0,0,0,.3)', display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', color: T.ink, transform: `scale(${0.8 + 0.2 * sp(frame, r.aAt - 6)})`}}>
+      {frame >= r.aAt - 6 && frame < SHARE - 6 && <div style={{position: 'absolute', left: 130, right: 130, top: 1376, height: 160, borderRadius: 28, background: T.pop, boxShadow: '0 10px 0 rgba(0,0,0,.3)', display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', color: T.ink, transform: `scale(${0.8 + 0.2 * sp(frame, r.aAt - 6)})`}}>
         <div style={{fontFamily: MES, fontWeight: 700, fontSize: 54, lineHeight: 1.4, whiteSpace: 'nowrap'}}>اكتب إجابتك في التعليقات</div>
         <div style={{fontFamily: TAJ, fontWeight: 800, fontSize: 36, whiteSpace: 'nowrap'}}>وكم جمعت من ٩؟ الجواب غدًا</div></div>}
+      {frame >= SHARE - 6 && <div style={{position: 'absolute', left: 110, right: 110, top: 1366, height: 190, borderRadius: 30, background: T.pop, boxShadow: '0 10px 0 rgba(0,0,0,.3)', display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 26, color: T.ink, transform: `scale(${0.8 + 0.2 * sp(frame, SHARE - 6)})`}}>
+        <svg width="96" height="96" viewBox="0 0 96 96" style={{transform: `translateX(${-5 * Math.max(0, Math.sin(frame / 6))}px)`}}><circle cx="48" cy="48" r="48" fill={T.ink}/><path d="M20 47L74 24L60 74L45 57z" fill={T.pop}/><path d="M74 24L45 57" stroke={T.ink} strokeWidth="4"/></svg>
+        <div style={{textAlign: 'center'}}><div style={{fontFamily: MES, fontWeight: 700, fontSize: 48, lineHeight: 1.35, whiteSpace: 'nowrap'}}>أرسله لمن يظن أنه<br/>يعرف كل الإجابات</div>
+          <div style={{fontFamily: TAJ, fontWeight: 800, fontSize: 34, whiteSpace: 'nowrap'}}>وتابعنا… الجواب غدًا</div></div></div>}
     </>}
   </AbsoluteFill>;
 };
@@ -72,22 +79,19 @@ const Prev: React.FC = () => {
 };
 
 const Halftime: React.FC = () => {
-  const frame = useCurrentFrame(), f = frame - MID.start, T = themeAt(frame); const s = (a: number) => sp(f, a); const b = MID.s2 - MID.start;
-  const pick = f > 62 ? 3 : -1; // sample score being tapped and typed
+  const frame = useCurrentFrame(), f = frame - MID.start, T = themeAt(frame); const s = (a: number) => sp(f, a);
+  const pick = f > 44 ? 3 : -1; // sample score being tapped and typed
   return <AbsoluteFill style={{direction: 'rtl', opacity: cl(frame, MID.end - 7, MID.end, 1, 0), fontFamily: MES, fontWeight: 700, textAlign: 'center'}}>
     <div style={{position: 'absolute', left: 130, right: 130, top: 700, transform: `scale(${s(3)})`}}>
       <div style={{fontSize: 84, lineHeight: 1.35, color: T.pop, whiteSpace: 'nowrap', textShadow: '0 7px 0 rgba(0,0,0,.3)'}}>وصلت إلى النصف!</div>
       <div style={{fontSize: 66, lineHeight: 1.4, color: C.paper, whiteSpace: 'nowrap', textShadow: '0 6px 0 rgba(0,0,0,.3)'}}>كم إجابة صحيحة لديك؟</div></div>
     <div style={{position: 'absolute', left: 130, right: 130, top: 948, display: 'flex', justifyContent: 'center', gap: 18}}>
-      {[0, 1, 2, 3, 4, 5].map(i => {const k = s(14 + i * 4), on = i === pick; return k < 0.02 ? <div key={i} style={{width: 116}}/> : <div key={i} style={{width: 116, height: 116, borderRadius: 58, background: on ? T.pop : C.paper, color: T.ink, fontSize: 68, lineHeight: '128px', boxShadow: on ? '0 9px 0 rgba(0,0,0,.3), 0 0 44px rgba(243,207,106,.8)' : '0 9px 0 rgba(0,0,0,.3)', transform: `scale(${k * (on ? 1 + 0.14 * sp(f, 62) : 1)})`}}>{ar(i)}</div>;})}</div>
-    {f >= 30 && <div style={{position: 'absolute', left: 130, right: 130, top: 1112, transform: `scale(${0.8 + 0.2 * s(30)})`, opacity: Math.min(1, s(30))}}>
+      {[0, 1, 2, 3, 4, 5].map(i => {const k = s(6 + i * 3), on = i === pick; return k < 0.02 ? <div key={i} style={{width: 116}}/> : <div key={i} style={{width: 116, height: 116, borderRadius: 58, background: on ? T.pop : C.paper, color: T.ink, fontSize: 68, lineHeight: '128px', boxShadow: on ? '0 9px 0 rgba(0,0,0,.3), 0 0 44px rgba(243,207,106,.8)' : '0 9px 0 rgba(0,0,0,.3)', transform: `scale(${k * (on ? 1 + 0.14 * sp(f, 44) : 1)})`}}>{ar(i)}</div>;})}</div>
+    {f >= 18 && <div style={{position: 'absolute', left: 130, right: 130, top: 1112, transform: `scale(${0.8 + 0.2 * s(18)})`, opacity: Math.min(1, s(18))}}>
       <div style={{height: 128, borderRadius: 64, background: T.box, border: `4px solid ${T.pop}`, display: 'flex', alignItems: 'center', padding: '0 30px', gap: 24}}>
         <svg width="64" height="60" viewBox="0 0 64 60"><path d="M10 4h44a7 7 0 017 7v27a7 7 0 01-7 7H30L16 57V45h-6a7 7 0 01-7-7V11a7 7 0 017-7z" fill={T.pop}/>{[19, 32, 45].map((x, i) => <circle key={x} cx={x} cy={25 - 4 * Math.max(0, Math.sin(f / 5 - i))} r="4.5" fill={T.ink}/>)}</svg>
         <div style={{fontSize: 52, lineHeight: 1.3, paddingTop: 8, color: pick < 0 ? T.cloud : C.paper, whiteSpace: 'nowrap'}}>{pick < 0 ? 'اكتب نتيجتك في تعليق' : 'نتيجتي ٣ من ٥'}{f % 24 < 13 && <span style={{color: T.pop, fontWeight: 400}}> |</span>}</div></div>
     </div>}
-    {f >= b - 4 && <div style={{position: 'absolute', left: 130, right: 130, top: 1290, transform: `scale(${s(b - 4)})`}}>
-      <div style={{display: 'inline-block', background: T.pop, color: T.ink, borderRadius: 34, padding: '16px 46px 6px', fontSize: 58, lineHeight: 1.4, whiteSpace: 'nowrap', boxShadow: '0 10px 0 rgba(0,0,0,.3)'}}>تابعنا… اختبار جديد كل يوم</div>
-      <div style={{marginTop: 26, fontFamily: TAJ, fontWeight: 800, fontSize: 42, color: C.paper}}>والسؤال العاشر بلا جواب!</div></div>}
   </AbsoluteFill>;
 };
 
@@ -95,7 +99,7 @@ export const Quiz: React.FC = () => {
   useFonts(); const f = useCurrentFrame(), T = themeAt(f); const mid = f >= MID.start && f < MID.end; const n = ROUNDS.findIndex(r => f >= r.start && f < r.end);
   const warm = n < 0 ? 1 : n === 9 ? 0.6 : cl(f, ROUNDS[n].reveal, ROUNDS[n].reveal + 10) * cl(f, ROUNDS[n].end - 7, ROUNDS[n].end, 1, 0);
   return <AbsoluteFill style={{background: T.sky[0]}}><Bg warm={warm} T={T}/><AbsoluteFill><World frame={f} w={1080} h={1920}/></AbsoluteFill>
-    {f >= PREV_AT.start && f < PREV_AT.end ? <Prev/> : mid ? <Halftime/> : n < 0 ? <AbsoluteFill style={{opacity: cl(f, HOOK_END - 7, HOOK_END, 1, 0)}}><div style={{position: 'absolute', left: 0, right: 0, top: 760}}><Title f={f}/></div></AbsoluteFill> : <RoundUI n={n}/>}
+    {f >= PREV_AT.start && f < PREV_AT.end ? <Prev/> : mid ? <Halftime/> : <RoundUI n={n}/>}
     <Brand c={T.acc}/><Grain/>
     {!getRemotionEnvironment().isRendering && CLIPS.map(c => <Sequence key={c.id} from={c.at}><Audio src={staticFile(`voice/${c.id}.wav`)}/></Sequence>)}
   </AbsoluteFill>;

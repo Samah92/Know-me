@@ -14,3 +14,5 @@ Episode 1's questions and objects are in git history (`src/content.ts`, `obj` li
 `PREV` in `src/content.ts` is the answer to the previous video's open question.
 
 Colours: `src/theme.ts` holds one palette per scene (sky, hills, island, cards). Change them for every new video, keep the correct answer green, teal, blue or violet (never red), and check with `bash scripts/sheet.sh <out.jpg>`.
+
+Narration: natural takes are kept in `voice-raw/`; `python3 scripts/speed.py 1.15` makes the faster clips in `public/voice/` and refreshes `data/durations.json`. Write new `voice.py` takes to a scratch folder, then copy the good ones to `voice-raw/`.

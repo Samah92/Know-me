@@ -84,3 +84,10 @@ Add the 10 questions to `log.csv`, then commit. Tell me plainly about anything t
 
 ## Colours (requested 2026-12-27)
 Do not repeat the same colours. Every question gets its own sky and card colours, and each new video gets a new set of palettes and a differently coloured cover. The lanterns, fonts and the name «منارة روح» stay the same so the channel is still recognisable.
+
+## Structure (from YouTube's analysis of quiz 1, 2026-12-28). This replaces the timing above where they differ
+- No title intro: question 1 is on screen from the first frame and spoken straight away, with a small level label.
+- Halftime stop: under 5 seconds, «اكتب نتيجتك من خمسة» only. No follow request there.
+- The previous video's answer comes just before question 10; a small line in question 1 says it is coming.
+- End: question 10 left open, then «أرسله لمن يظن أنه يعرف كل الإجابات» and «تابعنا».
+- Narration at 1.15x. Total length under 2 minutes.
