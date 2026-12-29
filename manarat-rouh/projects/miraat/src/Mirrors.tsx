@@ -1,6 +1,6 @@
 import React, {createContext, useContext, useMemo} from 'react';
 import {ThreeCanvas} from '@remotion/three';
-import {useThree} from '@react-three/fiber';
+import {useThree, useFrame} from '@react-three/fiber';
 import * as THREE from 'three';
 import {RoomEnvironment} from 'three/examples/jsm/environments/RoomEnvironment.js';
 import {FPS, SCENES, FLIPS, TOTAL, VOICE_END} from './lines';
@@ -124,14 +124,15 @@ const Mirror: React.FC<{i: number; sec: number; tint: string; disc: string; a: R
     <Dream.Provider value={{d: f, tint}}><group position={[0, 0.03, 0]}>{a}</group></Dream.Provider>
     <Dream.Provider value={{d: 1 - f, tint}}><group position={[0, -0.03, 0]} rotation={[0, 0, Math.PI]}>{b}</group></Dream.Provider></group>;
 };
-const Env: React.FC = () => {const {gl, scene} = useThree(); useMemo(() => {const p = new THREE.PMREMGenerator(gl); ENV = p.fromScene(new RoomEnvironment(), 0.04).texture; p.dispose();}, [gl, scene]); return null;};
+// the GL state is reset before each frame: without it long renders lose the depth test after a scene change
+const Env: React.FC = () => {const {gl, scene} = useThree(); useFrame(() => {gl.state.reset(); gl.resetState();}, -1); useMemo(() => {const p = new THREE.PMREMGenerator(gl); ENV = p.fromScene(new RoomEnvironment(), 0.04).texture; p.dispose();}, [gl, scene]); return null;};
 const Cam: React.FC<{p: V3; look: V3}> = ({p, look}) => {const {camera} = useThree(); camera.position.set(...p); camera.lookAt(...look); camera.updateProjectionMatrix(); return null;};
 const Halo: React.FC<{p: V3; s: number; c: string; o: number; t: number}> = ({p, s, c, o, t}) => {
   const g = useMemo(() => {const v: number[] = []; const add = (r: number, n: number, st: number) => {for (let i = 0; i < n; i++) {const a = i * 2 * Math.PI / n, b = (i + st) * 2 * Math.PI / n; v.push(Math.cos(a) * r, Math.sin(a) * r, 0, Math.cos(b) * r, Math.sin(b) * r, 0);}}; add(1, 16, 6); add(1.12, 8, 3); add(1.12, 96, 1); add(1.16, 96, 1); add(0.42, 16, 5); const q = new THREE.BufferGeometry(); q.setAttribute('position', new THREE.Float32BufferAttribute(v, 3)); return q;}, []);
   return <lineSegments geometry={g} position={p} scale={s} rotation={[0, 0, t * 0.035]}><lineBasicMaterial color={c} transparent opacity={o} toneMapped={false} depthWrite={false}/></lineSegments>;
 };
 
-const GAPX = 7.2;
+const GAPX = 4.9;
 const pos = (i: number): V3 => [i * -GAPX, Math.sin(i * 1.3) * 0.7, 0]; // the river of mirrors runs right to left, like the poem
 export const Mirrors: React.FC<{f: number; w: number; h: number; mode?: 'main' | 'cover' | 'thumb'}> = ({f, w, h, mode = 'main'}) => {
   const still = mode !== 'main', sec = f / FPS, T = toneAt(f), end = TOTAL / FPS;
