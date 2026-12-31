@@ -1,0 +1,6 @@
+node_modules
+seq/
+out/
+takes/
+voice-raw/*.wav
+seq-*/
