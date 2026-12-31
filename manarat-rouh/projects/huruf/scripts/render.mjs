@@ -1,6 +1,6 @@
 // node scripts/render.mjs bundle | stills <comp> <f,f,..> <dir> <scale> | part <from> <to> <outdir>
 import {bundle} from '@remotion/bundler'; import {renderStill, renderFrames, selectComposition} from '@remotion/renderer'; import path from 'path'; import fs from 'fs';
-const [,, cmd, ...a] = process.argv; const B = path.resolve('out/bundle');
+const [,, cmd, ...a] = process.argv; const B = path.resolve(process.env.BUNDLE || 'out/bundle');
 const bo = {browserExecutable: '/usr/bin/google-chrome', chromeMode: 'chrome-for-testing', chromiumOptions: {gl: 'swangle'}};
 if (cmd === 'bundle') {await bundle({entryPoint: path.resolve('src/index.ts'), outDir: B}); console.log('bundled');}
 else {const id = cmd === 'stills' ? a[0] : (process.env.COMP || 'Main'); const composition = await selectComposition({serveUrl: B, id, ...bo});
