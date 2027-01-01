@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Yellow Blanket storyboard</title>
+<meta name="claude:search" content="Storyboard and AI prompt pack for a 70 second vertical film about a Muslim mother and her two daughters, from before Fajr to bedtime. Sketched frames in apricot, plum and yellow, with copy buttons for character sheets, image prompts, motion prompts, narration and sourced Quran and hadith text. Also called a shot list or prompt library.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+Bhaijaan+2:wght@400;500;700;800&family=Amiri:wght@400;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#24101f);--ink:light-dark(#3a1730,#ffeede);--top:light-dark(#f8ad78,#5b2444);--soft:light-dark(#ffe6d2,#391a31);--btn:light-dark(#3a1730,#ffc938);--btnt:light-dark(#fff,#3a1730);--y:#ffc938}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Baloo Bhaijaan 2",system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(28px,4vw,56px) max(16px,calc((100vw - 1200px)/2))}
+.top{background:var(--top)}.soft{background:var(--soft)}
+h1{font-size:clamp(34px,5vw,52px);line-height:1.05;margin:0 0 10px;font-weight:800}
+h2{font-size:clamp(26px,3.4vw,36px);line-height:1.1;margin:0 0 10px;font-weight:800}
+h3{font-size:22px;line-height:1.2;margin:0 0 6px}
+p{margin:0 0 12px;max-width:68ch}
+a{color:inherit}
+.strip{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x proximity;padding:14px 0 6px}
+.strip a{flex:0 0 118px;scroll-snap-align:start;text-decoration:none;font-size:14px;line-height:1.25}
+svg{display:block;width:100%;border-radius:8px}
+.scene{display:grid;grid-template-columns:200px minmax(0,1fr);gap:28px;padding:30px 0;border-top:2px solid var(--soft)}
+.meta{font-weight:500;margin-bottom:10px}
+.say{font-size:20px;line-height:1.4;font-weight:500}
+.ar{font-family:Amiri,serif;font-size:25px;line-height:1.9;direction:rtl;text-align:right;max-width:none;margin:0}
+.txt{background:var(--soft);border-radius:8px;padding:12px 16px;margin-bottom:14px}.txt p:last-child{margin:0;font-size:15px}
+button{font:700 16px/1.2 inherit;font-family:inherit;min-height:44px;padding:10px 16px;border:0;border-radius:8px;background:var(--btn);color:var(--btnt);cursor:pointer;margin:0 8px 8px 0}
+button:focus-visible,summary:focus-visible,a:focus-visible{outline:3px solid var(--y);outline-offset:2px}
+summary{cursor:pointer;min-height:44px;display:flex;align-items:center;text-decoration:underline;font-weight:500}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;font:15px/1.5 "Baloo Bhaijaan 2",system-ui,sans-serif;background:var(--soft);border-radius:8px;padding:14px 16px;margin:0 0 12px}
+.soft pre{background:var(--bg)}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 36px}
+ol,ul{padding-left:22px;margin:0 0 12px}li{margin-bottom:8px;max-width:68ch}
+table{border-collapse:collapse;width:100%;max-width:760px}td,th{text-align:left;padding:9px 10px 9px 0;border-bottom:1px solid var(--ink);vertical-align:top}td:last-child,th:last-child{text-align:right}
+@media(max-width:640px){.scene{grid-template-columns:minmax(0,1fr);gap:14px}.scene>svg{width:150px}.two{grid-template-columns:minmax(0,1fr)}table{font-size:15px}}
+</style></head><body>
+<header class="band top">
+<h1>The Yellow Blanket</h1>
+<p>One day with Salma and her daughters Noor and Hana. Before Fajr, she covers her sleeping girls with a yellow blanket. That night, they cover her with it. 14 shots, 70 seconds, vertical 9:16.</p>
+<nav class="strip" id="strip" aria-label="Scenes"></nav>
+</header>
+
+<section class="band">
+<h2>How the faces stay the same</h2>
+<div class="two">
+<ol>
+<li><b>Make the six reference pictures first.</b> Retry until you love them, then never change them.</li>
+<li><b>Make one still picture per scene</b> with those references attached. Do not rely on words alone: text gives a new face every time.</li>
+<li><b>Compare each still with the reference.</b> Wrong face, age or clothes? Redo the still. This is the cheap step.</li>
+<li><b>Animate the approved still</b> as the start image, 5 seconds, one small movement.</li>
+</ol>
+<ul>
+<li>Always start from the original reference sheets, never from the previous scene. Copies of copies drift.</li>
+<li>Keep the same image model for all stills and the same video model for all clips.</li>
+<li>Avoid fast head turns, people walking in or out, and hands crossing faces. That is where faces melt.</li>
+<li>Add Arabic text in the editor. AI models misspell it, and Quran must be exact.</li>
+</ul>
+</div>
+</section>
+
+<section class="band soft">
+<h2>Reference pictures</h2>
+<p>Make these in order. Pictures D and E are made with A, B and C attached, so the prayer clothes and pyjamas land on the same faces.</p>
+<div id="refs"></div>
+</section>
+
+<section class="band">
+<h2>The storyboard</h2>
+<p>Times are examples, so change them to your city and season. Each copied prompt is complete, with the character descriptions already inside.</p>
+<button id="all">Copy every prompt</button>
+<div id="scenes"></div>
+</section>
+
+<section class="band soft">
+<h2>Tools and cost</h2>
+<table><thead><tr><th>Step</th><th>Tool</th><th>Higgsfield credits</th></tr></thead><tbody>
+<tr><td>6 references and 13 stills</td><td>Nano Banana 3, 2K, in Higgsfield</td><td>14.25</td></tr>
+<tr><td>13 clips, cheaper</td><td>Seedance 2.0 Mini, 720p, 5 s</td><td>65</td></tr>
+<tr><td>or 13 clips, higher tier</td><td>Seedance 2.0 Fast, 720p, 5 s</td><td>162.5</td></tr>
+<tr><td>Cut, voice, Arabic text</td><td>CapCut, or Remotion</td><td>0</td></tr>
+</tbody></table>
+<p style="margin-top:14px">Prices were quoted on 1 January 2027 for one attempt each. Plan for about double, because some shots will need a retake. Scene 14 is a still with a slow zoom, so it needs no clip.</p>
+<p>In Higgsfield, save pictures A to E as Elements (characters) and F as an Element (environment). Then you can reuse them in every scene without uploading again.</p>
+<h3>Sound</h3>
+<p>No music. Use the narration, plus quiet real sounds: birds, water, a spoon, pages, a door, night crickets. If you add an adhan, use a real recording you have permission to use, not an AI voice.</p>
+<h3>Check before posting</h3>
+<ul><li>Hair, neck and arms covered on Salma in every shot.</li><li>In prayer: one row, mother in the middle, feet and hands natural, nobody facing another way.</li><li>Eating and drinking with the right hand.</li><li>No invented Arabic on the mushaf, walls or books.</li><li>Ask someone of knowledge to review the final text.</li></ul>
+</section>
+
+<script>{
+const $=i=>document.getElementById(i);
+const STYLE='STYLE: original 3D animated family film, soft rounded shapes, matte clay-like skin, warm natural window light, gentle colours, shallow depth of field. Vertical 9:16.';
+const L={
+S:'SALMA, the mother, 32: warm olive skin, oval face, soft dark-brown almond eyes, straight thick eyebrows, small beauty mark under the left eye, kind tired smile. Cream hijab fully covering hair, ears and neck; loose long plum abaya to the ankles and wrists.',
+N:'NOOR, the older daughter, 7: same olive skin as her mother, round face, big brown eyes, one missing front tooth, long dark-brown hair in two braids with yellow ribbons. Loose long-sleeved teal dress to mid-calf, white leggings.',
+H:'HANA, the younger daughter, 4: same olive skin, chubby cheeks, big brown eyes, short curly dark-brown hair with one yellow clip. Loose long-sleeved coral dress below the knee, white leggings.'};
+const PR='PRAYER CLOTHES: each wears a plain white one-piece prayer garment covering everything except face and hands. Same faces as the references.';
+const NI='NIGHT CLOTHES: Noor in long teal pyjamas, Hana in long coral pyjamas. Same faces and hair as the references.';
+const HOME='HOME: small cosy apartment, apricot walls, wooden floor, one arched window on the left, woven rug, low wooden furniture, green plant on the sill.';
+const BL='The yellow blanket is thick knitted mustard-yellow wool with a white border.';
+const RULE='RULES: keep face shape, age, height, hair and clothing exactly as in the attached reference pictures. Salma is a head and a half taller than Noor; Noor is a head taller than Hana. Exactly the people listed, no one else. Modest clothing. No text, letters, logos or watermark. Natural hands with five fingers.';
+const SHEET='Character reference sheet, plain light grey background, even light. Left to right: full body front, full body side, full body back, large close-up of the face. Same person in all four views, neutral gentle expression. Full figure visible, no text.';
+const refs=[
+['A','Salma, day clothes','Attach nothing.',[STYLE.replace(' Vertical 9:16.',' Wide 16:9.'),SHEET,L.S]],
+['B','Noor, day clothes','Attach A, so they look like family.',[STYLE.replace(' Vertical 9:16.',' Wide 16:9.'),SHEET,L.N,'She is the daughter of the woman in the attached picture: same skin tone and eye shape. Show only the girl.']],
+['C','Hana, day clothes','Attach A and B.',[STYLE.replace(' Vertical 9:16.',' Wide 16:9.'),SHEET,L.H,'She is the daughter and little sister of the people in the attached pictures. Show only the younger girl.']],
+['D','All three, prayer clothes','Attach A, B and C.',[STYLE.replace(' Vertical 9:16.',' Wide 16:9.'),'Line-up reference sheet, plain light grey background. Hana, Salma and Noor stand side by side, full body, facing forward, true relative heights.',PR,'Salma keeps the small beauty mark under her left eye. No text.']],
+['E','The girls, night clothes','Attach B and C.',[STYLE.replace(' Vertical 9:16.',' Wide 16:9.'),'Line-up reference sheet, plain light grey background. Noor and Hana stand side by side, full body, front view and back view.',NI,'Beside them, the folded yellow blanket. '+BL,'No text.']],
+['F','The home','Attach nothing.',[STYLE.replace(' Vertical 9:16.',' Wide 16:9.'),'Empty room, no people.',HOME,'The girls\' two small wooden beds side by side on the right, a wooden chair next to them. '+BL+' It lies folded on the chair. No pictures or writing on the walls.']]];
+// t:title c:clock sky wall who(look) refs img vid say ar en src art
+const sc=[
+{t:'She wakes before the house',c:'5:00 am, before Fajr',sky:'#22305e',w:'#46436f',ch:'S',r:'A, F',
+i:'Deep blue light before dawn. Salma sits on the edge of her bed, fully covered in hijab and abaya, hands open in her lap, eyes lowered, a small grateful smile. A tiny warm lamp glows. Medium shot, eye level, window behind her.',
+v:'She breathes in slowly, lowers her eyes and smiles slightly. Curtain moves a little. Very slow push in.',
+s:'Before the sun, before the noise, her day begins with alhamdulillah.',
+ar:'الْحَمْدُ لِلَّهِ الَّذِي أَحْيَانَا بَعْدَ مَا أَمَاتَنَا وَإِلَيْهِ النُّشُورُ',en:'All praise is for Allah, who gave us life after He caused us to die, and to Him is the resurrection.',src:'Sahih al-Bukhari 6312',
+a:[['bed',58,138],['S','sit',48,134,1.25]]},
+{t:'The yellow blanket',c:'5:10 am',sky:'#2c3d73',w:'#514a78',ch:'SNH',n:1,bl:1,r:'A, E, F',
+i:'Dim blue room with one warm night light. Noor and Hana are asleep close together in one small wooden bed. Salma leans over and lays the yellow blanket on them. Medium-wide shot from the foot of the bed.',
+v:'Salma gently draws the blanket up to the girls\' shoulders and rests her hand on it. The girls stay asleep, breathing softly. Static camera.',
+s:'She covers her girls first. Remember this blanket.',a:[['S','stand',28,128,1.3],['sleep',58,134]]},
+{t:'Fajr',c:'5:25 am, Fajr',sky:'#50609c',w:'#6a5f8c',ch:'SN',p:1,r:'D, F',
+i:'Quiet blue light with the first pale line of dawn in the window. Salma and Noor stand in prayer side by side on two plain prayer rugs, both facing the same direction, right hand over left on the chest, eyes lowered to the place of prostration. Side three-quarter view, full bodies visible.',
+v:'They stand still and calm, eyes lowered. Noor, sleepy, straightens her back. Light in the window grows slightly. Static camera.',
+s:'Noor is seven. Nobody called her. She simply came and stood beside her mother.',a:[['rug',45,142],['S','stand',36,136,1.3,'P'],['N','stand',62,138,.9,'P']]},
+{t:'Quran at sunrise',c:'6:20 am',sky:'#ffb98a',w:'#f0a987',ch:'SNH',n:1,r:'A, E, F',
+i:'Soft peach sunrise light. Salma sits on the woven rug holding an open mushaf respectfully at chest height on a small wooden stand, the pages turned away from camera so no writing is visible. Noor sits close on her left listening, Hana curled against her right side, half awake. Medium shot.',
+v:'Salma\'s finger follows a line on the page and her lips move softly. Hana leans her head on her arm. Dust floats in the sunlight. Very slow push in.',
+s:'The first words her daughters hear in the morning are the words of Allah.',a:[['rug',45,142],['S','sit',45,138,1.4],['N','sit',20,140,.95,'E'],['H','sit',70,140,.8,'E'],['book',45,116]]},
+{t:'Breakfast with bismillah',c:'7:00 am',sky:'#ffe09a',w:'#f9be8e',ch:'SNH',r:'A, B, C, F',
+i:'Bright morning at a low wooden table with bread, olive oil, dates, eggs and glasses of milk. Hana holds a piece of bread in her RIGHT hand. Salma sits between the girls and smiles at her. Noor waits politely. Medium shot, eye level with the children.',
+v:'Hana lifts the bread with her right hand, pauses, and looks at her mother proudly. Salma nods. Light flickers gently on the table. Static camera.',
+s:'Say bismillah, eat with your right hand, and take what is near you.',ar:'يَا غُلَامُ سَمِّ اللَّهَ، وَكُلْ بِيَمِينِكَ، وَكُلْ مِمَّا يَلِيكَ',en:'Young man, mention the name of Allah, eat with your right hand, and eat from what is near you.',src:'Sahih al-Bukhari 5376, Sahih Muslim 2022',
+a:[['S','sit',45,128,1.35],['N','sit',18,134,.95],['H','sit',73,134,.85],['table',45,146]]},
+{t:'The walk to school',c:'7:45 am',sky:'#9fdcf0',w:'#9fdcf0',out:1,ch:'SNH',r:'A, B, C',
+i:'Sunny quiet street with pale walls and bougainvillea. Salma walks in the middle holding Noor\'s hand on one side and Hana\'s on the other. Noor wears a small yellow school backpack. Full-body shot from the front, slight low angle.',
+v:'They walk slowly toward the camera, hand in hand. Noor says something and Salma smiles. Camera moves back at the same speed.',
+s:'On the way they make dua for knowledge that helps people.',a:[['S','stand',45,140,1.35],['N','stand',22,142,1],['H','stand',66,142,.85]]},
+{t:'Housework becomes dhikr',c:'10:30 am',sky:'#bfe8f5',w:'#fbc79b',ch:'SH',r:'A, C, F',
+i:'Bright room. Salma kneels on the rug folding clean laundry into a basket. Hana helps, holding a tiny sock up proudly. Medium shot.',
+v:'Salma folds a cloth while her lips move in quiet dhikr. Hana places the small sock on the pile. Static camera.',
+s:'Her hands are busy. Her tongue is not idle. SubhanAllah. Alhamdulillah. Allahu akbar.',ar:'أَلَا بِذِكْرِ اللَّهِ تَطْمَئِنُّ الْقُلُوبُ',en:'Surely, in the remembrance of Allah do hearts find rest.',src:'Quran, ar-Ra\'d 13:28',
+a:[['S','sit',34,138,1.45],['H','stand',68,140,.85],['basket',50,146]]},
+{t:'Dhuhr with a small copycat',c:'12:40 pm, Dhuhr',sky:'#a9e1f5',w:'#fdd0a6',ch:'SH',p:1,r:'D, F',
+i:'Clear midday light. Salma is in sujud on a plain prayer rug: forehead and nose on the rug, palms flat beside her head, knees and toes on the ground, loose white garment covering her completely. Beside her, Hana in her small white garment copies the same position. Side view, low camera, wide shot.',
+v:'Salma stays still in sujud. Hana lowers her head to the rug, peeks at her mother, then puts her forehead down again. Static camera.',
+s:'Hana does not know all the words yet. She is learning them by watching.',a:[['rug',45,142],['S','sujud',34,138,1.35,'P'],['H','sujud',38,151,.8,'P']]},
+{t:'A plate for the neighbour',c:'2:30 pm',sky:'#ffe2a0',w:'#e99a72',out:2,ch:'SNH',r:'A, B, C',
+i:'Apartment hallway with a blue wooden door slightly open. Noor holds out a covered plate with both hands. Salma stands behind her with a hand on her shoulder, Hana holds her mother\'s abaya. The neighbour is NOT visible, only the open door. Medium-wide shot from the side.',
+v:'Noor lifts the plate a little toward the door and smiles. Hana peeks around her mother. Static camera.',
+s:'When she cooks, she cooks a little more. The neighbour has a share.',a:[['door',70,140],['S','stand',28,140,1.35],['N','stand',50,142,1],['H','stand',12,142,.82],['plate',60,117]]},
+{t:'Asr, three in one row',c:'4:00 pm, Asr',sky:'#ffc868',w:'#f2a56f',ch:'SNH',p:1,r:'D, F',
+i:'Long golden afternoon light across the floor. Hana, Salma and Noor stand in ONE straight row on three plain prayer rugs, Salma in the middle, all facing the same direction, right hand over left on the chest, eyes lowered. Seen from behind at a slight angle, full bodies visible.',
+v:'All three stand still. Hana wobbles a little, then stands straight like her mother. Sunlight moves softly on the floor. Static camera.',
+s:'In the morning there was one prayer rug. By the afternoon, three.',a:[['rug',45,144],['S','stand',45,138,1.35,'P'],['N','stand',73,140,.95,'P'],['H','stand',18,140,.8,'P']]},
+{t:'A dua after Maghrib',c:'6:50 pm, after Maghrib',sky:'#e4645c',w:'#b8597a',ch:'SNH',r:'A, B, C, F',
+i:'Rose and orange dusk in the window, one warm lamp. Salma sits on the rug with Noor and Hana in front of her, all three raising open hands in dua, eyes lowered. A simple dinner waits on the low table behind them. Medium shot.',
+v:'Their lips move softly in dua. Hana looks at her own small hands and lifts them higher. The sky gets slowly darker. Very slow push in.',
+s:'She asks Allah for what matters most to her.',ar:'رَبَّنَا هَبْ لَنَا مِنْ أَزْوَاجِنَا وَذُرِّيَّاتِنَا قُرَّةَ أَعْيُنٍ وَاجْعَلْنَا لِلْمُتَّقِينَ إِمَامًا',en:'Our Lord, grant us from our spouses and offspring comfort to our eyes, and make us an example for the righteous.',src:'Quran, al-Furqan 25:74',
+a:[['rug',45,144],['S','sit',45,136,1.4],['N','sit',20,142,1],['H','sit',70,142,.85]]},
+{t:'Bedtime tasbih',c:'8:40 pm, after Isha',sky:'#2a2a5c',w:'#5a4272',ch:'SNH',n:1,r:'A, E, F',
+i:'Night, one warm bedside lamp. Noor and Hana sit up in one small wooden bed. Salma sits on the wooden chair beside them. All three count on the fingers of their right hands. The yellow blanket lies folded at the foot of the bed. Medium shot.',
+v:'Salma touches her fingertip with her thumb, counting, and the girls copy her. Hana yawns. Lamp glows steadily. Static camera.',
+s:'Thirty-three, thirty-three, thirty-four. For a tired body, better than a servant.',ar:'فَسَبِّحَا ثَلَاثًا وَثَلَاثِينَ، وَاحْمَدَا ثَلَاثًا وَثَلَاثِينَ، وَكَبِّرَا أَرْبَعًا وَثَلَاثِينَ، فَهُوَ خَيْرٌ لَكُمَا مِنْ خَادِمٍ',en:'Say SubhanAllah 33 times, Alhamdulillah 33 times and Allahu akbar 34 times. That is better for you both than a servant.',src:'Sahih al-Bukhari 5361, Sahih Muslim 2727 (advice to Fatimah and Ali, when going to bed)',bl:1,
+a:[['bed',62,140],['S','sit',24,140,1.4],['N','sit',56,126,.9,'E'],['H','sit',75,126,.78,'E']]},
+{t:'They cover her',c:'9:10 pm',sky:'#1d2150',w:'#4b3a68',ch:'SNH',n:1,bl:1,r:'A, E, F',
+i:'Same room, same angle as the morning blanket scene, warm lamp and moonlight. Salma has fallen asleep sitting in the wooden chair, hijab still on, head resting to one side. Noor and Hana stand on tiptoe on either side and lay the yellow blanket over her. Medium-wide shot.',
+v:'The girls gently pull the blanket up to their mother\'s shoulders. Noor puts a finger to her lips to tell Hana to be quiet. Salma stays asleep. Slow pull back.',
+s:'This morning she covered them. Tonight, they remembered.',a:[['S','sit',45,136,1.5],['blanket',45,136],['N','stand',17,142,1,'E'],['H','stand',74,142,.85,'E']]},
+{t:'Closing card',c:'Night',sky:'#171c47',w:'#171c47',out:3,ch:'',r:'None. Still picture only',
+i:'Outside view of a small apartment building at night, deep blue sky with soft stars. Only one arched window glows warm yellow. Large empty sky in the upper half for text. No people.',
+v:'No AI clip needed. In the editor, zoom slowly toward the lit window for 5 seconds.',
+s:'Two girls. One ordinary day. And a promise.',ar:'مَنْ عَالَ جَارِيَتَيْنِ حَتَّى تَبْلُغَا جَاءَ يَوْمَ الْقِيَامَةِ أَنَا وَهُوَ. وَضَمَّ أَصَابِعَهُ',en:'Whoever raises two girls until they come of age, he and I will come on the Day of Resurrection like this. And he joined his fingers.',src:'Sahih Muslim 2631',a:[]}];
+
+// sketches
+const C={S:['#7a3560','#fff0d9'],N:['#1d8f8a'],H:['#f26d5b']},SK='#d9a077',HR='#3b2119';
+function fig(k,pose,x,y,s,look){
+ const p=look==='P',b=p?'#fffaf0':C[k][0],veil=p?'#fffaf0':C[k][1];
+ const ln=p?'stroke="#b9a7a0" stroke-width=".7"':'';
+ if(pose==='sujud')return `<g transform="translate(${x} ${y}) scale(${s})"><path d="M-21 0C-23-13-14-21-5-18C6-15 12-9 20-1L20 0Z" fill="${b}" ${ln}/><circle cx="17" cy="-5" r="6" fill="${b}" ${ln}/></g>`;
+ const d=pose==='sit'?16:0;
+ const body=pose==='sit'?'M-16 0C-15-13-9-25-6-29L6-29C9-25 15-13 16 0Z':'M-10 0C-11-20-9-40-6-45L6-45C9-40 11-20 10 0Z';
+ const head=veil?`<path d="M0-63c9 0 11 8 10 14c0 6 4 8 5 11c-8 5-22 5-30 0c1-3 5-5 5-11c-1-6 1-14 10-14" fill="${veil}" ${ln}/><ellipse cy="-51" rx="5.2" ry="6.4" fill="${SK}"/>`
+ :k==='N'?`<circle cy="-53" r="10" fill="${HR}"/><path d="M-9-50q-5 9-3 17M9-50q5 9 3 17" stroke="${HR}" stroke-width="4" fill="none" stroke-linecap="round"/><path d="M-14-34h5M9-34h5" stroke="#ffc938" stroke-width="3"/><ellipse cy="-50.500" rx="7" ry="7.400" fill="${SK}"/>`
+ :`<g fill="${HR}"><circle cy="-58" r="8"/><circle cx="-8" cy="-54" r="6"/><circle cx="8" cy="-54" r="6"/><circle cx="-9" cy="-47" r="5"/><circle cx="9" cy="-47" r="5"/></g><ellipse cy="-50" rx="7.500" ry="7.500" fill="${SK}"/><circle cx="7" cy="-59" r="2" fill="#ffc938"/>`;
+ return `<g transform="translate(${x} ${y}) scale(${s})"><path d="${body}" fill="${b}" ${ln}/><g transform="translate(0 ${d})">${head}</g></g>`;
+}
+const prop={
+bed:(x,y)=>`<path d="M${x-30} ${y-16}h60v18h-60z" fill="#8a4b32"/><path d="M${x-28} ${y-20}h56v10h-56z" fill="#ffe9d4"/>`,
+sleep:(x,y)=>`<path d="M30 ${y-26}h56v30h-56z" fill="#8a4b32"/><path d="M33 ${y-36}h50v16h-50z" fill="#ffe9d4"/><circle cx="48" cy="${y-33}" r="7.500" fill="${HR}"/><circle cx="48" cy="${y-31}" r="5.500" fill="${SK}"/><circle cx="68" cy="${y-32}" r="6.500" fill="${HR}"/><circle cx="68" cy="${y-30}" r="5" fill="${SK}"/><path d="M32 ${y-25}q26-6 52 0v24h-52z" fill="#ffc938"/><path d="M32 ${y-25}q26-6 52 0" stroke="#fff" stroke-width="2.500" fill="none"/>`,
+rug:(x,y)=>`<path d="M10 ${y-6}h70l6 12h-82z" fill="#2b7f86"/>`,
+book:(x,y)=>`<path d="M${x-10} ${y-5}l10 3l10-3v11l-10 3l-10-3z" fill="#1f6b4f"/>`,
+table:(x,y)=>`<rect x="8" y="${y-10}" width="74" height="6" rx="2" fill="#8a4b32"/><path d="M16 ${y-4}v12M74 ${y-4}v12" stroke="#8a4b32" stroke-width="4"/><ellipse cx="32" cy="${y-12}" rx="8" ry="2.500" fill="#fff"/><ellipse cx="56" cy="${y-12}" rx="8" ry="2.500" fill="#fff"/><rect x="42" y="${y-18}" width="5" height="8" fill="#fff"/>`,
+basket:(x,y)=>`<path d="M${x-11} ${y-9}h22l-3 12h-16z" fill="#a8683d"/><path d="M${x-9} ${y-13}h18v5h-18z" fill="#fff"/>`,
+door:(x,y)=>`<rect x="${x-10}" y="54" width="28" height="${y-54}" fill="#2f6f9f"/><path d="M${x-10} 54h5v${y-54}h-5z" fill="#ffe2a0"/>`,
+plate:(x,y)=>`<ellipse cx="${x}" cy="${y}" rx="8" ry="2.500" fill="#fff"/><path d="M${x-6} ${y-1}a6 5 0 0 1 12 0z" fill="#ffc938"/>`,
+blanket:(x,y)=>`<path d="M${x-25} ${y}C${x-22} ${y-20} ${x-12} ${y-36} ${x} ${y-36}S${x+22} ${y-20} ${x+25} ${y}z" fill="#ffc938"/><path d="M${x-14} ${y-30}Q${x} ${y-40} ${x+14} ${y-30}" stroke="#fff" stroke-width="2.500" fill="none"/>`};
+function art(s,i){
+ const night=i<2||i>10;let b='';
+ if(s.out===1)b=`<rect width="90" height="160" fill="${s.sky}"/><circle cx="70" cy="26" r="9" fill="#fff3b0"/><path d="M0 50h24v80h-24zM66 42h24v88h-24z" fill="#fff0dc"/><path d="M6 64h9v14h-9zM74 58h9v14h-9z" fill="#6fa9b8"/><path d="M0 50q12 14 24 2v-4h-24z" fill="#d9407f"/><rect y="128" width="90" height="32" fill="#e3bd95"/>`;
+ else if(s.out===3)b=`<rect width="90" height="160" fill="${s.sky}"/>${[[12,18],[30,40],[52,14],[74,32],[64,56],[16,62]].map(p=>`<circle cx="${p[0]}" cy="${p[1]}" r="1" fill="#fff"/>`).join('')}<path d="M14 84h62v76h-62z" fill="#33306a"/><path d="M36 128v-18a9 9 0 0 1 18 0v18z" fill="#ffc938"/><path d="M45 101v27M36 114h18" stroke="#33306a" stroke-width="1.500"/><path d="M20 128v-16a5 5 0 0 1 10 0v16zM60 128v-16a5 5 0 0 1 10 0v16z" fill="#262558"/>`;
+ else{b=`<rect width="90" height="160" fill="${s.w}"/><rect y="126" width="90" height="34" fill="#8f5238" opacity=".75"/>`;
+  if(!s.out)b+=`<path d="M10 78v-36a17 17 0 0 1 34 0v36z" fill="${s.sky}"/>${night&&i!==10?'<circle cx="32" cy="42" r="5" fill="#fff3c9"/>':`<circle cx="27" cy="${[0,0,82,68,54,0,42,38,0,54,70][i]||50}" r="6" fill="#fff0a8" ${i===2?'opacity="0"':''}/>`}<path d="M27 25v53M10 54h34" stroke="#fff0dc" stroke-width="1.500"/><path d="M7 78h40v4h-40z" fill="#fff0dc"/>`;}
+ b+=s.a.map(a=>prop[a[0]]?prop[a[0]](a[1],a[2]):fig(...a)).join('');
+ if(i===11)b+='<path d="M76 128h14v10h-14z" fill="#ffc938"/>';
+ return `<svg viewBox="0 0 90 160" role="img" aria-label="Sketch: ${s.t}">${b}</svg>`;
+}
+const esc=t=>t.replace(/&/g,'&amp;').replace(/</g,'&lt;');
+const refTxt=r=>r[3].join('\n\n');
+function img(s){
+ if(!s.ch)return [STYLE,'SCENE: '+s.i,'No text, letters, logos or watermark.'].join('\n\n');
+ const who=[...s.ch].map(k=>{let t=L[k];
+  if(s.p)t=t.replace(/ (Cream hijab|Loose long-sleeved).*$/,'').replace(/, long dark-brown hair.*$|, short curly.*$/,'.');
+  else if(s.n&&k!=='S')t=t.replace(/ Loose long-sleeved.*$/,'');return t});
+ return [STYLE,'CHARACTERS (match the attached reference pictures):\n'+who.join('\n'),s.p?PR:'',s.n?NI:'',s.out?'':HOME,'SCENE: '+s.i+(s.bl?' '+BL:''),RULE].filter(Boolean).join('\n\n');}
+const vid=s=>s.ch?'Animate the attached start image, 5 seconds, 9:16.\n\nMOTION: '+s.v+'\n\nKeep every face, body size, hairstyle, garment and the room exactly as in the start image from the first frame to the last. Small, slow, natural movement only. Nobody enters or leaves. No morphing, no cuts, no text, no music, no speech.':s.v;
+$('strip').innerHTML=sc.map((s,i)=>`<a href="#s${i+1}">${art(s,i)}<b>${i+1}.</b> ${s.t}</a>`).join('');
+$('refs').innerHTML=refs.map((r,i)=>`<div style="margin-bottom:10px"><h3>${r[0]}. ${r[1]}</h3><p>${r[2]}</p><button data-k="r${i}">Copy prompt ${r[0]}</button><details><summary>Read the prompt</summary><pre>${esc(refTxt(r))}</pre></details></div>`).join('');
+$('scenes').innerHTML=sc.map((s,i)=>`<article class="scene" id="s${i+1}">${art(s,i)}<div><h3>${i+1}. ${s.t}</h3><p class="meta">${s.c}. 5 seconds. Attach: ${s.r}.</p><p class="say">“${s.s}”</p>${s.ar?`<div class="txt"><p class="ar" lang="ar">${s.ar}</p><p>${s.en} <b>${s.src}</b></p></div>`:''}<p><b>Picture:</b> ${esc(s.i)}</p><p><b>Movement:</b> ${esc(s.v)}</p><button data-k="i${i}">Copy image prompt</button>${s.ch?`<button data-k="v${i}">Copy video prompt</button>`:''}<details><summary>Read the full prompts</summary><pre>${esc(img(s))}</pre>${s.ch?`<pre>${esc(vid(s))}</pre>`:''}</details></div></article>`).join('');
+const all=()=>refs.map(r=>`REFERENCE ${r[0]}: ${r[1]}\n${r[2]}\n\n${refTxt(r)}`).concat(sc.map((s,i)=>`SCENE ${i+1}: ${s.t} (${s.c})\nAttach: ${s.r}\n\nIMAGE PROMPT\n${img(s)}\n\nVIDEO PROMPT\n${vid(s)}\n\nNARRATION\n${s.s}${s.ar?`\n\nON-SCREEN TEXT (add in editor)\n${s.ar}\n${s.en}\n${s.src}`:''}`)).join('\n\n==========\n\n');
+document.addEventListener('click',async e=>{const b=e.target.closest('button');if(!b)return;
+ const k=b.dataset.k,n=k&&+k.slice(1),t=!k?all():k[0]==='r'?refTxt(refs[n]):k[0]==='i'?img(sc[n]):vid(sc[n]);
+ const old=b.dataset.o||(b.dataset.o=b.textContent);
+ try{await navigator.clipboard.writeText(t);b.textContent='Copied'}catch{b.textContent='Could not copy. Open the prompt below'}
+ setTimeout(()=>b.textContent=old,1800)});
+window.__all=all;
+}</script></body></html>
