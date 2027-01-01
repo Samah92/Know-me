@@ -17,10 +17,16 @@ Learn the Arabic alphabet with 28 cute animals. No music.
 
 #الحروف_العربية #تعليم_الأطفال #بدون_موسيقى
 
+**Tags:**
+الحروف العربية, الحروف العربية للأطفال, حروف الهجاء, تعليم الحروف العربية للأطفال, الحروف العربية مع الحيوانات, الحروف بدون موسيقى, أسماء الحيوانات للأطفال, تعليم الأطفال, أ ب ت, الحروف الأبجدية, حروف وحيوانات, فيديو أطفال بدون موسيقى, تعليم النطق للأطفال, روضة أطفال, تربية TV, arabic alphabet, arabic alphabet for kids, learn arabic for kids, arabic letters, arabic animals, alif ba ta
+
 **Audience:** Yes, it's made for kids
 
 ## YouTube Shorts
 **Title:** من يختبئ في الصندوق؟ 🎁 الحروف العربية مع الحيوانات (بدون موسيقى) #shorts
+
+**Tags:**
+الحروف العربية, الحروف العربية للأطفال, الحروف بدون موسيقى, أسماء الحيوانات للأطفال, تعليم الأطفال, حروف الهجاء, تربية TV, arabic alphabet, arabic alphabet for kids, learn arabic for kids
 
 ## Facebook / Instagram
 من يختبئ في الصندوق؟ 🎁🐰
