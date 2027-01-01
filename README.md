@@ -10,6 +10,7 @@ Personal workspace: the original Know-me website plus Manarat Rouh (منارة �
 | `manarat-rouh/videos/ghafla-gilded/` | Gilded dhikr (ghafla) video, cover, caption, YouTube/Facebook post text |
 | `manarat-rouh/videos/iqbal/` | 3D iqbal video: cover, YouTube thumbnail, YouTube/Facebook post text |
 | `manarat-rouh/videos/ghaflat-al-qalb/` | غفلة القلب أثناء الذكر explainer: final video, colour-graded clip, cover |
+| `manarat-rouh/videos/yellow-blanket/` | "The Yellow Blanket" film: YouTube and vertical versions, cover, thumbnail, post text |
 | `manarat-rouh/storyboards/mother-day/` | "The Yellow Blanket" storyboard: a Muslim mother's day with two daughters, with image and video prompts (open `index.html`) |
 | `manarat-rouh/projects/ghaflat-al-qalb-remotion/` | Remotion source project for the ghaflat al-qalb explainer |
 | `manarat-rouh/style-gallery/` | Visual style reference images |
