@@ -2,7 +2,7 @@
 from pathlib import Path
 from PIL import Image, ImageOps
 D = Path(__file__).parent
-src = Image.open(D/'frames/grid-v2-source.jpg').convert('RGB')
+src = Image.open(D/'frames/grid-v3-source.jpg').convert('RGB')
 k = src.width/1500
 X = [(32,366),(399,733),(767,1100),(1133,1468)]
 Y = [(32,655),(688,1311),(1345,1968)]
