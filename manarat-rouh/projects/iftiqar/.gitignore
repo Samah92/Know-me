@@ -1,0 +1,7 @@
+node_modules
+seq/
+out/
+takes/
+__pycache__/
+seq-*/
+public/voice.wav
