@@ -4,3 +4,4 @@ out/
 takes/
 voice-raw/*.wav
 seq-*/
+__pycache__/
